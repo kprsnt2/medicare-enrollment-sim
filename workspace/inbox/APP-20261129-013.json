@@ -1,0 +1,29 @@
+{
+ "form": {
+  "first_name": "Betty",
+  "last_name": "Lee",
+  "dob": "1956-08-18",
+  "sex": "F",
+  "mbi": "SYNKWTCEJL",
+  "part_a_eff": "2021-08-01",
+  "part_b_eff": "2021-08-01",
+  "address": "104 Cedar Ln",
+  "city": "Phoenix",
+  "state": "AZ",
+  "zip": "85001",
+  "county": "Maricopa",
+  "phone": "713-555-2007",
+  "plan_name": "Desert Bloom HMO",
+  "plan_id": "SYN-H0003-002",
+  "pcp_name": "Dr. Hana iKm",
+  "election_type": "AEP",
+  "sep_reason": "",
+  "election_date": "2026-11-29",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "My regular doctor is Dr. Hana Kim at the clinic.",
+ "attachments": {
+  "address_proof": "104 Cedar Ln Phoenix AZ 85001"
+ }
+}

@@ -1,0 +1,15 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-11-29
+Name: JACKSON, JOHN
+DOB: 1930-12-09   Sex: F
+Medicare No: SYNEQUYA6T
+Part A effective: 1995-12-01   Part B effective: 1995-12-01
+Address: 159 Oak St
+City: Chicago   State: IL   ZIP: 60601   County: Cook
+Phone: 713-555-1014
+Plan selected: Lakeshore Prime HMO (SYN-H0002-001)
+PCP: Dr. Tom Becker
+Election: AEP   Sep reason: -   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment B (proof of address): 159 Oak St Chicago IL 60601

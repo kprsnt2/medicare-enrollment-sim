@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-11-29
+Name: HERNANDEZ, WILLIAM
+DOB: 1939-08-17   Sex: M
+Medicare No: SYNNF6J3TG
+Part A effective: 2004-08-01   Part B effective: 2004-08-01
+Address: 771 Pine Rd
+City: Phoenix   State: AZ   ZIP: 85002   County: Maricopa
+Phone: 512-555-6329
+Plan selected: Palmetto Gold PPO (SYN-H0003-001)
+PCP: -
+Election: AEP   Sep reason: -   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): HERNANDEZ WILLIAM / DOB 1939-08-17 / SEX M / MBI SYNNF6J3TG / PART A 2004-08-01 / PART B 2004-08-01
+Attachment B (proof of address): 771 Pine Rd Phoenix AZ 85002

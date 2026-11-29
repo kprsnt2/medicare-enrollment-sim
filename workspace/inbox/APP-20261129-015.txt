@@ -1,0 +1,15 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-11-29
+Name: JACKSON, MARY
+DOB: 1934-05-25   Sex: F
+Medicare No: SYNY974WCH
+Part A effective: 1999-05-01   Part B effective: 1999-05-01
+Address: 409 Oak St
+City: Chicago   State: IL   ZIP: 60602   County: Cook
+Phone: 713-555-2834
+Plan selected: Lakeshore Prime HMO (SYN-H0002-001)
+PCP: Dr. Tom Becker
+Election: AEP   Sep reason: -   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment B (proof of address): 409 Oak St Chicago IL 60602

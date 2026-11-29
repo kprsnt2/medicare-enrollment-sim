@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-11-29
+Name: WILLIAMS, RICHARD
+DOB: 1962-01-22   Sex: F
+Medicare No: SYN2CPDXNY
+Part A effective: 2027-01-01   Part B effective: 2027-01-01
+Address: 692 Maple Ave
+City: Houston   State: TX   ZIP: 77001   County: Harris
+Phone: 305-555-9474
+Plan selected: Sunrise Choice PPO (SYN-H0001-002)
+PCP: -
+Election: IEP   Sep reason: -   Signed: Yes
+Requested effective date: 2026-12-01
+Notes: -
+Attachment A (Medicare card copy): WILLIAMS RICHARD / DOB 1962-01-22 / SEX F / MBI SYN2CPDXNY / PART A 2027-01-01 / PART B 2027-01-01
+Attachment B (proof of address): 692 Maple Ave Houston TX 77001

@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-11-29
+Name: JACKSON, CHARLES
+DOB: 1956-09-16   Sex: F
+Medicare No: SYNVQN49XF
+Part A effective: 2021-09-01   Part B effective: 2021-09-01
+Address: 874 Elm St
+City: Houston   State: TX   ZIP: 77003   County: Harris
+Phone: 305-555-8945
+Plan selected: Sunrise Care HMO (SYN-H0001-001)
+PCP: Dr. Chris Doyle
+Election: AEP   Sep reason: -   Signed: No
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): JACKSON CHARLES / DOB 1956-09-16 / SEX F / MBI SYNVQN49XF / PART A 2021-09-01 / PART B 2021-09-01
+Attachment B (proof of address): 874 Elm St Houston TX 77003

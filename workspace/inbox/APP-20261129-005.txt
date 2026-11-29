@@ -1,0 +1,15 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-11-29
+Name: DAVIS, JAMES
+DOB: 1940-10-13   Sex: M
+Medicare No: SYNYBW93RR
+Part A effective: 2005-10-01   Part B effective: 2005-10-01
+Address: 291 Cedar Ln
+City: Miami   State: FL   ZIP: 33102   County: Miami-Dade
+Phone: 305-555-8058
+Plan selected: Palmetto Gold PPO (SYN-H0003-001)
+PCP: -
+Election: OEP   Sep reason: -   Signed: Yes
+Requested effective date: 2026-12-01
+Notes: -
+Attachment B (proof of address): 291 Cedar Ln Miami FL 33102

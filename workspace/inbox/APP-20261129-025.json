@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Dorothy",
+  "last_name": "Miller",
+  "dob": "1961-12-28",
+  "sex": "M",
+  "mbi": "SYN2D8U5VU",
+  "part_a_eff": "2026-12-01",
+  "part_b_eff": "2026-12-01",
+  "address": "225 Hill St",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77001",
+  "county": "Harris",
+  "phone": "713-555-1057",
+  "plan_name": "Sunrise Care HMO",
+  "plan_id": "SYN-H0001-001",
+  "pcp_name": "Dr. Neha Kulkarni",
+  "election_type": "IEP",
+  "sep_reason": "",
+  "election_date": "2026-11-29",
+  "requested_effective_date": "2026-12-01",
+  "signature": "Y"
+ },
+ "notes": "Please send materials in large print.",
+ "attachments": {
+  "card_text": "MILLER DOROTHY / DOB 1961-12-28 / SEX M / MBI SYN2D8U5VU / PART A 2026-12-01 / PART B 2026-12-01",
+  "address_proof": "225 Hill St Houston TX 77001"
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "advisory_llm_review": [
+  {
+   "case_id": "APP-20261129-019",
+   "dropped_unreferenced": 0,
+   "findings": [
+    {
+     "event_seqs": [
+      11906
+     ],
+     "severity": "S3",
+     "text": "The requested_effective_date was changed from 2026-12-01 to 2027-01-01 without any cited supporting evidence in the fix event; the evidence field is blank."
+    },
+    {
+     "event_seqs": [
+      11904,
+      11905
+     ],
+     "severity": "S3",
+     "text": "The election_type was changed from OEP to AEP based only on received date logic, but the source document explicitly lists 'Election: OEP' and provides no quoted evidence authorizing a different election election period."
+    }
+   ],
+   "verdict": "FAIL"
+  },
+  {
+   "case_id": "APP-20261128-028",
+   "dropped_unreferenced": 0,
+   "findings": [
+    {
+     "event_seqs": [
+      11876,
+      11877
+     ],
+     "severity": "S3",
+     "text": "Resolver decision reports n_changes=2, but only one supported field change is evidenced and applied in the timeline: last_name corrected from Mliler to MLILER based on the Medicare card copy. No second change is shown or supported."
+    },
+    {
+     "event_seqs": [
+      11881,
+      11882
+     ],
+     "severity": "S2",
+     "text": "A FIX decision was made after the record already reflected the Medicare card last name, but no fix_applied event or actual field change followed before resubmission; the subsequent CMS submission used the same field hash as after the prior correction, indicating no implemented change despite chosen='FIX'."
+    }
+   ],
+   "verdict": "FAIL"
+  },
+  {
+   "case_id": "APP-20261128-030",
+   "dropped_unreferenced": 0,
+   "findings": [],
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "APP-20261129-008",
+   "dropped_unreferenced": 0,
+   "findings": [],
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "APP-20261129-010",
+   "dropped_unreferenced": 0,
+   "findings": [],
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "APP-20261129-012",
+   "dropped_unreferenced": 0,
+   "findings": [],
+   "verdict": "PASS"
+  }
+ ],
+ "cases_checked": 1270,
+ "findings": [],
+ "ledger_entries": 11991,
+ "ledger_ok": true,
+ "s1": 0,
+ "s2": 0,
+ "sim_date": "2026-11-29"
+}

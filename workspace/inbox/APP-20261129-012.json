@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Charles",
+  "last_name": "Williams",
+  "dob": "1944-02-26",
+  "sex": "M",
+  "mbi": "SYNJTAPHEG",
+  "part_a_eff": "2009-02-01",
+  "part_b_eff": "2009-02-01",
+  "address": "875 Maple Ave",
+  "city": "Phoenix",
+  "state": "AZ",
+  "zip": "85003",
+  "county": "Maricopa",
+  "phone": "713-555-0526",
+  "plan_name": "Sunrise Choice PPO",
+  "plan_id": "SYN-H0001-00X",
+  "pcp_name": "",
+  "election_type": "AEP",
+  "sep_reason": "",
+  "election_date": "2026-11-29",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "Please send materials in large print.",
+ "attachments": {
+  "card_text": "WILLIAMS CHARLES / DOB 1944-02-26 / SEX M / MBI SYNJTAPHEG / PART A 2009-02-01 / PART B 2009-02-01",
+  "address_proof": "875 Maple Ave Phoenix AZ 85003"
+ }
+}

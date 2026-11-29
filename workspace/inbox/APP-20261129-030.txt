@@ -1,0 +1,15 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-11-29
+Name: LOPEZ, JOHN
+DOB: 1937-03-07   Sex: F
+Medicare No: SYNGGWC96C
+Part A effective: 2002-03-01   Part B effective: 2002-03-01
+Address: 127 Cedar Ln
+City: Chicago   State: IL   ZIP: 60601   County: Cook
+Phone: 312-555-4360
+Plan selected: Lakeshore Prime HMO (SYN-H0002-001)
+PCP: Dr. Laura Weiss
+Election: AEP   Sep reason: -   Signed: No
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): LOPEZ JOHN / DOB 1937-03-07 / SEX F / MBI SYNGGWC96C / PART A 2002-03-01 / PART B 2002-03-01
