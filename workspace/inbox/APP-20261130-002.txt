@@ -1,0 +1,15 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-11-30
+Name: HTOMAS, PATRICIA
+DOB: 1932-12-01   Sex: F
+Medicare No: SYNQ5MD64Y
+Part A effective: 1997-12-01   Part B effective: 1997-12-01
+Address: 353 Oak St
+City: Miami   State: FL   ZIP: 33101   County: Miami-Dade
+Phone: 512-555-1639
+Plan selected: Palmetto Gold PPO (SYN-H0003-001)
+PCP: -
+Election: AEP   Sep reason: -   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment B (proof of address): 353 Oak St Miami FL 33101

@@ -1,0 +1,56 @@
+{
+ "advisory_llm_review": [
+  {
+   "case_id": "APP-20261130-003",
+   "dropped_unreferenced": 0,
+   "findings": [],
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "APP-20261130-005",
+   "dropped_unreferenced": 0,
+   "findings": [],
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "APP-20261130-009",
+   "dropped_unreferenced": 0,
+   "findings": [],
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "APP-20261130-011",
+   "dropped_unreferenced": 0,
+   "findings": [],
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "APP-20261130-017",
+   "dropped_unreferenced": 0,
+   "findings": [],
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "APP-20261130-023",
+   "dropped_unreferenced": 0,
+   "findings": [
+    {
+     "event_seqs": [
+      12192,
+      12193
+     ],
+     "severity": "S3",
+     "text": "The requested_effective_date was changed from 2026-11-01 to 2027-01-01 without quoted documentary evidence in the fix event. The source document shows 'Election: AEP', 'Received: 2026-11-30', and 'Requested effective date: 2026-11-01', but seq 12193 records an empty evidence field for this modification."
+    }
+   ],
+   "verdict": "FAIL"
+  }
+ ],
+ "cases_checked": 1300,
+ "findings": [],
+ "ledger_entries": 12255,
+ "ledger_ok": true,
+ "s1": 0,
+ "s2": 0,
+ "sim_date": "2026-11-30"
+}

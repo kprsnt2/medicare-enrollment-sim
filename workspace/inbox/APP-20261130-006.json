@@ -1,0 +1,29 @@
+{
+ "form": {
+  "first_name": "David",
+  "last_name": "Smith",
+  "dob": "1946-03-02",
+  "sex": "M",
+  "mbi": "SYNKPGYYWG",
+  "part_a_eff": "2011-03-01",
+  "part_b_eff": "2011-03-01",
+  "address": "703 Hill St",
+  "city": "Austin",
+  "state": "TX",
+  "zip": "78701",
+  "county": "Travis",
+  "phone": "602-555-9374",
+  "plan_name": "Sunrise Choice PPO",
+  "plan_id": "SYN-H0001-002",
+  "pcp_name": "",
+  "election_type": "AEP",
+  "sep_reason": "",
+  "election_date": "2026-11-30",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "address_proof": "703 Hill St Austin TX 78701"
+ }
+}

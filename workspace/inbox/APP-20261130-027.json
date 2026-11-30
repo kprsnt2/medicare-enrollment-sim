@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Joseph",
+  "last_name": "Williams",
+  "dob": "1942-03-21",
+  "sex": "F",
+  "mbi": "SYN223VACQ",
+  "part_a_eff": "2007-03-01",
+  "part_b_eff": "2007-03-01",
+  "address": "359 Park Ave",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77002",
+  "county": "Harris",
+  "phone": "602-555-2248",
+  "plan_name": "Sunrise Care HMO",
+  "plan_id": "SYN-H0001-00X",
+  "pcp_name": "Dr. Chris Doyle",
+  "election_type": "AEP",
+  "sep_reason": "",
+  "election_date": "2026-11-30",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "Thank you for your help.",
+ "attachments": {
+  "card_text": "WILLIAMS JOSEPH / DOB 1942-03-21 / SEX F / MBI SYN223VACQ / PART A 2007-03-01 / PART B 2007-03-01",
+  "address_proof": "359 Park Ave Houston TX 77002"
+ }
+}

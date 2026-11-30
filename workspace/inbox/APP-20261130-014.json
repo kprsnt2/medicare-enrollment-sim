@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "William",
+  "last_name": "Martinez",
+  "dob": "1935-08-14",
+  "sex": "M",
+  "mbi": "SYNDYY3PVC",
+  "part_a_eff": "2000-08-01",
+  "part_b_eff": "2000-08-01",
+  "address": "959 Elm St",
+  "city": "Austin",
+  "state": "TX",
+  "zip": "78701",
+  "county": "Travis",
+  "phone": "312-555-9872",
+  "plan_name": "Sunrise Care HMO",
+  "plan_id": "SYN-H0001-001",
+  "pcp_name": "Dr. Chris Doyle",
+  "election_type": "AEP",
+  "sep_reason": "",
+  "election_date": "2026-11-30",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "MARTINEZ WILLIAM / DOB 1935-08-14 / SEX M / MBI SYNDYY3PVC / PART A 2000-08-01 / PART B 2000-08-01",
+  "address_proof": "959 Elm St Austin TX 78701"
+ }
+}

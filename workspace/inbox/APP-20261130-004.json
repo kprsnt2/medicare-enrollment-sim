@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Helen",
+  "last_name": "Lopez",
+  "dob": "1955-04-03",
+  "sex": "M",
+  "mbi": "SYNXW57VEQ",
+  "part_a_eff": "2020-04-01",
+  "part_b_eff": "2020-04-01",
+  "address": "151 Oak St",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "33102",
+  "county": "Miami-Dade",
+  "phone": "512-555-8459",
+  "plan_name": "Sunrise Care HMO",
+  "plan_id": "SYN-H0001-001",
+  "pcp_name": "Dr. Neha Kulkarni",
+  "election_type": "AEP",
+  "sep_reason": "",
+  "election_date": "2026-11-30",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "LOPEZ HELEN / DOB 1955-04-03 / SEX M / MBI SYNXW57VEQ / PART A 2020-04-01 / PART B 2020-04-01",
+  "address_proof": "151 Oak St Miami FL 33102"
+ }
+}

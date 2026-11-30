@@ -1,0 +1,29 @@
+{
+ "form": {
+  "first_name": "John",
+  "last_name": "Davis",
+  "dob": "1945-10-25",
+  "sex": "F",
+  "mbi": "SYNSCQ8M6V",
+  "part_a_eff": "2010-10-01",
+  "part_b_eff": "2010-10-01",
+  "address": "410 Hill St",
+  "city": "Chicago",
+  "state": "IL",
+  "zip": "33103",
+  "county": "Cook",
+  "phone": "512-555-2844",
+  "plan_name": "Lakeshore Prime HMO",
+  "plan_id": "SYN-H0002-001",
+  "pcp_name": "Dr. Laura Weiss",
+  "election_type": "AEP",
+  "sep_reason": "",
+  "election_date": "2026-11-30",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "I prefer morning phone calls.",
+ "attachments": {
+  "address_proof": "410 Hill St Chicago IL 60601"
+ }
+}

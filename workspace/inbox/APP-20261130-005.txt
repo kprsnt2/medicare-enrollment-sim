@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-11-30
+Name: GARCIA, THOMAS
+DOB: 1962-01-03   Sex: F
+Medicare No: SYNTC7BYJ7
+Part A effective: 2027-01-01   Part B effective: 2027-01-01
+Address: 286 Cedar Ln
+City: Houston   State: TX   ZIP: 77001   County: Harris
+Phone: 602-555-5174
+Plan selected: Sunrise Care HMO (SYN-H0001-00X)
+PCP: Dr. Neha Kulkarni
+Election: IEP   Sep reason: -   Signed: Yes
+Requested effective date: 2026-12-01
+Notes: -
+Attachment A (Medicare card copy): GARCIA THOMAS / DOB 1962-01-03 / SEX F / MBI SYNTC7BYJ7 / PART A 2027-01-01 / PART B 2027-01-01
+Attachment B (proof of address): 286 Cedar Ln Houston TX 77001

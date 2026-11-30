@@ -1,0 +1,29 @@
+{
+ "form": {
+  "first_name": "Susan",
+  "last_name": "Mooer",
+  "dob": "1942-01-22",
+  "sex": "M",
+  "mbi": "SYNL3CLKBW",
+  "part_a_eff": "2007-01-01",
+  "part_b_eff": "2007-01-01",
+  "address": "912 Pine Rd",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77002",
+  "county": "Harris",
+  "phone": "602-555-7090",
+  "plan_name": "Sunrise Care HMO",
+  "plan_id": "SYN-H0001-001",
+  "pcp_name": "Dr. Maya Iyer",
+  "election_type": "AEP",
+  "sep_reason": "",
+  "election_date": "2026-11-30",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "MOOER SUSAN / DOB 1942-01-22 / SEX M / MBI SYNL3CLKBW / PART A 2007-01-01 / PART B 2007-01-01"
+ }
+}

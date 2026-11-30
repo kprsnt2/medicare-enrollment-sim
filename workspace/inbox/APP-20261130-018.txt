@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-11-30
+Name: LEE, MARY
+DOB: 1945-03-03   Sex: F
+Medicare No: SYNBUWKHDZ
+Part A effective: 2010-03-01   Part B effective: 2010-03-01
+Address: 698 Oak St
+City: Chicago   State: IL   ZIP: 60603   County: Cook
+Phone: 713-555-1584
+Plan selected: Lakeshore Prime HMO (SYN-H0002-001)
+PCP: Dr. Priya Nair
+Election: AEP   Sep reason: -   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): LEE MARY / DOB 1945-03-03 / SEX F / MBI SYNBUWKHDZ / PART A 2010-03-01 / PART B 2010-03-01
+Attachment B (proof of address): 698 Oak St Chicago IL 60603
