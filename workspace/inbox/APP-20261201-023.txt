@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-01
+Name: JOHNSON, JOHN
+DOB: 1940-03-06   Sex: F
+Medicare No: SYNY8AJ8JH
+Part A effective: 2005-03-01   Part B effective: 2005-03-01
+Address: 533 Hill St
+City: Chicago   State: IL   ZIP: 33102   County: Cook
+Phone: 305-555-3931
+Plan selected: Lakeshore Prime HMO (SYN-H0002-001)
+PCP: Dr. Priya Nair
+Election: AEP   Sep reason: -   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): JOHNSON JOHN / DOB 1940-03-06 / SEX F / MBI SYNY8AJ8JH / PART A 2005-03-01 / PART B 2005-03-01
+Attachment B (proof of address): 533 Hill St Chicago IL 60601

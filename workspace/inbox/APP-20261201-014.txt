@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-01
+Name: JOHNSON, THOMAS
+DOB: 1934-06-27   Sex: F
+Medicare No: SYNY8XFR7B
+Part A effective: 1999-06-01   Part B effective: 1999-06-01
+Address: 107 Oak St
+City: Austin   State: TX   ZIP: 78701   County: Travis
+Phone: 713-555-1783
+Plan selected: Sunrise Choice PPO (SYN-H0001-002)
+PCP: -
+Election: AEP   Sep reason: -   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): JOHNSON THOMAS / DOB 1934-06-27 / SEX F / MBI SYNY8XFR7B / PART A 1999-06-01 / PART B 1999-06-01
+Attachment B (proof of address): 107 Oak St Austin TX 78701

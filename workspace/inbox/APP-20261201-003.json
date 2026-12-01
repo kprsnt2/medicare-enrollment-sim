@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Karen",
+  "last_name": "Wilson",
+  "dob": "1949-03-23",
+  "sex": "F",
+  "mbi": "SYNZP3DRHL",
+  "part_a_eff": "2014-03-01",
+  "part_b_eff": "2014-03-01",
+  "address": "838 Cedar Ln",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77002",
+  "county": "Harris",
+  "phone": "512-555-3960",
+  "plan_name": "Sunrise Care HMO",
+  "plan_id": "SYN-H0001-00X",
+  "pcp_name": "Dr. Alan Rao",
+  "election_type": "AEP",
+  "sep_reason": "",
+  "election_date": "2026-12-01",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "WILSON KAREN / DOB 1949-03-23 / SEX F / MBI SYNZP3DRHL / PART A 2014-03-01 / PART B 2014-03-01",
+  "address_proof": "838 Cedar Ln Houston TX 77002"
+ }
+}

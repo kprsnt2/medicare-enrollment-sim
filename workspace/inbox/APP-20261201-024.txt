@@ -1,0 +1,15 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-01
+Name: JONES, THOMAS
+DOB: 1947-06-14   Sex: M
+Medicare No: SYNAB6XXSD
+Part A effective: 2012-06-01   Part B effective: 2012-06-01
+Address: 853 Lakeview Dr
+City: Austin   State: TX   ZIP: 78702   County: Travis
+Phone: 713-555-6523
+Plan selected: Sunrise Care HMO (SYN-H0001-001)
+PCP: Dr. Maya Iyre
+Election: AEP   Sep reason: -   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment B (proof of address): 853 Lakeview Dr Austin TX 78702

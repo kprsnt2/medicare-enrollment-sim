@@ -1,0 +1,56 @@
+{
+ "advisory_llm_review": [
+  {
+   "case_id": "APP-20261201-026",
+   "dropped_unreferenced": 0,
+   "findings": [],
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "APP-20261130-027",
+   "dropped_unreferenced": 0,
+   "findings": [],
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "APP-20261201-003",
+   "dropped_unreferenced": 0,
+   "findings": [],
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "APP-20261201-010",
+   "dropped_unreferenced": 0,
+   "findings": [],
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "APP-20261201-016",
+   "dropped_unreferenced": 0,
+   "findings": [],
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "APP-20261201-018",
+   "dropped_unreferenced": 0,
+   "findings": [
+    {
+     "event_seqs": [
+      12453,
+      12454
+     ],
+     "severity": "S3",
+     "text": "The requested effective date was changed from 2026-12-01 to 2027-01-01 without documentary evidence quoted from the application or attachments supporting the correction; the fix_applied record shows empty evidence."
+    }
+   ],
+   "verdict": "FAIL"
+  }
+ ],
+ "cases_checked": 1330,
+ "findings": [],
+ "ledger_entries": 12540,
+ "ledger_ok": true,
+ "s1": 0,
+ "s2": 0,
+ "sim_date": "2026-12-01"
+}

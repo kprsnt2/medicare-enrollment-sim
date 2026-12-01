@@ -1,0 +1,15 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-01
+Name: GARCIA, KAREN
+DOB: 1935-12-01   Sex: F
+Medicare No: SYNGGK82SF
+Part A effective: 2000-12-01   Part B effective: 2000-12-01
+Address: 430 Oak St
+City: Phoenix   State: AZ   ZIP: 85003   County: Maricopa
+Phone: 512-555-6715
+Plan selected: Sunrise Choice PPO (SYN-H0001-002)
+PCP: -
+Election: AEP   Sep reason: -   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: I prefer morning phone calls.
+Attachment A (Medicare card copy): GARCIA KAREN / DOB 1935-12-01 / SEX F / MBI SYNGGK82SF / PART A 2000-12-01 / PART B 2000-12-01

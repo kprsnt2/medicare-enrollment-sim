@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-01
+Name: MARTIN, THOMAS
+DOB: 1931-02-25   Sex: F
+Medicare No: SYNSHHLGZW
+Part A effective: 1996-02-01   Part B effective: 1996-02-01
+Address: 308 Hill St
+City: Austin   State: TX   ZIP: 78702   County: Travis
+Phone: 512-555-0401
+Plan selected: Sunrise Care HMO (SYN-H0001-001)
+PCP: Dr. Neha Kulkarni
+Election: AEP   Sep reason: -   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): MARTIN THOMAS / DOB 1931-02-25 / SEX F / MBI SYNSHHLGZW / PART A 1996-02-01 / PART B 1996-02-01
+Attachment B (proof of address): 308 Hill St Austin TX 78702

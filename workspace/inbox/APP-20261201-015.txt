@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-01
+Name: MOOER, WILLIAM
+DOB: 1961-10-02   Sex: F
+Medicare No: SYNRDUV5ML
+Part A effective: 2026-10-01   Part B effective: 2026-10-01
+Address: 472 Pine Rd
+City: Miami   State: FL   ZIP: 33103   County: Miami-Dade
+Phone: 602-555-1805
+Plan selected: Palmetto Gold PPO (SYN-H0003-001)
+PCP: -
+Election: IEP   Sep reason: -   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): MOOER WILLIAM / DOB 1961-10-02 / SEX F / MBI SYNRDUV5ML / PART A 2026-10-01 / PART B 2026-10-01
+Attachment B (proof of address): 472 Pine Rd Miami FL 33103

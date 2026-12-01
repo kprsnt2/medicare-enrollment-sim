@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Nancy",
+  "last_name": "Williams",
+  "dob": "1948-03-03",
+  "sex": "F",
+  "mbi": "SYNK7HPB63",
+  "part_a_eff": "2013-03-01",
+  "part_b_eff": "2013-03-01",
+  "address": "741 Hill St",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "33103",
+  "county": "Miami-Dade",
+  "phone": "713-555-1933",
+  "plan_name": "Palmetto Gold PPO",
+  "plan_id": "SYN-H0003-001",
+  "pcp_name": "",
+  "election_type": "AEP",
+  "sep_reason": "",
+  "election_date": "2026-12-01",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "WILLIAMS NANCY / DOB 1948-03-03 / SEX F / MBI SYNK7HPB63 / PART A 2013-03-01 / PART B 2013-03-01",
+  "address_proof": "741 Hill St Miami FL 33103"
+ }
+}

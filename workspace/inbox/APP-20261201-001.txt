@@ -1,0 +1,15 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-01
+Name: LOPEZ, ROBERT
+DOB: 1941-07-03   Sex: F
+Medicare No: SYNEVEQH86
+Part A effective: 2006-07-01   Part B effective: 2006-07-01
+Address: 53 Elm St
+City: Miami   State: FL   ZIP: 33102   County: Miami-Dade
+Phone: 512-555-7408
+Plan selected: Palmetto Gold PPO (SYN-H0003-001)
+PCP: -
+Election: AEP   Sep reason: -   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment B (proof of address): 53 Elm St Miami FL 33102

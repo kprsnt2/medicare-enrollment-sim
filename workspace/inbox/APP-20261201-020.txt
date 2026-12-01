@@ -1,0 +1,15 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-01
+Name: HERNANDEZ, HELEN
+DOB: 1945-09-10   Sex: M
+Medicare No: SYNVBMTSU5
+Part A effective: 2010-09-01   Part B effective: 2010-09-01
+Address: 16 Maple Ave
+City: Phoenix   State: AZ   ZIP: 85002   County: Maricopa
+Phone: 305-555-7784
+Plan selected: Palmetto Gold PPO (SYN-H0003-001)
+PCP: -
+Election: AEP   Sep reason: -   Signed: No
+Requested effective date: 2027-01-01
+Notes: -
+Attachment B (proof of address): 16 Maple Ave Phoenix AZ 85002

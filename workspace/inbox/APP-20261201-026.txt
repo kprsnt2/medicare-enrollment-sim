@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-01
+Name: DAVIS, THOMAS
+DOB: 1943-10-02   Sex: F
+Medicare No: SYNSWY93EP
+Part A effective: 2008-10-01   Part B effective: 2008-10-01
+Address: 480 Pine Rd
+City: Houston   State: TX   ZIP: 77003   County: Harris
+Phone: 305-555-9576
+Plan selected: Sunrise Choice PPO (SYN-H0001-002)
+PCP: -
+Election: OEP   Sep reason: -   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: My employer coverage ended last month.
+Attachment A (Medicare card copy): DAVIS THOMAS / DOB 1943-10-02 / SEX F / MBI SYNSWY93EP / PART A 2008-10-01 / PART B 2008-10-01
+Attachment B (proof of address): 480 Pine Rd Houston TX 77003

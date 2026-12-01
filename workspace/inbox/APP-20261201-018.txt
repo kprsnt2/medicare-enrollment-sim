@@ -1,0 +1,15 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-01
+Name: GARCIA, BETTY
+DOB: 1955-06-10   Sex: M
+Medicare No: SYNLQQS6Q4
+Part A effective: 2020-06-01   Part B effective: 2020-06-01
+Address: 559 Park Ave
+City: Chicago   State: IL   ZIP: 60602   County: Cook
+Phone: 305-555-5203
+Plan selected: Lakeshore Prime HMO (SYN-H0002-001)
+PCP: Dr. Laura Weiss
+Election: AEP   Sep reason: -   Signed: Yes
+Requested effective date: 2026-12-01
+Notes: -
+Attachment B (proof of address): 559 Park Ave Chicago IL 60602
