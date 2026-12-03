@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-02
+Name: WILLIAMS, JAMES
+DOB: 1932-01-27   Sex: F
+Medicare No: SYNDD5LLWE
+Part A effective: 1997-01-01   Part B effective: 1997-01-01
+Address: 450 Elm St
+City: Chicago   State: IL   ZIP: 60601   County: Cook
+Phone: 713-555-8046
+Plan selected: Lakeshore Prime HMO (SYN-H0002-001)
+PCP: Dr. Laura Weiss
+Election: AEP   Sep reason: -   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): WILLIAMS JAMES / DOB 1932-01-27 / SEX F / MBI SYNDD5LLWE / PART A 1997-01-01 / PART B 1997-01-01
+Attachment B (proof of address): 450 Elm St Chicago IL 60601

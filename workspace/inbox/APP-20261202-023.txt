@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-02
+Name: JACKSON, ROBERT
+DOB: 1938-12-10   Sex: F
+Medicare No: SYNUBSTSHV
+Part A effective: 2003-12-01   Part B effective: 2003-12-01
+Address: 593 Oak St
+City: Austin   State: TX   ZIP: 78701   County: Travis
+Phone: 512-555-4330
+Plan selected: Sunrise Choice PPO (SYN-H0001-00X)
+PCP: -
+Election: AEP   Sep reason: -   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): JACKSON ROBERT / DOB 1938-12-10 / SEX F / MBI SYNUBSTSHV / PART A 2003-12-01 / PART B 2003-12-01
+Attachment B (proof of address): 593 Oak St Austin TX 78701

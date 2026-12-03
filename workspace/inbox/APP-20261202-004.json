@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "John",
+  "last_name": "Garcia",
+  "dob": "1932-08-21",
+  "sex": "F",
+  "mbi": "SYNJN7656T",
+  "part_a_eff": "1997-08-01",
+  "part_b_eff": "1997-08-01",
+  "address": "569 Hill St",
+  "city": "Austin",
+  "state": "TX",
+  "zip": "78703",
+  "county": "Travis",
+  "phone": "305-555-0501",
+  "plan_name": "Sunrise Choice PPO",
+  "plan_id": "SYN-H0001-002",
+  "pcp_name": "",
+  "election_type": "AEP",
+  "sep_reason": "",
+  "election_date": "2026-12-02",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "GARCIA JOHN / DOB 1932-08-21 / SEX F / MBI SYNJN7656T / PART A 1997-08-01 / PART B 1997-08-01",
+  "address_proof": "569 Hill St Austin TX 78703"
+ }
+}

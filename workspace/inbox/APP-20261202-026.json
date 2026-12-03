@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Susan",
+  "last_name": "aMrtinez",
+  "dob": "1939-03-25",
+  "sex": "F",
+  "mbi": "SYNJG8RN7F",
+  "part_a_eff": "2004-03-01",
+  "part_b_eff": "2004-03-01",
+  "address": "74 Pine Rd",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "33103",
+  "county": "Miami-Dade",
+  "phone": "713-555-4477",
+  "plan_name": "Palmetto Gold PPO",
+  "plan_id": "SYN-H0003-001",
+  "pcp_name": "",
+  "election_type": "AEP",
+  "sep_reason": "",
+  "election_date": "2026-12-02",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "I prefer morning phone calls.",
+ "attachments": {
+  "card_text": "AMRTINEZ SUSAN / DOB 1939-03-25 / SEX F / MBI SYNJG8RN7F / PART A 2004-03-01 / PART B 2004-03-01",
+  "address_proof": "74 Pine Rd Miami FL 33103"
+ }
+}

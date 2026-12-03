@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "David",
+  "last_name": "Dvais",
+  "dob": "1944-06-02",
+  "sex": "M",
+  "mbi": "SYN9KUNA4Q",
+  "part_a_eff": "2009-06-01",
+  "part_b_eff": "2009-06-01",
+  "address": "484 Park Ave",
+  "city": "Phoenix",
+  "state": "AZ",
+  "zip": "85003",
+  "county": "Maricopa",
+  "phone": "305-555-8388",
+  "plan_name": "Desert Bloom HMO",
+  "plan_id": "SYN-H0003-002",
+  "pcp_name": "Dr. Joel Park",
+  "election_type": "AEP",
+  "sep_reason": "",
+  "election_date": "2026-12-02",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "Please send materials in large print.",
+ "attachments": {
+  "card_text": "DVAIS DAVID / DOB 1944-06-02 / SEX M / MBI SYN9KUNA4Q / PART A 2009-06-01 / PART B 2009-06-01",
+  "address_proof": "484 Park Ave Phoenix AZ 85003"
+ }
+}

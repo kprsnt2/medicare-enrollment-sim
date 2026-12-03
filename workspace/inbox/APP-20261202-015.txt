@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-02
+Name: WILSON, DOROTHY
+DOB: 1930-10-18   Sex: F
+Medicare No: SYNBHENCAY
+Part A effective: 1995-10-01   Part B effective: 1995-10-01
+Address: 567 Hill St
+City: Houston   State: TX   ZIP: 77001   County: Harris
+Phone: 713-555-3061
+Plan selected: Sunrise Care HMO (SYN-H0001-001)
+PCP: Dr. Chris Doyel
+Election: AEP   Sep reason: -   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: My regular doctor is Dr. Chris Doyle at the clinic.
+Attachment A (Medicare card copy): WILSON DOROTHY / DOB 1930-10-18 / SEX F / MBI SYNBHENCAY / PART A 1995-10-01 / PART B 1995-10-01
+Attachment B (proof of address): 567 Hill St Houston TX 77001

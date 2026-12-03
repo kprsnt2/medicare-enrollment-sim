@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-02
+Name: WILLIAMS, WILLIAM
+DOB: 1939-03-19   Sex: M
+Medicare No: SYNUK9WAKN
+Part A effective: 2004-03-01   Part B effective: 2004-03-01
+Address: 78 Oak St
+City: Austin   State: TX   ZIP: 78701   County: Travis
+Phone: 512-555-8974
+Plan selected: Sunrise Care HMO (SYN-H0001-001)
+PCP: Dr. Chris Doyle
+Election: AEP   Sep reason: -   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): WILLIAMS WILLIAM / DOB 1939-03-19 / SEX M / MBI SYNUK9WAKN / PART A 2004-03-01 / PART B 2004-03-01
+Attachment B (proof of address): 78 Oak St Austin TX 78701

@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Patricia",
+  "last_name": "Thomas",
+  "dob": "1932-02-25",
+  "sex": "F",
+  "mbi": "SYNLL5EEWN",
+  "part_a_eff": "1997-02-01",
+  "part_b_eff": "1997-02-01",
+  "address": "257 Cedar Ln",
+  "city": "Chicago",
+  "state": "IL",
+  "zip": "78702",
+  "county": "Cook",
+  "phone": "312-555-4131",
+  "plan_name": "Lakeshore Prime HMO",
+  "plan_id": "SYN-H0002-001",
+  "pcp_name": "Dr. Laura Weiss",
+  "election_type": "AEP",
+  "sep_reason": "",
+  "election_date": "2026-12-02",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "THOMAS PATRICIA / DOB 1932-02-25 / SEX F / MBI SYNLL5EEWN / PART A 1997-02-01 / PART B 1997-02-01",
+  "address_proof": "257 Cedar Ln Chicago IL 60603"
+ }
+}

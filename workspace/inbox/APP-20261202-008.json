@@ -1,0 +1,29 @@
+{
+ "form": {
+  "first_name": "Patricia",
+  "last_name": "Martin",
+  "dob": "1957-12-28",
+  "sex": "F",
+  "mbi": "SYNC3W9DYR",
+  "part_a_eff": "2022-12-01",
+  "part_b_eff": "2022-12-01",
+  "address": "134 Oak St",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77003",
+  "county": "Harris",
+  "phone": "602-555-4803",
+  "plan_name": "Sunrise Care HMO",
+  "plan_id": "SYN-H0001-001",
+  "pcp_name": "Dr. Neha uKlkarni",
+  "election_type": "AEP",
+  "sep_reason": "",
+  "election_date": "2026-12-02",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "My regular doctor is Dr. Neha Kulkarni at the clinic.",
+ "attachments": {
+  "address_proof": "134 Oak St Houston TX 77003"
+ }
+}
