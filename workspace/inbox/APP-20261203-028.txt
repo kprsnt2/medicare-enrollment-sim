@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-03
+Name: HERNANDEZ, JOHN
+DOB: 1946-04-28   Sex: F
+Medicare No: SYNVYZHN3P
+Part A effective: 2011-04-01   Part B effective: 2011-04-01
+Address: 567 Oak St
+City: Chicago   State: IL   ZIP: 33101   County: Cook
+Phone: 602-555-8678
+Plan selected: Lakeshore Prime HMO (SYN-H0002-001)
+PCP: Dr. Tom Becker
+Election: AEP   Sep reason: -   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): HERNANDEZ JOHN / DOB 1946-04-28 / SEX F / MBI SYNVYZHN3P / PART A 2011-04-01 / PART B 2011-04-01
+Attachment B (proof of address): 567 Oak St Chicago IL 60601

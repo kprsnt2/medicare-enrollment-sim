@@ -1,0 +1,15 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-03
+Name: OJNES, LINDA
+DOB: 1942-05-26   Sex: M
+Medicare No: SYNGJXSFXF
+Part A effective: 2007-05-01   Part B effective: 2007-05-01
+Address: 249 Oak St
+City: Phoenix   State: AZ   ZIP: 85003   County: Maricopa
+Phone: 602-555-2415
+Plan selected: Sunrise Choice PPO (SYN-H0001-002)
+PCP: -
+Election: AEP   Sep reason: -   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): OJNES LINDA / DOB 1942-05-26 / SEX M / MBI SYNGJXSFXF / PART A 2007-05-01 / PART B 2007-05-01

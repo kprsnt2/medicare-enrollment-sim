@@ -1,0 +1,65 @@
+{
+ "advisory_llm_review": [
+  {
+   "case_id": "APP-20261203-004",
+   "dropped_unreferenced": 0,
+   "findings": [
+    {
+     "event_seqs": [
+      12992,
+      12993
+     ],
+     "severity": "S3",
+     "text": "The requested_effective_date was changed from 2026-12-01 to 2027-01-01 without quoted supporting evidence tied to the source documents; the fix_applied event shows empty evidence."
+    }
+   ],
+   "verdict": "FAIL"
+  },
+  {
+   "case_id": "APP-20261203-008",
+   "dropped_unreferenced": 0,
+   "findings": [],
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "APP-20261203-010",
+   "dropped_unreferenced": 0,
+   "findings": [],
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "APP-20261203-017",
+   "dropped_unreferenced": 0,
+   "findings": [],
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "APP-20261203-018",
+   "dropped_unreferenced": 0,
+   "findings": [],
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "APP-20261203-022",
+   "dropped_unreferenced": 0,
+   "findings": [
+    {
+     "event_seqs": [
+      13038,
+      13039
+     ],
+     "severity": "S3",
+     "text": "Election type was changed from OEP to AEP, but the applied evidence only quotes the original form entry ('Election: OEP ...') and does not provide documentary support that the applicant selected AEP. The change appears based on internal reasoning rather than quoted source evidence."
+    }
+   ],
+   "verdict": "FAIL"
+  }
+ ],
+ "cases_checked": 1390,
+ "findings": [],
+ "ledger_entries": 13124,
+ "ledger_ok": true,
+ "s1": 0,
+ "s2": 0,
+ "sim_date": "2026-12-03"
+}

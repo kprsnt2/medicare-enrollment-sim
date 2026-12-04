@@ -1,0 +1,27 @@
+{
+ "form": {
+  "first_name": "Barbara",
+  "last_name": "Jones",
+  "dob": "1945-02-24",
+  "sex": "F",
+  "mbi": "SYNJCVWFB9",
+  "part_a_eff": "2010-02-01",
+  "part_b_eff": "2010-02-01",
+  "address": "307 Maple Ave",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77002",
+  "county": "Harris",
+  "phone": "512-555-2809",
+  "plan_name": "Sunrise Care HMO",
+  "plan_id": "SYN-H0001-001",
+  "pcp_name": "Dr. Chris oDyle",
+  "election_type": "AEP",
+  "sep_reason": "",
+  "election_date": "2026-12-03",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {}
+}

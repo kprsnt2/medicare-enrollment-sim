@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-03
+Name: MARTIN, LINDA
+DOB: 1944-11-01   Sex: M
+Medicare No: SYNYRNLRGH
+Part A effective: 2009-11-01   Part B effective: 2009-11-01
+Address: 102 Oak St
+City: Houston   State: TX   ZIP: 77002   County: Harris
+Phone: 602-555-9289
+Plan selected: Palmetto Gold PPO (SYN-H0003-001)
+PCP: -
+Election: AEP   Sep reason: -   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): MARTIN LINDA / DOB 1944-11-01 / SEX M / MBI SYNYRNLRGH / PART A 2009-11-01 / PART B 2009-11-01
+Attachment B (proof of address): 102 Oak St Houston TX 77002

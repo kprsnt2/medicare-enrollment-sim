@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-03
+Name: TAYLOR, WILLIAM
+DOB: 1939-07-13   Sex: M
+Medicare No: SYNF75ZWBW
+Part A effective: 2004-07-01   Part B effective: 2004-07-01
+Address: 910 Pine Rd
+City: Phoenix   State: AZ   ZIP: 85001   County: Maricopa
+Phone: 602-555-1663
+Plan selected: Palmetto Gold PPO (SYN-H0003-001)
+PCP: -
+Election: AEP   Sep reason: -   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): TAYLOR WILLIAM / DOB 1939-07-13 / SEX M / MBI SYNF75ZWBW / PART A 2004-07-01 / PART B 2004-07-01
+Attachment B (proof of address): 910 Pine Rd Phoenix AZ 85001

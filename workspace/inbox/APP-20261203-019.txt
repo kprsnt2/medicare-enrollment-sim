@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-03
+Name: JOHNSON, PATRICIA
+DOB: 1932-06-05   Sex: M
+Medicare No: SYNYRCTM59
+Part A effective: 1997-06-01   Part B effective: 1997-06-01
+Address: 162 Pine Rd
+City: Phoenix   State: AZ   ZIP: 85003   County: Maricopa
+Phone: 602-555-2764
+Plan selected: Palmetto Gold PPO (SYN-H0003-001)
+PCP: -
+Election: AEP   Sep reason: -   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: Please send materials in large print.
+Attachment A (Medicare card copy): JOHNSON PATRICIA / DOB 1932-06-05 / SEX M / MBI SYNYRCTM59 / PART A 1997-06-01 / PART B 1997-06-01
+Attachment B (proof of address): 162 Pine Rd Phoenix AZ 85003

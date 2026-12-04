@@ -1,0 +1,15 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-03
+Name: ANDERSON, RICHARD
+DOB: 1932-01-15   Sex: M
+Medicare No: SYNABMMASB
+Part A effective: 1997-01-01   Part B effective: 1997-01-01
+Address: 798 Maple Ave
+City: Chicago   State: IL   ZIP: 60603   County: Cook
+Phone: 512-555-8681
+Plan selected: Lakeshore Prime HMO (SYN-H0002-001)
+PCP: Dr. Priya Nair
+Election: AEP   Sep reason: -   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment B (proof of address): 798 Maple Ave Chicago IL 60603

@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-03
+Name: ANDERSON, LINDA
+DOB: 1943-02-14   Sex: M
+Medicare No: SYNN46AS8N
+Part A effective: 2008-02-01   Part B effective: 2008-02-01
+Address: 206 Cedar Ln
+City: Houston   State: TX   ZIP: 77001   County: Harris
+Phone: 312-555-0495
+Plan selected: Sunrise Choice PPO (SYN-H0001-002)
+PCP: -
+Election: OEP   Sep reason: -   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): ANDERSON LINDA / DOB 1943-02-14 / SEX M / MBI SYNN46AS8N / PART A 2008-02-01 / PART B 2008-02-01
+Attachment B (proof of address): 206 Cedar Ln Houston TX 77001

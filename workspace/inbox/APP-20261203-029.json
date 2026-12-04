@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Patricia",
+  "last_name": "Thomas",
+  "dob": "1934-09-04",
+  "sex": "M",
+  "mbi": "SYN5K4WCAA",
+  "part_a_eff": "1999-09-01",
+  "part_b_eff": "1999-09-01",
+  "address": "622 Hill St",
+  "city": "Chicago",
+  "state": "IL",
+  "zip": "60603",
+  "county": "Cook",
+  "phone": "305-555-3959",
+  "plan_name": "Lakeshore Prime HMO",
+  "plan_id": "SYN-H0002-001",
+  "pcp_name": "Dr. Priya Nair",
+  "election_type": "AEP",
+  "sep_reason": "",
+  "election_date": "2026-12-03",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "Please send materials in large print.",
+ "attachments": {
+  "card_text": "THOMAS PATRICIA / DOB 1934-09-04 / SEX M / MBI SYN5K4WCAA / PART A 1999-09-01 / PART B 1999-09-01",
+  "address_proof": "622 Hill St Chicago IL 60603"
+ }
+}

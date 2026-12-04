@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-03
+Name: BROWN, SUSAN
+DOB: 1946-04-05   Sex: F
+Medicare No: SYN8WABJRW
+Part A effective: 2011-04-01   Part B effective: 2011-04-01
+Address: 722 Maple Ave
+City: Chicago   State: IL   ZIP: 60602   County: Cook
+Phone: 312-555-9949
+Plan selected: Desert Bloom HMO (SYN-H0003-002)
+PCP: Dr. Sam Ortiz
+Election: AEP   Sep reason: -   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): BROWN SUSAN / DOB 1946-04-05 / SEX F / MBI SYN8WABJRW / PART A 2011-04-01 / PART B 2011-04-01
+Attachment B (proof of address): 722 Maple Ave Chicago IL 60602

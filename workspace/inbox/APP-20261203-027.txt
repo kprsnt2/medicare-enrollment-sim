@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-03
+Name: HERNANDEZ, DOROTHY
+DOB: 1949-07-13   Sex: F
+Medicare No: SYNE273PT4
+Part A effective: 2014-07-01   Part B effective: 2014-07-01
+Address: 821 Oak St
+City: Phoenix   State: AZ   ZIP: 85003   County: Maricopa
+Phone: 312-555-8628
+Plan selected: Desert Bloom HMO (SYN-H0003-002)
+PCP: Dr. Hana Kim
+Election: AEP   Sep reason: -   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: I prefer morning phone calls.
+Attachment A (Medicare card copy): HERNANDEZ DOROTHY / DOB 1949-07-13 / SEX F / MBI SYNE273PT4 / PART A 2014-07-01 / PART B 2014-07-01
+Attachment B (proof of address): 821 Oak St Phoenix AZ 85003

@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-03
+Name: THOMPSON, JOSEPH
+DOB: 1931-08-12   Sex: M
+Medicare No: SYNCABQ535
+Part A effective: 1996-08-01   Part B effective: 1996-08-01
+Address: 310 Elm St
+City: Austin   State: TX   ZIP: 85003   County: Travis
+Phone: 602-555-0890
+Plan selected: Sunrise Care HMO (SYN-H0001-001)
+PCP: Dr. Alan Rao
+Election: AEP   Sep reason: -   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: Please send materials in large print.
+Attachment A (Medicare card copy): THOMPSON JOSEPH / DOB 1931-08-12 / SEX M / MBI SYNCABQ535 / PART A 1996-08-01 / PART B 1996-08-01
+Attachment B (proof of address): 310 Elm St Austin TX 78702

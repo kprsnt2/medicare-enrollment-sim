@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-03
+Name: JONES, DAVID
+DOB: 1937-07-02   Sex: M
+Medicare No: SYNCU6GUM6
+Part A effective: 2002-07-01   Part B effective: 2002-07-01
+Address: 53 Elm St
+City: Chicago   State: IL   ZIP: 60601   County: Cook
+Phone: 713-555-9334
+Plan selected: Lakeshore Prime HMO (SYN-H0002-00X)
+PCP: Dr. Laura Weiss
+Election: AEP   Sep reason: -   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): JONES DAVID / DOB 1937-07-02 / SEX M / MBI SYNCU6GUM6 / PART A 2002-07-01 / PART B 2002-07-01
+Attachment B (proof of address): 53 Elm St Chicago IL 60601

@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-03
+Name: MOORE, JOSEPH
+DOB: 1933-08-09   Sex: F
+Medicare No: SYN8KXW2CS
+Part A effective: 1998-08-01   Part B effective: 1998-08-01
+Address: 490 Oak St
+City: Austin   State: TX   ZIP: 78701   County: Travis
+Phone: 713-555-2588
+Plan selected: Sunrise Care HMO (SYN-H0001-001)
+PCP: Dr. Neha Kulkarni
+Election: AEP   Sep reason: -   Signed: No
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): MOORE JOSEPH / DOB 1933-08-09 / SEX F / MBI SYN8KXW2CS / PART A 1998-08-01 / PART B 1998-08-01
+Attachment B (proof of address): 490 Oak St Austin TX 78701

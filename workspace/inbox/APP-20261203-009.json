@@ -1,0 +1,29 @@
+{
+ "form": {
+  "first_name": "Karen",
+  "last_name": "Martin",
+  "dob": "1940-01-08",
+  "sex": "F",
+  "mbi": "SYNPSBAXJ4",
+  "part_a_eff": "2005-01-01",
+  "part_b_eff": "2005-01-01",
+  "address": "83 Lakeview Dr",
+  "city": "Chicago",
+  "state": "IL",
+  "zip": "60603",
+  "county": "Cook",
+  "phone": "512-555-8124",
+  "plan_name": "Lakeshore Prime HMO",
+  "plan_id": "SYN-H0002-001",
+  "pcp_name": "Dr. Tom Becker",
+  "election_type": "AEP",
+  "sep_reason": "",
+  "election_date": "2026-12-03",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "Please send materials in large print.",
+ "attachments": {
+  "card_text": "MARTIN KAREN / DOB 1940-01-08 / SEX F / MBI SYNPSBAXJ4 / PART A 2005-01-01 / PART B 2005-01-01"
+ }
+}
