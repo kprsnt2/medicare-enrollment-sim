@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Robert",
+  "last_name": "Martin",
+  "dob": "1943-11-23",
+  "sex": "F",
+  "mbi": "SYNCALCXHX",
+  "part_a_eff": "2008-11-01",
+  "part_b_eff": "2008-11-01",
+  "address": "578 Lakeview Dr",
+  "city": "Chicago",
+  "state": "IL",
+  "zip": "60603",
+  "county": "Cook",
+  "phone": "512-555-6991",
+  "plan_name": "Lakeshore Prime HMO",
+  "plan_id": "SYN-H0002-001",
+  "pcp_name": "Dr. Laura Weiss",
+  "election_type": "AEP",
+  "sep_reason": "",
+  "election_date": "2026-12-04",
+  "requested_effective_date": "2026-12-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "MARTIN ROBERT / DOB 1943-11-23 / SEX F / MBI SYNCALCXHX / PART A 2008-11-01 / PART B 2008-11-01",
+  "address_proof": "578 Lakeview Dr Chicago IL 60603"
+ }
+}

@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-04
+Name: LEE, PATRICIA
+DOB: 1947-03-13   Sex: F
+Medicare No: SYNJQN7VU6
+Part A effective: 2012-03-01   Part B effective: 2012-03-01
+Address: 519 Pine Rd
+City: Chicago   State: IL   ZIP: 60603   County: Cook
+Phone: 713-555-3781
+Plan selected: Lakeshore Prime HMO (SYN-H0002-001)
+PCP: Dr. Priya Nair
+Election: AEP   Sep reason: -   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): LEE PATRICIA / DOB 1947-03-13 / SEX F / MBI SYNJQN7VU6 / PART A 2012-03-01 / PART B 2012-03-01
+Attachment B (proof of address): 519 Pine Rd Chicago IL 60603

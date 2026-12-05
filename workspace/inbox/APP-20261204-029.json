@@ -1,0 +1,29 @@
+{
+ "form": {
+  "first_name": "Joseph",
+  "last_name": "Anderson",
+  "dob": "1945-08-24",
+  "sex": "F",
+  "mbi": "SYNGE8A7GB",
+  "part_a_eff": "2010-08-01",
+  "part_b_eff": "2010-08-01",
+  "address": "379 Hill St",
+  "city": "Austin",
+  "state": "TX",
+  "zip": "78703",
+  "county": "Travis",
+  "phone": "312-555-3879",
+  "plan_name": "Sunrise Choice PPO",
+  "plan_id": "SYN-H0001-002",
+  "pcp_name": "",
+  "election_type": "AEP",
+  "sep_reason": "",
+  "election_date": "2026-12-04",
+  "requested_effective_date": "2027-01-01",
+  "signature": "N"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "ANDERSON JOSEPH / DOB 1945-08-24 / SEX F / MBI SYNGE8A7GB / PART A 2010-08-01 / PART B 2010-08-01"
+ }
+}

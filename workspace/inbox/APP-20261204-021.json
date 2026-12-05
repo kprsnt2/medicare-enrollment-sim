@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Helen",
+  "last_name": "Matrin",
+  "dob": "1957-03-21",
+  "sex": "M",
+  "mbi": "SYNGYXUQHF",
+  "part_a_eff": "2022-03-01",
+  "part_b_eff": "2022-03-01",
+  "address": "884 Elm St",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77003",
+  "county": "Harris",
+  "phone": "512-555-7301",
+  "plan_name": "Sunrise Care HMO",
+  "plan_id": "SYN-H0001-001",
+  "pcp_name": "Dr. Maya Iyer",
+  "election_type": "AEP",
+  "sep_reason": "",
+  "election_date": "2026-12-04",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "I prefer morning phone calls.",
+ "attachments": {
+  "card_text": "MATRIN HELEN / DOB 1957-03-21 / SEX M / MBI SYNGYXUQHF / PART A 2022-03-01 / PART B 2022-03-01",
+  "address_proof": "884 Elm St Houston TX 77003"
+ }
+}

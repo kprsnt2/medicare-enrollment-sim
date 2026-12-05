@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-04
+Name: SMITH, DOROTHY
+DOB: 1935-11-05   Sex: M
+Medicare No: SYNC3ZYUQZ
+Part A effective: 2000-11-01   Part B effective: 2000-11-01
+Address: 709 Elm St
+City: Austin   State: TX   ZIP: 77003   County: Travis
+Phone: 312-555-6028
+Plan selected: Sunrise Choice PPO (SYN-H0001-002)
+PCP: -
+Election: AEP   Sep reason: -   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): SMITH DOROTHY / DOB 1935-11-05 / SEX M / MBI SYNC3ZYUQZ / PART A 2000-11-01 / PART B 2000-11-01
+Attachment B (proof of address): 709 Elm St Austin TX 78702

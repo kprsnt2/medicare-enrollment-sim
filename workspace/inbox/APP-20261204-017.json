@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Robert",
+  "last_name": "Garcia",
+  "dob": "1948-05-14",
+  "sex": "F",
+  "mbi": "SYNAYFT83Y",
+  "part_a_eff": "2013-05-01",
+  "part_b_eff": "2013-05-01",
+  "address": "306 Park Ave",
+  "city": "Austin",
+  "state": "TX",
+  "zip": "78703",
+  "county": "Travis",
+  "phone": "305-555-9780",
+  "plan_name": "Palmetto Gold PPO",
+  "plan_id": "SYN-H0003-001",
+  "pcp_name": "",
+  "election_type": "AEP",
+  "sep_reason": "",
+  "election_date": "2026-12-04",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "GARCIA ROBERT / DOB 1948-05-14 / SEX F / MBI SYNAYFT83Y / PART A 2013-05-01 / PART B 2013-05-01",
+  "address_proof": "306 Park Ave Austin TX 78703"
+ }
+}

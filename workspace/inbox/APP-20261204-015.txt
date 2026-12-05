@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-04
+Name: GARCIA, LINDA
+DOB: 1951-07-10   Sex: M
+Medicare No: SYNKAJ8KR8
+Part A effective: 2016-07-01   Part B effective: 2016-07-01
+Address: 549 Pine Rd
+City: Chicago   State: IL   ZIP: 60603   County: Cook
+Phone: 305-555-8530
+Plan selected: Lakeshore Prime HMO (SYN-H0002-001)
+PCP: Dr. Tom Becker
+Election: AEP   Sep reason: -   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): GARCIA LINDA / DOB 1951-07-10 / SEX M / MBI SYNKAJ8KR8 / PART A 2016-07-01 / PART B 2016-07-01
+Attachment B (proof of address): 549 Pine Rd Chicago IL 60603

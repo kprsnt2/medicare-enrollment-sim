@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-04
+Name: WILLIAMS, LINDA
+DOB: 1935-04-25   Sex: M
+Medicare No: SYNT4NR9R3
+Part A effective: 2000-04-01   Part B effective: 2000-04-01
+Address: 979 Lakeview Dr
+City: Phoenix   State: AZ   ZIP: 85002   County: Maricopa
+Phone: 312-555-5646
+Plan selected: Sunrise Choice PPO (SYN-H0001-002)
+PCP: -
+Election: AEP   Sep reason: -   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): WILLIAMS LINDA / DOB 1935-04-25 / SEX M / MBI SYNT4NR9R3 / PART A 2000-04-01 / PART B 2000-04-01
+Attachment B (proof of address): 979 Lakeview Dr Phoenix AZ 85002

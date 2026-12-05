@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Joseph",
+  "last_name": "Wilson",
+  "dob": "1962-01-27",
+  "sex": "M",
+  "mbi": "SYNR42REML",
+  "part_a_eff": "2027-01-01",
+  "part_b_eff": "2027-01-01",
+  "address": "305 Cedar Ln",
+  "city": "Chicago",
+  "state": "IL",
+  "zip": "60601",
+  "county": "Cook",
+  "phone": "512-555-0772",
+  "plan_name": "Lakeshore Prime HMO",
+  "plan_id": "SYN-H0002-001",
+  "pcp_name": "Dr. Laura Weiss",
+  "election_type": "IEP",
+  "sep_reason": "",
+  "election_date": "2026-12-04",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "Please send materials in large print.",
+ "attachments": {
+  "card_text": "WILSON JOSEPH / DOB 1962-01-27 / SEX M / MBI SYNR42REML / PART A 2027-01-01 / PART B 2027-01-01",
+  "address_proof": "305 Cedar Ln Chicago IL 60601"
+ }
+}

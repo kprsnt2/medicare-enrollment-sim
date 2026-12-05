@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-04
+Name: TAYLOR, JOHN
+DOB: 1948-09-07   Sex: F
+Medicare No: SYNKAF4AGH
+Part A effective: 2013-09-01   Part B effective: 2013-09-01
+Address: 150 Pine Rd
+City: Chicago   State: IL   ZIP: 60603   County: Cook
+Phone: 602-555-0113
+Plan selected: Lakeshore Prime HMO (SYN-H0002-001)
+PCP: Dr. Priya Nair
+Election: AEP   Sep reason: -   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): TAYLOR JOHN / DOB 1948-09-07 / SEX F / MBI SYNKAF4AGH / PART A 2013-09-01 / PART B 2013-09-01
+Attachment B (proof of address): 150 Pine Rd Chicago IL 60603

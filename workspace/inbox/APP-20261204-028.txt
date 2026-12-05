@@ -1,0 +1,15 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-04
+Name: BROWN, BARBARA
+DOB: 1950-09-07   Sex: F
+Medicare No: SYNGSYAWZA
+Part A effective: 2015-09-01   Part B effective: 2015-09-01
+Address: 430 Pine Rd
+City: Phoenix   State: AZ   ZIP: 85002   County: Maricopa
+Phone: 312-555-5560
+Plan selected: Desert Bloom HMO (SYN-H0003-002)
+PCP: Dr. Hana Kmi
+Election: AEP   Sep reason: -   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: My regular doctor is Dr. Hana Kim at the clinic.
+Attachment A (Medicare card copy): BROWN BARBARA / DOB 1950-09-07 / SEX F / MBI SYNGSYAWZA / PART A 2015-09-01 / PART B 2015-09-01

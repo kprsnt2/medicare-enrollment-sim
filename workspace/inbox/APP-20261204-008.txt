@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-04
+Name: JOHNSON, MARY
+DOB: 1941-11-14   Sex: M
+Medicare No: SYNJPRDLSD
+Part A effective: 2006-11-01   Part B effective: 2006-11-01
+Address: 234 Oak St
+City: Phoenix   State: AZ   ZIP: 85003   County: Maricopa
+Phone: 512-555-0573
+Plan selected: Lakeshore Prime HMO (SYN-H0002-001)
+PCP: Dr. Priya Nair
+Election: AEP   Sep reason: -   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: Please send materials in large print.
+Attachment A (Medicare card copy): JOHNSON MARY / DOB 1941-11-14 / SEX M / MBI SYNJPRDLSD / PART A 2006-11-01 / PART B 2006-11-01
+Attachment B (proof of address): 234 Oak St Phoenix AZ 85003
