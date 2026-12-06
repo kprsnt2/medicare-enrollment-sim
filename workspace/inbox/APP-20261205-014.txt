@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-05
+Name: WILSON, BETTY
+DOB: 1941-03-19   Sex: M
+Medicare No: SYN55AKQ24
+Part A effective: 2006-03-01   Part B effective: 2006-03-01
+Address: 828 Pine Rd
+City: Houston   State: TX   ZIP: 77002   County: Harris
+Phone: 602-555-1965
+Plan selected: Sunrise Choice PPO (SYN-H0001-002)
+PCP: -
+Election: AEP   Sep reason: -   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): WILSON BETTY / DOB 1941-03-19 / SEX M / MBI SYN55AKQ24 / PART A 2006-03-01 / PART B 2006-03-01
+Attachment B (proof of address): 828 Pine Rd Houston TX 77002

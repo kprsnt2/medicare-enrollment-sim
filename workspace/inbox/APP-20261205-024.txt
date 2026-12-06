@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-05
+Name: TAYLOR, MARY
+DOB: 1953-04-26   Sex: F
+Medicare No: SYNLMEHBMP
+Part A effective: 2018-04-01   Part B effective: 2018-04-01
+Address: 929 Oak St
+City: Houston   State: TX   ZIP: 77002   County: Harris
+Phone: 713-555-4315
+Plan selected: Sunrise Care HMO (SYN-H0001-00X)
+PCP: Dr. Maya Iyer
+Election: AEP   Sep reason: -   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): TAYLOR MARY / DOB 1953-04-26 / SEX F / MBI SYNLMEHBMP / PART A 2018-04-01 / PART B 2018-04-01
+Attachment B (proof of address): 929 Oak St Houston TX 77002

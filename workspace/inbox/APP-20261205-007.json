@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "William",
+  "last_name": "Martinze",
+  "dob": "1935-08-15",
+  "sex": "M",
+  "mbi": "SYNFPQN7X5",
+  "part_a_eff": "2000-08-01",
+  "part_b_eff": "2000-08-01",
+  "address": "596 Hill St",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77003",
+  "county": "Harris",
+  "phone": "602-555-9728",
+  "plan_name": "Sunrise Care HMO",
+  "plan_id": "SYN-H0001-001",
+  "pcp_name": "Dr. Chris Doyle",
+  "election_type": "AEP",
+  "sep_reason": "",
+  "election_date": "2026-12-05",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "I prefer morning phone calls.",
+ "attachments": {
+  "card_text": "MARTINZE WILLIAM / DOB 1935-08-15 / SEX M / MBI SYNFPQN7X5 / PART A 2000-08-01 / PART B 2000-08-01",
+  "address_proof": "596 Hill St Houston TX 77003"
+ }
+}

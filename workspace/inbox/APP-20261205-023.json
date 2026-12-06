@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Helen",
+  "last_name": "Smith",
+  "dob": "1941-10-25",
+  "sex": "F",
+  "mbi": "SYN8A6QDSD",
+  "part_a_eff": "2006-10-01",
+  "part_b_eff": "2006-10-01",
+  "address": "511 Cedar Ln",
+  "city": "Chicago",
+  "state": "IL",
+  "zip": "60603",
+  "county": "Cook",
+  "phone": "713-555-2015",
+  "plan_name": "Lakeshore Prime HMO",
+  "plan_id": "SYN-H0002-001",
+  "pcp_name": "Dr. Laura Weiss",
+  "election_type": "AEP",
+  "sep_reason": "",
+  "election_date": "2026-12-05",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "Thank you for your help.",
+ "attachments": {
+  "card_text": "SMITH HELEN / DOB 1941-10-25 / SEX F / MBI SYN8A6QDSD / PART A 2006-10-01 / PART B 2006-10-01",
+  "address_proof": "511 Cedar Ln Chicago IL 60603"
+ }
+}

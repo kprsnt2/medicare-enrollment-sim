@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-05
+Name: DAVIS, DAVID
+DOB: 1946-07-14   Sex: M
+Medicare No: SYNMU8WR3T
+Part A effective: 2011-07-01   Part B effective: 2011-07-01
+Address: 154 Cedar Ln
+City: Austin   State: TX   ZIP: 78703   County: Travis
+Phone: 713-555-7008
+Plan selected: Sunrise Care HMO (SYN-H0001-001)
+PCP: Dr. Chris Doyle
+Election: AEP   Sep reason: -   Signed: Yes
+Requested effective date: 2026-12-01
+Notes: -
+Attachment A (Medicare card copy): DAVIS DAVID / DOB 1946-07-14 / SEX M / MBI SYNMU8WR3T / PART A 2011-07-01 / PART B 2011-07-01
+Attachment B (proof of address): 154 Cedar Ln Austin TX 78703

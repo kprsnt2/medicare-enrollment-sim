@@ -1,0 +1,15 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-05
+Name: WILLIAMS, CHARLES
+DOB: 1950-10-27   Sex: F
+Medicare No: SYNMJP655Z
+Part A effective: 2015-10-01   Part B effective: 2015-10-01
+Address: 377 Hill St
+City: Phoenix   State: AZ   ZIP: 85001   County: Maricopa
+Phone: 305-555-0163
+Plan selected: Desert Bloom HMO (SYN-H0003-00X)
+PCP: Dr. Sam Ortiz
+Election: AEP   Sep reason: -   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: Please send materials in large print.
+Attachment A (Medicare card copy): WILLIAMS CHARLES / DOB 1950-10-27 / SEX F / MBI SYNMJP655Z / PART A 2015-10-01 / PART B 2015-10-01

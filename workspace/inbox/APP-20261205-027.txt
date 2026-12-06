@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-05
+Name: ANDERSON, KAREN
+DOB: 1946-04-10   Sex: M
+Medicare No: SYN72LJBCM
+Part A effective: 2011-04-01   Part B effective: 2011-04-01
+Address: 813 Maple Ave
+City: Chicago   State: IL   ZIP: 60601   County: Cook
+Phone: 602-555-8808
+Plan selected: Lakeshore Prime HMO (SYN-H0002-001)
+PCP: Dr. Tom Becker
+Election: AEP   Sep reason: -   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): ANDERSON KAREN / DOB 1946-04-10 / SEX M / MBI SYN72LJBCM / PART A 2011-04-01 / PART B 2011-04-01
+Attachment B (proof of address): 813 Maple Ave Chicago IL 60601

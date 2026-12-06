@@ -1,0 +1,29 @@
+{
+ "form": {
+  "first_name": "Charles",
+  "last_name": "Hernandez",
+  "dob": "1944-09-08",
+  "sex": "M",
+  "mbi": "SYNCG2Y6XD",
+  "part_a_eff": "2009-09-01",
+  "part_b_eff": "2009-09-01",
+  "address": "963 Park Ave",
+  "city": "Austin",
+  "state": "TX",
+  "zip": "33101",
+  "county": "Travis",
+  "phone": "305-555-7914",
+  "plan_name": "Sunrise Choice PPO",
+  "plan_id": "SYN-H0001-002",
+  "pcp_name": "",
+  "election_type": "AEP",
+  "sep_reason": "",
+  "election_date": "2026-12-05",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "address_proof": "963 Park Ave Austin TX 78703"
+ }
+}
