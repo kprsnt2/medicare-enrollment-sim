@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "John",
+  "last_name": "Hernandez",
+  "dob": "1933-01-11",
+  "sex": "F",
+  "mbi": "SYNLU4KYLL",
+  "part_a_eff": "1998-01-01",
+  "part_b_eff": "1998-01-01",
+  "address": "989 Pine Rd",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "33101",
+  "county": "Miami-Dade",
+  "phone": "602-555-6153",
+  "plan_name": "Palmetto Gold PPO",
+  "plan_id": "SYN-H0003-001",
+  "pcp_name": "",
+  "election_type": "AEP",
+  "sep_reason": "",
+  "election_date": "2026-12-06",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "I prefer morning phone calls.",
+ "attachments": {
+  "card_text": "HERNANDEZ JOHN / DOB 1933-01-11 / SEX F / MBI SYNLU4KYLL / PART A 1998-01-01 / PART B 1998-01-01",
+  "address_proof": "989 Pine Rd Miami FL 33101"
+ }
+}

@@ -1,0 +1,15 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-06
+Name: ANDERSON, LINDA
+DOB: 1942-10-24   Sex: F
+Medicare No: SYNH3P8UQR
+Part A effective: 2007-10-01   Part B effective: 2007-10-01
+Address: 282 Cedar Ln
+City: Chicago   State: IL   ZIP: 60603   County: Cook
+Phone: 512-555-9987
+Plan selected: Lakeshore Prime HMO (SYN-H0002-001)
+PCP: Dr. Laura Weiss
+Election: OEP   Sep reason: -   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: My old plan was discontinued.
+Attachment A (Medicare card copy): ANDERSON LINDA / DOB 1942-10-24 / SEX F / MBI SYNH3P8UQR / PART A 2007-10-01 / PART B 2007-10-01

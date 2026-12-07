@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-06
+Name: DAVIS, KAREN
+DOB: 1945-08-26   Sex: F
+Medicare No: SYN5W8STAX
+Part A effective: 2010-08-01   Part B effective: 2011-08-01
+Address: 45 Park Ave
+City: Austin   State: TX   ZIP: 78703   County: Travis
+Phone: 305-555-2290
+Plan selected: Sunrise Care HMO (SYN-H0001-001)
+PCP: Dr. Neha Kulkarni
+Election: AEP   Sep reason: -   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): DAVIS KAREN / DOB 1945-08-26 / SEX F / MBI SYN5W8STAX / PART A 2010-08-01 / PART B 2011-08-01
+Attachment B (proof of address): 45 Park Ave Austin TX 78703

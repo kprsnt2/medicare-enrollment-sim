@@ -1,0 +1,29 @@
+{
+ "form": {
+  "first_name": "David",
+  "last_name": "Davis",
+  "dob": "1947-05-05",
+  "sex": "M",
+  "mbi": "SYNDA4R3H9",
+  "part_a_eff": "2012-05-01",
+  "part_b_eff": "2012-05-01",
+  "address": "716 Maple Ave",
+  "city": "Chicago",
+  "state": "IL",
+  "zip": "60601",
+  "county": "Cook",
+  "phone": "602-555-3733",
+  "plan_name": "Lakeshore Prime HMO",
+  "plan_id": "SYN-H0002-001",
+  "pcp_name": "Dr. Priya Nair",
+  "election_type": "AEP",
+  "sep_reason": "",
+  "election_date": "2026-12-06",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "DAVIS DAVID / DOB 1947-05-05 / SEX M / MBI SYNDA4R3H9 / PART A 2012-05-01 / PART B 2012-05-01"
+ }
+}

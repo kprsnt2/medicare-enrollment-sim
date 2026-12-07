@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-06
+Name: THOMPSON, DAVID
+DOB: 1962-01-06   Sex: F
+Medicare No: SYN4N94UVK
+Part A effective: 2027-01-01   Part B effective: 2027-01-01
+Address: 395 Hill St
+City: Houston   State: TX   ZIP: 77002   County: Harris
+Phone: 305-555-1297
+Plan selected: Sunrise Choice PPO (SYN-H0001-002)
+PCP: -
+Election: IEP   Sep reason: -   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): THOMPSON DAVID / DOB 1962-01-06 / SEX F / MBI SYN4N94UVK / PART A 2027-01-01 / PART B 2027-01-01
+Attachment B (proof of address): 395 Hill St Houston TX 77002

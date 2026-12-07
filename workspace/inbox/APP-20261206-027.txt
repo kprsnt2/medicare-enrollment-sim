@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-06
+Name: MARTIN, THOMAS
+DOB: 1933-09-01   Sex: M
+Medicare No: SYN62QQWSE
+Part A effective: 1998-09-01   Part B effective: 1998-09-01
+Address: 493 Oak St
+City: Phoenix   State: AZ   ZIP: 85003   County: Maricopa
+Phone: 512-555-4810
+Plan selected: Palmetto Gold PPO (SYN-H0003-001)
+PCP: -
+Election: AEP   Sep reason: -   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): MARTIN THOMAS / DOB 1933-09-01 / SEX M / MBI SYN62QQWSE / PART A 1998-09-01 / PART B 1998-09-01
+Attachment B (proof of address): 493 Oak St Phoenix AZ 85003

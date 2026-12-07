@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-06
+Name: DAVIS, NANCY
+DOB: l9S6-O6-O7   Sex: F
+Medicare No: SYNB8KLKRZ
+Part A effective: 2021-06-01   Part B effective: 2021-06-01
+Address: 328 Elm St
+City: Houston   State: TX   ZIP: 77002   County: Harris
+Phone: 713-555-6722
+Plan selected: Sunrise Care HMO (SYN-H0001-001)
+PCP: Dr. Chris Doyle
+Election: AEP   Sep reason: -   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: I prefer morning phone calls.
+Attachment A (Medicare card copy): DAVIS NANCY / DOB 1956-06-07 / SEX F / MBI SYNB8KLKR2 / PART A 2021-06-01 / PART B 2021-06-01
+Attachment B (proof of address): 328 Elm St Houston TX 77002

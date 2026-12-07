@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Susan",
+  "last_name": "Johnson",
+  "dob": "1942-07-03",
+  "sex": "M",
+  "mbi": "SYNBL9BPAN",
+  "part_a_eff": "2007-07-01",
+  "part_b_eff": "2007-07-01",
+  "address": "343 Oak St",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "33103",
+  "county": "Miami-Dade",
+  "phone": "512-555-1498",
+  "plan_name": "Palmetto Gold PPO",
+  "plan_id": "SYN-H0003-001",
+  "pcp_name": "",
+  "election_type": "AEP",
+  "sep_reason": "",
+  "election_date": "2026-12-06",
+  "requested_effective_date": "2026-12-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "JOHNSON SUSAN / DOB 1942-07-03 / SEX M / MBI SYNBL9BPAN / PART A 2007-07-01 / PART B 2007-07-01",
+  "address_proof": "343 Oak St Miami FL 33103"
+ }
+}

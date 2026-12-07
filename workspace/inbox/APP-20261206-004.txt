@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-06
+Name: LOPEZ, CHARLES
+DOB: 1940-02-08   Sex: M
+Medicare No: SYNPLZXEQX
+Part A effective: 2005-02-01   Part B effective: 2005-02-01
+Address: 295 Pine Rd
+City: Houston   State: TX   ZIP: 77002   County: Harris
+Phone: 713-555-3402
+Plan selected: Desert Bloom HMO (SYN-H0003-002)
+PCP: Dr. Sam Ortiz
+Election: AEP   Sep reason: -   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): LOPEZ CHARLES / DOB 1940-02-08 / SEX M / MBI SYNPLZXEQX / PART A 2005-02-01 / PART B 2005-02-01
+Attachment B (proof of address): 295 Pine Rd Houston TX 77002

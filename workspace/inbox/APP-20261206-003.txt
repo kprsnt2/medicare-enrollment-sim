@@ -1,0 +1,15 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-06
+Name: GARCIA, PATRICIA
+DOB: 1955-03-10   Sex: F
+Medicare No: SYNV7SFKJV
+Part A effective: 2020-03-01   Part B effective: 2020-03-01
+Address: 613 Pine Rd
+City: Phoenix   State: AZ   ZIP: 85002   County: Maricopa
+Phone: 602-555-5880
+Plan selected: Desert Bloom HMO (SYN-H0003-002)
+PCP: Dr. Hana Kim
+Election: AEP   Sep reason: -   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: Thank you for your help.
+Attachment B (proof of address): 613 Pine Rd Phoenix AZ 85002
