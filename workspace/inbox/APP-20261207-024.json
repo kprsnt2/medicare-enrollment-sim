@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "David",
+  "last_name": "Hernandez",
+  "dob": "1938-02-01",
+  "sex": "F",
+  "mbi": "SYNHLB3MH7",
+  "part_a_eff": "2003-02-01",
+  "part_b_eff": "2003-02-01",
+  "address": "471 Park Ave",
+  "city": "Chicago",
+  "state": "IL",
+  "zip": "60603",
+  "county": "Cook",
+  "phone": "713-555-8281",
+  "plan_name": "Lakeshore Prime HMO",
+  "plan_id": "SYN-H0002-001",
+  "pcp_name": "Dr. Tom Becker",
+  "election_type": "AEP",
+  "sep_reason": "",
+  "election_date": "2026-12-07",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "HERNANDEZ DAVID / DOB 1938-02-01 / SEX F / MBI SYNHLB3MH7 / PART A 2003-02-01 / PART B 2003-02-01",
+  "address_proof": "471 Park Ave Chicago IL 60603"
+ }
+}

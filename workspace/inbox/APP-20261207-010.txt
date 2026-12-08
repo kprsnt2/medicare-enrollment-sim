@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-07
+Name: MOORE, MARY
+DOB: 1940-10-24   Sex: F
+Medicare No: SYNPDWG8WM
+Part A effective: 2005-10-01   Part B effective: 2005-10-01
+Address: 814 Elm St
+City: Miami   State: FL   ZIP: 33103   County: Miami-Dade
+Phone: 512-555-2143
+Plan selected: Palmetto Gold PPO (SYN-H0003-001)
+PCP: -
+Election: AEP   Sep reason: -   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: Please send materials in large print.
+Attachment A (Medicare card copy): MOORE MARY / DOB 1940-10-24 / SEX F / MBI SYNPDWG8WM / PART A 2005-10-01 / PART B 2005-10-01
+Attachment B (proof of address): 814 Elm St Miami FL 33103

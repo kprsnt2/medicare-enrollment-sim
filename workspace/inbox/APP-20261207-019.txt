@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-07
+Name: AMRTIN, DAVID
+DOB: 1958-04-20   Sex: M
+Medicare No: SYNQ3D8Y2P
+Part A effective: 2023-04-01   Part B effective: 2023-04-01
+Address: 693 Cedar Ln
+City: Chicago   State: IL   ZIP: 60603   County: Cook
+Phone: 602-555-2734
+Plan selected: Lakeshore Prime HMO (SYN-H0002-001)
+PCP: Dr. Priya Nair
+Election: AEP   Sep reason: -   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): AMRTIN DAVID / DOB 1958-04-20 / SEX M / MBI SYNQ3D8Y2P / PART A 2023-04-01 / PART B 2023-04-01
+Attachment B (proof of address): 693 Cedar Ln Chicago IL 60603

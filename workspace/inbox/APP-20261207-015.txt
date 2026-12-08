@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-07
+Name: MARTINEZ, CHARLES
+DOB: 1958-06-13   Sex: M
+Medicare No: SYNCLENXDL
+Part A effective: 2023-06-01   Part B effective: 2023-06-01
+Address: 697 Pine Rd
+City: Chicago   State: IL   ZIP: 60602   County: Cook
+Phone: 305-555-9155
+Plan selected: Lakeshore Prime HMO (SYN-H0002-00X)
+PCP: Dr. Priya Nair
+Election: AEP   Sep reason: -   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): MARTINEZ CHARLES / DOB 1958-06-13 / SEX M / MBI SYNCLENXDL / PART A 2023-06-01 / PART B 2023-06-01
+Attachment B (proof of address): 697 Pine Rd Chicago IL 60602

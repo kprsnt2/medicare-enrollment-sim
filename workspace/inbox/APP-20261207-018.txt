@@ -1,0 +1,15 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-07
+Name: GARCIA, WILLIAM
+DOB: 1939-12-16   Sex: M
+Medicare No: SYN5KQ7TPP
+Part A effective: 2004-12-01   Part B effective: 2004-12-01
+Address: 111 Maple Ave
+City: Austin   State: TX   ZIP: 78703   County: Travis
+Phone: 305-555-0245
+Plan selected: Sunrise Choice PPO (SYN-H0001-002)
+PCP: -
+Election: OEP   Sep reason: -   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: I moved to this county last month.
+Attachment A (Medicare card copy): GARCIA WILLIAM / DOB 1939-12-16 / SEX M / MBI SYN5KQ7TPP / PART A 2004-12-01 / PART B 2004-12-01

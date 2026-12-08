@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "William",
+  "last_name": "Jones",
+  "dob": "1941-06-24",
+  "sex": "M",
+  "mbi": "SYNRCFX7F3",
+  "part_a_eff": "2006-06-01",
+  "part_b_eff": "2006-06-01",
+  "address": "106 Cedar Ln",
+  "city": "Phoenix",
+  "state": "AZ",
+  "zip": "85001",
+  "county": "Maricopa",
+  "phone": "512-555-7849",
+  "plan_name": "Palmetto Gold PPO",
+  "plan_id": "SYN-H0003-001",
+  "pcp_name": "",
+  "election_type": "AEP",
+  "sep_reason": "",
+  "election_date": "2026-12-07",
+  "requested_effective_date": "2026-12-01",
+  "signature": "Y"
+ },
+ "notes": "Please send materials in large print.",
+ "attachments": {
+  "card_text": "JONES WILLIAM / DOB 1941-06-24 / SEX M / MBI SYNRCFX7F3 / PART A 2006-06-01 / PART B 2006-06-01",
+  "address_proof": "106 Cedar Ln Phoenix AZ 85001"
+ }
+}

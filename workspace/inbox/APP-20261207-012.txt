@@ -1,0 +1,15 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-07
+Name: WILSON, DOROTHY
+DOB: 1948-05-12   Sex: F
+Medicare No: SYNTDKSCN8
+Part A effective: 2013-05-01   Part B effective: 2014-05-01
+Address: 543 Hill St
+City: Houston   State: TX   ZIP: 77002   County: Harris
+Phone: 713-555-2134
+Plan selected: Sunrise Choice PPO (SYN-H0001-002)
+PCP: -
+Election: AEP   Sep reason: -   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: Please send materials in large print.
+Attachment B (proof of address): 543 Hill St Houston TX 77002

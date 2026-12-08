@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "William",
+  "last_name": "Miller",
+  "dob": "1950-03-28",
+  "sex": "M",
+  "mbi": "SYNKDUEKZS",
+  "part_a_eff": "2015-03-01",
+  "part_b_eff": "2015-03-01",
+  "address": "214 Elm St",
+  "city": "Austin",
+  "state": "TX",
+  "zip": "78702",
+  "county": "Travis",
+  "phone": "602-555-9574",
+  "plan_name": "Sunrise Choice PPO",
+  "plan_id": "SYN-H0001-002",
+  "pcp_name": "",
+  "election_type": "AEP",
+  "sep_reason": "",
+  "election_date": "2026-12-07",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "MILLER WILLIAM / DOB 1950-03-28 / SEX M / MBI SYNKDUEKZS / PART A 2015-03-01 / PART B 2015-03-01",
+  "address_proof": "214 Elm St Austin TX 78702"
+ }
+}

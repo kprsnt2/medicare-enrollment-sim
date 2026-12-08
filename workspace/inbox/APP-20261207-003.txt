@@ -1,0 +1,15 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-07
+Name: THOMAS, BARBARA
+DOB: 1937-11-23   Sex: M
+Medicare No: SYNWNQTKTZ
+Part A effective: 2002-11-01   Part B effective: 2002-11-01
+Address: 365 Elm St
+City: Phoenix   State: AZ   ZIP: 85003   County: Maricopa
+Phone: 713-555-3030
+Plan selected: Desert Bloom HMO (SYN-H0003-002)
+PCP: Dr. Sam Ortiz
+Election: AEP   Sep reason: -   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment B (proof of address): 365 Elm St Phoenix AZ 85003

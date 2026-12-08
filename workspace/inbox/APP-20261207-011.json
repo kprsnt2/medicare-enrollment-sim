@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Michael",
+  "last_name": "Davis",
+  "dob": "1956-01-03",
+  "sex": "F",
+  "mbi": "SYN9V8B35Y",
+  "part_a_eff": "2021-01-01",
+  "part_b_eff": "2021-01-01",
+  "address": "383 Maple Ave",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77002",
+  "county": "Harris",
+  "phone": "512-555-8033",
+  "plan_name": "Sunrise Choice PPO",
+  "plan_id": "SYN-H0001-002",
+  "pcp_name": "",
+  "election_type": "AEP",
+  "sep_reason": "",
+  "election_date": "2026-12-07",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "DAVIS MICHAEL / DOB 1956-01-03 / SEX F / MBI SYN9V8B35Y / PART A 2021-01-01 / PART B 2021-01-01",
+  "address_proof": "383 Maple Ave Houston TX 77002"
+ }
+}

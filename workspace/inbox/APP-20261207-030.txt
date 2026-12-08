@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-07
+Name: JONES, RICHARD
+DOB: 1943-05-15   Sex: F
+Medicare No: SYNQPZ5ECV
+Part A effective: 2008-05-01   Part B effective: 2008-05-01
+Address: 74 Cedar Ln
+City: Phoenix   State: AZ   ZIP: 85003   County: Maricopa
+Phone: 713-555-7938
+Plan selected: Desert Bloom HMO (SYN-H0003-002)
+PCP: Dr. Sam Ortzi
+Election: AEP   Sep reason: -   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: My regular doctor is Dr. Sam Ortiz at the clinic.
+Attachment A (Medicare card copy): JONES RICHARD / DOB 1943-05-15 / SEX F / MBI SYNQPZ5ECV / PART A 2008-05-01 / PART B 2008-05-01
+Attachment B (proof of address): 74 Cedar Ln Phoenix AZ 85003
