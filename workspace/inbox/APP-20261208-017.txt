@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-08
+Name: LEE, SUSAN
+DOB: l956-04-lZ   Sex: M
+Medicare No: SYNPWKF7QW
+Part A effective: 2021-04-01   Part B effective: 2021-04-01
+Address: 660 Cedar Ln
+City: Miami   State: FL   ZIP: 33101   County: Miami-Dade
+Phone: 312-555-6717
+Plan selected: Palmetto Gold PPO (SYN-H0003-001)
+PCP: -
+Election: SEP   Sep reason: LOST_EMPLOYER_COVERAGE   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): LEE SUSAN / DOB 1956-04-12 / SEX M / MBI SYNPWKF7QW / PART A 2021-04-01 / PART B 2021-04-01
+Attachment B (proof of address): 660 Cedar Ln Miami FL 33101

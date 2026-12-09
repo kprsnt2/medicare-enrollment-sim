@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Barbara",
+  "last_name": "Williams",
+  "dob": "1946-02-03",
+  "sex": "F",
+  "mbi": "SYNYPSEYJG",
+  "part_a_eff": "2011-02-01",
+  "part_b_eff": "2011-02-01",
+  "address": "824 Oak St",
+  "city": "Chicago",
+  "state": "IL",
+  "zip": "60602",
+  "county": "Cook",
+  "phone": "602-555-3181",
+  "plan_name": "Desert Bloom HMO",
+  "plan_id": "SYN-H0003-002",
+  "pcp_name": "Dr. Joel Park",
+  "election_type": "SEP",
+  "sep_reason": "DUAL_ELIGIBLE",
+  "election_date": "2026-12-08",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "Please send materials in large print.",
+ "attachments": {
+  "card_text": "WILLIAMS BARBARA / DOB 1946-02-03 / SEX F / MBI SYNYPSEYJG / PART A 2011-02-01 / PART B 2011-02-01",
+  "address_proof": "824 Oak St Chicago IL 60602"
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Joseph",
+  "last_name": "Jones",
+  "dob": "1949-05-10",
+  "sex": "M",
+  "mbi": "SYNTB8M3MB",
+  "part_a_eff": "2014-05-01",
+  "part_b_eff": "2014-05-01",
+  "address": "383 Maple Ave",
+  "city": "Chicago",
+  "state": "IL",
+  "zip": "60603",
+  "county": "Cook",
+  "phone": "512-555-7811",
+  "plan_name": "Lakeshore Prime HMO",
+  "plan_id": "SYN-H0002-001",
+  "pcp_name": "Dr. Priya Nair",
+  "election_type": "SEP",
+  "sep_reason": "DUAL_ELIGIBLE",
+  "election_date": "2026-12-08",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "I prefer morning phone calls.",
+ "attachments": {
+  "card_text": "JONES JOSEPH / DOB 1949-05-10 / SEX M / MBI SYNTB8M3MB / PART A 2014-05-01 / PART B 2014-05-01",
+  "address_proof": "383 Maple Ave Chicago IL 60603"
+ }
+}

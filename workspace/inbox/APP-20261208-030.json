@@ -1,0 +1,29 @@
+{
+ "form": {
+  "first_name": "John",
+  "last_name": "Jackson",
+  "dob": "1952-08-16",
+  "sex": "M",
+  "mbi": "SYNJFUUVKU",
+  "part_a_eff": "2017-08-01",
+  "part_b_eff": "2017-08-01",
+  "address": "725 Park Ave",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "33101",
+  "county": "Miami-Dade",
+  "phone": "312-555-2086",
+  "plan_name": "Palmetto Gold PPO",
+  "plan_id": "SYN-H0003-001",
+  "pcp_name": "",
+  "election_type": "SEP",
+  "sep_reason": "DUAL_ELIGIBLE",
+  "election_date": "2026-12-08",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "JACKSON JOHN / DOB 1952-08-16 / SEX M / MBI SYNJFUUVKU / PART A 2017-08-01 / PART B 2017-08-01"
+ }
+}

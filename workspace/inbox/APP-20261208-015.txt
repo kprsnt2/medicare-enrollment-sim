@@ -1,0 +1,15 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-08
+Name: DAVIS, JOSEPH
+DOB: 1962-02-14   Sex: M
+Medicare No: SYNH9BT3KS
+Part A effective: 2027-02-01   Part B effective: 2027-02-01
+Address: 506 Oak St
+City: Austin   State: TX   ZIP: 78702   County: Travis
+Phone: 312-555-6821
+Plan selected: Sunrise Choice PPO (SYN-H0001-002)
+PCP: -
+Election: IEP   Sep reason: -   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment B (proof of address): 506 Oak St Austin TX 78702

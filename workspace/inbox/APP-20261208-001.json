@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Dorothy",
+  "last_name": "Martin",
+  "dob": "1931-01-27",
+  "sex": "M",
+  "mbi": "SYNRNV53Z8",
+  "part_a_eff": "1996-01-01",
+  "part_b_eff": "1996-01-01",
+  "address": "114 Maple Ave",
+  "city": "Austin",
+  "state": "TX",
+  "zip": "78703",
+  "county": "Travis",
+  "phone": "512-555-5097",
+  "plan_name": "Lakeshore Prime HMO",
+  "plan_id": "SYN-H0002-001",
+  "pcp_name": "Dr. Tom Becker",
+  "election_type": "SEP",
+  "sep_reason": "PLAN_CONTRACT_ENDED",
+  "election_date": "2026-12-08",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "MARTIN DOROTHY / DOB 1931-01-27 / SEX M / MBI SYNRNV53Z8 / PART A 1996-01-01 / PART B 1996-01-01",
+  "address_proof": "114 Maple Ave Austin TX 78703"
+ }
+}

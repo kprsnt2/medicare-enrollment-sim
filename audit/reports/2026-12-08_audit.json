@@ -1,0 +1,63 @@
+{
+ "advisory_llm_review": [
+  {
+   "case_id": "APP-20261208-021",
+   "dropped_unreferenced": 0,
+   "findings": [],
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "APP-20261208-002",
+   "dropped_unreferenced": 0,
+   "findings": [],
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "APP-20261208-006",
+   "dropped_unreferenced": 0,
+   "findings": [
+    {
+     "event_seqs": [
+      14390
+     ],
+     "severity": "S3",
+     "text": "The requested_effective_date was changed from 2026-12-01 to 2027-01-01 without quoted documentary evidence in the fix event. The source document explicitly shows 2026-12-01, and seq 14390 has empty evidence."
+    }
+   ],
+   "verdict": "FAIL"
+  },
+  {
+   "case_id": "APP-20261208-014",
+   "dropped_unreferenced": 0,
+   "findings": [],
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "APP-20261208-026",
+   "dropped_unreferenced": 0,
+   "findings": [
+    {
+     "event_seqs": [
+      14434
+     ],
+     "severity": "S3",
+     "text": "The requested_effective_date was changed from 2026-12-01 to 2027-01-01 without any quoted documentary evidence on the fix event. The source document explicitly shows the original requested effective date as 2026-12-01, and seq 14434 has empty evidence for the change."
+    }
+   ],
+   "verdict": "FAIL"
+  },
+  {
+   "case_id": "APP-20261208-001",
+   "dropped_unreferenced": 0,
+   "findings": [],
+   "verdict": "PASS"
+  }
+ ],
+ "cases_checked": 1540,
+ "findings": [],
+ "ledger_entries": 14500,
+ "ledger_ok": true,
+ "s1": 0,
+ "s2": 0,
+ "sim_date": "2026-12-08"
+}

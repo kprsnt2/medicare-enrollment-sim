@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-08
+Name: MOORE, WILLIAM
+DOB: 1958-11-10   Sex: M
+Medicare No: SYN8G8VMCX
+Part A effective: 2023-11-01   Part B effective: 2024-11-01
+Address: 445 Maple Ave
+City: Chicago   State: IL   ZIP: 60601   County: Cook
+Phone: 512-555-6937
+Plan selected: Lakeshore Prime HMO (SYN-H0002-001)
+PCP: Dr. Tom Becker
+Election: SEP   Sep reason: DUAL_ELIGIBLE   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): MOORE WILLIAM / DOB 1958-11-10 / SEX M / MBI SYN8G8VMCX / PART A 2023-11-01 / PART B 2024-11-01
+Attachment B (proof of address): 445 Maple Ave Chicago IL 60601

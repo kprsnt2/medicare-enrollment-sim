@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Richard",
+  "last_name": "Smith",
+  "dob": "1936-08-08",
+  "sex": "F",
+  "mbi": "SYN2KNU7AF",
+  "part_a_eff": "2001-08-01",
+  "part_b_eff": "2001-08-01",
+  "address": "232 Elm St",
+  "city": "Chicago",
+  "state": "IL",
+  "zip": "60602",
+  "county": "Cook",
+  "phone": "312-555-2318",
+  "plan_name": "Lakeshore Prime HMO",
+  "plan_id": "SYN-H0002-001",
+  "pcp_name": "Dr. Priya Nair",
+  "election_type": "SEP",
+  "sep_reason": "LOST_EMPLOYER_COVERAGE",
+  "election_date": "2026-12-08",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "I prefer morning phone calls.",
+ "attachments": {
+  "card_text": "SMITH RICHARD / DOB 1936-08-08 / SEX F / MBI SYN2KNU7AF / PART A 2001-08-01 / PART B 2001-08-01",
+  "address_proof": "232 Elm St Chicago IL 60602"
+ }
+}

@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-08
+Name: MILLER, THOMAS
+DOB: 1944-05-14   Sex: M
+Medicare No: SYN6D9K9UV
+Part A effective: 2009-05-01   Part B effective: 2010-05-01
+Address: 180 Lakeview Dr
+City: Houston   State: TX   ZIP: 77001   County: Harris
+Phone: 713-555-2219
+Plan selected: Sunrise Care HMO (SYN-H0001-001)
+PCP: Dr. Chris Doyle
+Election: SEP   Sep reason: LOST_EMPLOYER_COVERAGE   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: Please send materials in large print.
+Attachment A (Medicare card copy): MILLER THOMAS / DOB 1944-05-14 / SEX M / MBI SYN6D9K9UV / PART A 2009-05-01 / PART B 2010-05-01
+Attachment B (proof of address): 180 Lakeview Dr Houston TX 77001

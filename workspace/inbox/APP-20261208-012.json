@@ -1,0 +1,29 @@
+{
+ "form": {
+  "first_name": "David",
+  "last_name": "Andersno",
+  "dob": "1933-10-05",
+  "sex": "F",
+  "mbi": "SYNN8JBQQ9",
+  "part_a_eff": "1998-10-01",
+  "part_b_eff": "1998-10-01",
+  "address": "648 Park Ave",
+  "city": "Phoenix",
+  "state": "AZ",
+  "zip": "85003",
+  "county": "Maricopa",
+  "phone": "312-555-7998",
+  "plan_name": "Sunrise Choice PPO",
+  "plan_id": "SYN-H0001-002",
+  "pcp_name": "",
+  "election_type": "SEP",
+  "sep_reason": "PLAN_CONTRACT_ENDED",
+  "election_date": "2026-12-08",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "I prefer morning phone calls.",
+ "attachments": {
+  "address_proof": "648 Park Ave Phoenix AZ 85003"
+ }
+}

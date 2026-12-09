@@ -1,0 +1,29 @@
+{
+ "form": {
+  "first_name": "Michael",
+  "last_name": "Smith",
+  "dob": "1935-09-17",
+  "sex": "F",
+  "mbi": "SYNUJQC8WT",
+  "part_a_eff": "2000-09-01",
+  "part_b_eff": "2000-09-01",
+  "address": "212 Pine Rd",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "33103",
+  "county": "Miami-Dade",
+  "phone": "602-555-4187",
+  "plan_name": "Palmetto Gold PPO",
+  "plan_id": "SYN-H0003-001",
+  "pcp_name": "",
+  "election_type": "SEP",
+  "sep_reason": "DUAL_ELIGIBLE",
+  "election_date": "2026-12-08",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "address_proof": "212 Pine Rd Miami FL 33103"
+ }
+}

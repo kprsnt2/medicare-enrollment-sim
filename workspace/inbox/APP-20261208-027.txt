@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-08
+Name: HERNANDEZ, BARBARA
+DOB: 1939-01-18   Sex: F
+Medicare No: SYNHLGPGSA
+Part A effective: 2004-01-01   Part B effective: 2004-01-01
+Address: 665 Hill St
+City: Houston   State: TX   ZIP: 77002   County: Harris
+Phone: 713-555-3274
+Plan selected: Sunrise Choice PPO (SYN-H0001-002)
+PCP: -
+Election: SEP   Sep reason: LOST_EMPLOYER_COVERAGE   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: Please send materials in large print.
+Attachment A (Medicare card copy): HERNANDEZ BARBARA / DOB 1939-01-18 / SEX F / MBI SYNHLGPGSA / PART A 2004-01-01 / PART B 2004-01-01
+Attachment B (proof of address): 665 Hill St Houston TX 77002

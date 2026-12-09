@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-08
+Name: LEE, HELEN
+DOB: 1942-04-19   Sex: F
+Medicare No: SYNPYSUNYV
+Part A effective: 2007-04-01   Part B effective: 2007-04-01
+Address: 667 Elm St
+City: Austin   State: TX   ZIP: 78702   County: Travis
+Phone: 602-555-6869
+Plan selected: Sunrise Choice PPO (SYN-H0001-002)
+PCP: -
+Election: SEP   Sep reason: DUAL_ELIGIBLE   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: I prefer morning phone calls.
+Attachment A (Medicare card copy): LEE HELEN / DOB 1942-04-19 / SEX F / MBI SYNPYSUNYV / PART A 2007-04-01 / PART B 2007-04-01
+Attachment B (proof of address): 667 Elm St Austin TX 78702

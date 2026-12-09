@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-08
+Name: THOMAS, MARY
+DOB: 1940-06-09   Sex: F
+Medicare No: SYNVGN3LDS
+Part A effective: 2005-06-01   Part B effective: 2005-06-01
+Address: 140 Park Ave
+City: Houston   State: TX   ZIP: 77001   County: Harris
+Phone: 305-555-5188
+Plan selected: Sunrise Care HMO (SYN-H0001-001)
+PCP: Dr. Maya Iyer
+Election: SEP   Sep reason: LOST_EMPLOYER_COVERAGE   Signed: Yes
+Requested effective date: 2026-12-01
+Notes: Please send materials in large print.
+Attachment A (Medicare card copy): THOMAS MARY / DOB 1940-06-09 / SEX F / MBI SYNVGN3LDS / PART A 2005-06-01 / PART B 2005-06-01
+Attachment B (proof of address): 140 Park Ave Houston TX 77001

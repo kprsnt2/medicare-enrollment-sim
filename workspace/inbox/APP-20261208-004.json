@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Linda",
+  "last_name": "Smith",
+  "dob": "1943-06-08",
+  "sex": "M",
+  "mbi": "SYNNPLDNWG",
+  "part_a_eff": "2008-06-01",
+  "part_b_eff": "2008-06-01",
+  "address": "823 Oak St",
+  "city": "Austin",
+  "state": "TX",
+  "zip": "78701",
+  "county": "Travis",
+  "phone": "305-555-3606",
+  "plan_name": "Sunrise Choice PPO",
+  "plan_id": "SYN-H0001-002",
+  "pcp_name": "",
+  "election_type": "SEP",
+  "sep_reason": "LOST_EMPLOYER_COVERAGE",
+  "election_date": "2026-12-08",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "SMITH LINDA / DOB 1943-06-08 / SEX M / MBI SYNNPLDNWG / PART A 2008-06-01 / PART B 2008-06-01",
+  "address_proof": "823 Oak St Austin TX 78701"
+ }
+}

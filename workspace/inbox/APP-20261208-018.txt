@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-08
+Name: DAVIS, KAREN
+DOB: 1957-09-06   Sex: M
+Medicare No: SYNKZFN62B
+Part A effective: 2022-09-01   Part B effective: 2022-09-01
+Address: 160 Park Ave
+City: Miami   State: FL   ZIP: 33103   County: Miami-Dade
+Phone: 602-555-4863
+Plan selected: Palmetto Gold PPO (SYN-H0003-001)
+PCP: -
+Election: SEP   Sep reason: PLAN_CONTRACT_ENDED   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): DAVIS KAREN / DOB 1957-09-06 / SEX M / MBI SYNKZFN62B / PART A 2022-09-01 / PART B 2022-09-01
+Attachment B (proof of address): 160 Park Ave Miami FL 33103

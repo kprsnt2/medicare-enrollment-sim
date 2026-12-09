@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "William",
+  "last_name": "Martinez",
+  "dob": "1934-10-05",
+  "sex": "F",
+  "mbi": "SYNP7JENHU",
+  "part_a_eff": "1999-10-01",
+  "part_b_eff": "1999-10-01",
+  "address": "938 Lakeview Dr",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "33101",
+  "county": "Miami-Dade",
+  "phone": "713-555-6093",
+  "plan_name": "Lakeshore Prime HMO",
+  "plan_id": "SYN-H0002-001",
+  "pcp_name": "Dr. Laura Weiss",
+  "election_type": "SEP",
+  "sep_reason": "MOVED_TO_NEW_SERVICE_AREA",
+  "election_date": "2026-12-08",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "I prefer morning phone calls.",
+ "attachments": {
+  "card_text": "MARTINEZ WILLIAM / DOB 1934-10-05 / SEX F / MBI SYNP7JENHU / PART A 1999-10-01 / PART B 1999-10-01",
+  "address_proof": "938 Lakeview Dr Miami FL 33101"
+ }
+}

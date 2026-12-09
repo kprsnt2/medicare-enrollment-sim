@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-08
+Name: MARTIN, WILLIAM
+DOB: 1934-07-23   Sex: F
+Medicare No: SYNZPY2Z6J
+Part A effective: 1999-07-01   Part B effective: 1999-07-01
+Address: 298 Pine Rd
+City: Chicago   State: IL   ZIP: 60603   County: Cook
+Phone: 602-555-0123
+Plan selected: Lakeshore Prime HMO (SYN-H0002-001)
+PCP: Dr. Laura Weiss
+Election: SEP   Sep reason: MOVED_TO_NEW_SERVICE_AREA   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): MARTIN WILLIAM / DOB 1934-07-23 / SEX F / MBI SYNZPY2Z6J / PART A 1999-07-01 / PART B 1999-07-01
+Attachment B (proof of address): 298 Pine Rd Chicago IL 60603
