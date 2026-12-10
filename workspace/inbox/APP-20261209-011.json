@@ -1,0 +1,29 @@
+{
+ "form": {
+  "first_name": "John",
+  "last_name": "Jones",
+  "dob": "1933-05-02",
+  "sex": "F",
+  "mbi": "SYNUPZSWBP",
+  "part_a_eff": "1998-05-01",
+  "part_b_eff": "1998-05-01",
+  "address": "569 Lakeview Dr",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77003",
+  "county": "Harris",
+  "phone": "602-555-7882",
+  "plan_name": "Sunrise Choice PPO",
+  "plan_id": "SYN-H0001-00X",
+  "pcp_name": "",
+  "election_type": "SEP",
+  "sep_reason": "LOST_EMPLOYER_COVERAGE",
+  "election_date": "2026-12-09",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "address_proof": "569 Lakeview Dr Houston TX 77003"
+ }
+}

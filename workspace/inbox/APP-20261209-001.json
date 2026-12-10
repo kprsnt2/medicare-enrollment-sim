@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Patricia",
+  "last_name": "Smith",
+  "dob": "1957-11-19",
+  "sex": "F",
+  "mbi": "SYN4YJSQD4",
+  "part_a_eff": "2022-11-01",
+  "part_b_eff": "2022-11-01",
+  "address": "605 Hill St",
+  "city": "Chicago",
+  "state": "IL",
+  "zip": "60602",
+  "county": "Cook",
+  "phone": "312-555-9961",
+  "plan_name": "Lakeshore Prime HMO",
+  "plan_id": "SYN-H0002-001",
+  "pcp_name": "Dr. Priya Nair",
+  "election_type": "SEP",
+  "sep_reason": "DUAL_ELIGIBLE",
+  "election_date": "2026-12-09",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "SMITH PATRICIA / DOB 1957-11-19 / SEX F / MBI SYN4YJSQD4 / PART A 2022-11-01 / PART B 2022-11-01",
+  "address_proof": "605 Hill St Chicago IL 60602"
+ }
+}

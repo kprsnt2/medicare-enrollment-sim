@@ -1,0 +1,29 @@
+{
+ "form": {
+  "first_name": "Charles",
+  "last_name": "Jones",
+  "dob": "1931-05-25",
+  "sex": "M",
+  "mbi": "SYN3J97XF9",
+  "part_a_eff": "1996-05-01",
+  "part_b_eff": "1996-05-01",
+  "address": "270 Maple Ave",
+  "city": "Austin",
+  "state": "TX",
+  "zip": "78702",
+  "county": "Travis",
+  "phone": "305-555-1675",
+  "plan_name": "Sunrise Care HMO",
+  "plan_id": "SYN-H0001-001",
+  "pcp_name": "Dr. Chris Doyle",
+  "election_type": "SEP",
+  "sep_reason": "MOVED_TO_NEW_SERVICE_AREA",
+  "election_date": "2026-12-09",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "JONES CHARLES / DOB 1931-05-25 / SEX M / MBI SYN3J97XF9 / PART A 1996-05-01 / PART B 1996-05-01"
+ }
+}

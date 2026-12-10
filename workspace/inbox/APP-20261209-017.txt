@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-09
+Name: MARTINEZ, JOHN
+DOB: 1934-11-18   Sex: M
+Medicare No: SYNBRUSGVM
+Part A effective: 1999-11-01   Part B effective: 1999-11-01
+Address: 62 Oak St
+City: Phoenix   State: AZ   ZIP: 85002   County: Maricopa
+Phone: 305-555-5246
+Plan selected: Palmetto Gold PPO (SYN-H0003-001)
+PCP: -
+Election: SEP   Sep reason: MOVED_TO_NEW_SERVICE_AREA   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: Please send materials in large print.
+Attachment A (Medicare card copy): MARTINEZ JOHN / DOB 1934-11-18 / SEX M / MBI SYNBRUSGVM / PART A 1999-11-01 / PART B 1999-11-01
+Attachment B (proof of address): 62 Oak St Phoenix AZ 85002

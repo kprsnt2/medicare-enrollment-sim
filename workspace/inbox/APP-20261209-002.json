@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Susan",
+  "last_name": "Hernandez",
+  "dob": "1958-01-24",
+  "sex": "F",
+  "mbi": "SYNK9HWGWD",
+  "part_a_eff": "2023-01-01",
+  "part_b_eff": "2023-01-01",
+  "address": "667 Park Ave",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77001",
+  "county": "Harris",
+  "phone": "312-555-1841",
+  "plan_name": "Sunrise Choice PPO",
+  "plan_id": "SYN-H0001-002",
+  "pcp_name": "",
+  "election_type": "SEP",
+  "sep_reason": "PLAN_CONTRACT_ENDED",
+  "election_date": "2026-12-09",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "HERNANDEZ SUSAN / DOB 1958-01-24 / SEX F / MBI SYNK9HWGWD / PART A 2023-01-01 / PART B 2023-01-01",
+  "address_proof": "667 Park Ave Houston TX 77001"
+ }
+}

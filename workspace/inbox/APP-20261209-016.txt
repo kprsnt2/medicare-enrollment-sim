@@ -1,0 +1,15 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-09
+Name: BROWN, JOSEPH
+DOB: 1961-10-23   Sex: M
+Medicare No: SYNFPEQLJV
+Part A effective: 2026-10-01   Part B effective: 2026-10-01
+Address: 839 Elm St
+City: Austin   State: TX   ZIP: 78703   County: Travis
+Phone: 312-555-4665
+Plan selected: Sunrise Care HMO (SYN-H0001-001)
+PCP: Dr. Chris Doyle
+Election: IEP   Sep reason: -   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment B (proof of address): 839 Elm St Austin TX 78703

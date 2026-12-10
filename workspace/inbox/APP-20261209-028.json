@@ -1,0 +1,29 @@
+{
+ "form": {
+  "first_name": "Joseph",
+  "last_name": "Garcia",
+  "dob": "1950-02-12",
+  "sex": "M",
+  "mbi": "SYN3Q7QSPB",
+  "part_a_eff": "2015-02-01",
+  "part_b_eff": "2015-02-01",
+  "address": "215 Lakeview Dr",
+  "city": "Austin",
+  "state": "TX",
+  "zip": "78701",
+  "county": "Travis",
+  "phone": "305-555-3445",
+  "plan_name": "Sunrise Choice PPO",
+  "plan_id": "SYN-H0001-00X",
+  "pcp_name": "",
+  "election_type": "SEP",
+  "sep_reason": "LOST_EMPLOYER_COVERAGE",
+  "election_date": "2026-12-09",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "GARCIA JOSEPH / DOB 1950-02-12 / SEX M / MBI SYN3Q7QSPB / PART A 2015-02-01 / PART B 2015-02-01"
+ }
+}

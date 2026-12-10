@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Dorothy",
+  "last_name": "Jones",
+  "dob": "1937-01-13",
+  "sex": "F",
+  "mbi": "SYN864X8BL",
+  "part_a_eff": "2002-01-01",
+  "part_b_eff": "2002-01-01",
+  "address": "226 Pine Rd",
+  "city": "Austin",
+  "state": "TX",
+  "zip": "78703",
+  "county": "Travis",
+  "phone": "512-555-4997",
+  "plan_name": "Sunrise Care HMO",
+  "plan_id": "SYN-H0001-001",
+  "pcp_name": "Dr. Alan Rao",
+  "election_type": "SEP",
+  "sep_reason": "DUAL_ELIGIBLE",
+  "election_date": "2026-12-09",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "I prefer morning phone calls.",
+ "attachments": {
+  "card_text": "JONES DOROTHY / DOB 1937-01-13 / SEX F / MBI SYN864X8BL / PART A 2002-01-01 / PART B 2002-01-01",
+  "address_proof": "226 Pine Rd Austin TX 78703"
+ }
+}

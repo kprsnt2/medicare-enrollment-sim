@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Nancy",
+  "last_name": "Lee",
+  "dob": "1954-02-15",
+  "sex": "F",
+  "mbi": "SYNGAJP7QT",
+  "part_a_eff": "2019-02-01",
+  "part_b_eff": "2019-02-01",
+  "address": "931 Elm St",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "33103",
+  "county": "Miami-Dade",
+  "phone": "312-555-3489",
+  "plan_name": "Sunrise Choice PPO",
+  "plan_id": "SYN-H0001-002",
+  "pcp_name": "",
+  "election_type": "SEP",
+  "sep_reason": "PLAN_CONTRACT_ENDED",
+  "election_date": "2026-12-09",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "LEE NANCY / DOB 1954-02-15 / SEX F / MBI SYNGAJP7QT / PART A 2019-02-01 / PART B 2019-02-01",
+  "address_proof": "931 Elm St Miami FL 33103"
+ }
+}

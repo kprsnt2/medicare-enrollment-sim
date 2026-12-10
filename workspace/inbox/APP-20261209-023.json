@@ -1,0 +1,29 @@
+{
+ "form": {
+  "first_name": "Susan",
+  "last_name": "Jones",
+  "dob": "1933-08-19",
+  "sex": "F",
+  "mbi": "SYN4LSVSPB",
+  "part_a_eff": "1998-08-01",
+  "part_b_eff": "1998-08-01",
+  "address": "383 Hill St",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77002",
+  "county": "Harris",
+  "phone": "512-555-6955",
+  "plan_name": "Sunrise Care HMO",
+  "plan_id": "SYN-H0001-001",
+  "pcp_name": "Dr. Alan Rao",
+  "election_type": "SEP",
+  "sep_reason": "PLAN_CONTRACT_ENDED",
+  "election_date": "2026-12-09",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "Thank you for your help.",
+ "attachments": {
+  "address_proof": "383 Hill St Houston TX 77002"
+ }
+}

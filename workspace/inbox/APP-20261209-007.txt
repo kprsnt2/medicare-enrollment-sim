@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-09
+Name: ANDERSON, BARBARA
+DOB: 1953-08-24   Sex: F
+Medicare No: SYNYK456EA
+Part A effective: 2018-08-01   Part B effective: 2018-08-01
+Address: 282 Maple Ave
+City: Austin   State: TX   ZIP: 78701   County: Travis
+Phone: 512-555-5182
+Plan selected: Sunrise Choice PPO (SYN-H0001-002)
+PCP: -
+Election: SEP   Sep reason: DUAL_ELIGIBLE   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): ANDERSON BARBARA / DOB 1953-08-24 / SEX F / MBI SYNYK456EA / PART A 2018-08-01 / PART B 2018-08-01
+Attachment B (proof of address): 282 Maple Ave Austin TX 78701

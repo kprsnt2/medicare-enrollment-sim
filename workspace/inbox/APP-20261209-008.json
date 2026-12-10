@@ -1,0 +1,29 @@
+{
+ "form": {
+  "first_name": "Helen",
+  "last_name": "Jackson",
+  "dob": "1932-03-13",
+  "sex": "F",
+  "mbi": "SYN5X2RU27",
+  "part_a_eff": "1997-03-01",
+  "part_b_eff": "1998-03-01",
+  "address": "207 Cedar Ln",
+  "city": "Austin",
+  "state": "TX",
+  "zip": "78702",
+  "county": "Travis",
+  "phone": "602-555-9160",
+  "plan_name": "Sunrise Choice PPO",
+  "plan_id": "SYN-H0001-002",
+  "pcp_name": "",
+  "election_type": "SEP",
+  "sep_reason": "MOVED_TO_NEW_SERVICE_AREA",
+  "election_date": "2026-12-09",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "address_proof": "207 Cedar Ln Austin TX 78702"
+ }
+}
