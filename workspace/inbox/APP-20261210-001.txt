@@ -1,0 +1,15 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-10
+Name: MARTINEZ, JOSEPH
+DOB: 1962-01-28   Sex: F
+Medicare No: SYNPWQFXGD
+Part A effective: 2027-01-01   Part B effective: 2027-01-01
+Address: 557 Maple Ave
+City: Chicago   State: IL   ZIP: 60602   County: Cook
+Phone: 512-555-8937
+Plan selected: Lakeshore Prime HMO (SYN-H0002-001)
+PCP: Dr. Priya Nair
+Election: IEP   Sep reason: -   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): MARTINEZ JOSEPH / DOB 1962-01-28 / SEX F / MBI SYNPWQFXGD / PART A 2027-01-01 / PART B 2027-01-01

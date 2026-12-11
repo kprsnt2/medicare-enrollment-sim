@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "David",
+  "last_name": "Thompson",
+  "dob": "1944-09-12",
+  "sex": "M",
+  "mbi": "SYN8S4ANSN",
+  "part_a_eff": "2009-09-01",
+  "part_b_eff": "2009-09-01",
+  "address": "708 Maple Ave",
+  "city": "Austin",
+  "state": "TX",
+  "zip": "78701",
+  "county": "Travis",
+  "phone": "602-555-2776",
+  "plan_name": "Sunrise Care HMO",
+  "plan_id": "SYN-H0001-00X",
+  "pcp_name": "Dr. Maya Iyer",
+  "election_type": "SEP",
+  "sep_reason": "DUAL_ELIGIBLE",
+  "election_date": "2026-12-10",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "THOMPSON DAVID / DOB 1944-09-12 / SEX M / MBI SYN8S4ANSN / PART A 2009-09-01 / PART B 2009-09-01",
+  "address_proof": "708 Maple Ave Austin TX 78701"
+ }
+}

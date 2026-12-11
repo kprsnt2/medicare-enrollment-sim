@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-10
+Name: GARCIA, JAMES
+DOB: 1933-11-08   Sex: M
+Medicare No: SYN5QPMHEJ
+Part A effective: 1998-11-01   Part B effective: 1999-11-01
+Address: 53 Oak St
+City: Austin   State: TX   ZIP: 78703   County: Travis
+Phone: 512-555-0534
+Plan selected: Sunrise Choice PPO (SYN-H0001-002)
+PCP: -
+Election: SEP   Sep reason: DUAL_ELIGIBLE   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): GARCIA JAMES / DOB 1933-11-08 / SEX M / MBI SYN5QPMHEJ / PART A 1998-11-01 / PART B 1999-11-01
+Attachment B (proof of address): 53 Oak St Austin TX 78703

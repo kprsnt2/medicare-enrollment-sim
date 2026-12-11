@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-10
+Name: WILLIAMS, THOMAS
+DOB: 1937-11-09   Sex: M
+Medicare No: SYNWP5RER7
+Part A effective: 2002-11-01   Part B effective: 2002-11-01
+Address: 888 Oak St
+City: Chicago   State: IL   ZIP: 60601   County: Cook
+Phone: 312-555-4940
+Plan selected: Lakeshore Prime HMO (SYN-H0002-001)
+PCP: Dr. Laura Weiss
+Election: SEP   Sep reason: PLAN_CONTRACT_ENDED   Signed: No
+Requested effective date: 2027-01-01
+Notes: I prefer morning phone calls.
+Attachment A (Medicare card copy): WILLIAMS THOMAS / DOB 1937-11-09 / SEX M / MBI SYNWP5RER7 / PART A 2002-11-01 / PART B 2002-11-01
+Attachment B (proof of address): 888 Oak St Chicago IL 60601

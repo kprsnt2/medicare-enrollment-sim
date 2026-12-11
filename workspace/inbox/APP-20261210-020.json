@@ -1,0 +1,29 @@
+{
+ "form": {
+  "first_name": "Barbara",
+  "last_name": "Hernandez",
+  "dob": "1953-06-10",
+  "sex": "F",
+  "mbi": "SYNQ43LUMC",
+  "part_a_eff": "2018-06-01",
+  "part_b_eff": "2018-06-01",
+  "address": "593 Oak St",
+  "city": "Austin",
+  "state": "TX",
+  "zip": "78701",
+  "county": "Travis",
+  "phone": "305-555-6221",
+  "plan_name": "Sunrise Care HMO",
+  "plan_id": "SYN-H0001-001",
+  "pcp_name": "Dr. Chris Doyle",
+  "election_type": "SEP",
+  "sep_reason": "DUAL_ELIGIBLE",
+  "election_date": "2026-12-10",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "address_proof": "593 Oak St Austin TX 78701"
+ }
+}

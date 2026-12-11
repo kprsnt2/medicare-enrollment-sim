@@ -1,0 +1,14 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-10
+Name: TAYLOR, DAVID
+DOB: 1941-12-06   Sex: F
+Medicare No: SYNLGVVCTM
+Part A effective: 2006-12-01   Part B effective: 2007-12-01
+Address: 58 Pine Rd
+City: Houston   State: TX   ZIP: 77002   County: Harris
+Phone: 312-555-7107
+Plan selected: Sunrise Care HMO (SYN-H0001-001)
+PCP: Dr. Chris Doyle
+Election: SEP   Sep reason: LOST_EMPLOYER_COVERAGE   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: Please send materials in large print.

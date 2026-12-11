@@ -1,0 +1,15 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-10
+Name: SMITH, NANCY
+DOB: 1944-02-24   Sex: F
+Medicare No: SYNJTWVDEH
+Part A effective: 2009-02-01   Part B effective: 2009-02-01
+Address: 508 Oak St
+City: Miami   State: FL   ZIP: 33102   County: Miami-Dade
+Phone: 312-555-3726
+Plan selected: Palmetto Gold PPO (SYN-H0003-001)
+PCP: -
+Election: SEP   Sep reason: DUAL_ELIGIBLE   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment B (proof of address): 508 Oak St Miami FL 33102

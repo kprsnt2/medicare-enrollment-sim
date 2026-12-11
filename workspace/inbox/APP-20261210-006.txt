@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-10
+Name: JOHNSON, JAMES
+DOB: 1956-01-02   Sex: M
+Medicare No: SYNPXEA8ZP
+Part A effective: 2021-01-01   Part B effective: 2021-01-01
+Address: 58 Oak St
+City: Phoenix   State: AZ   ZIP: 77003   County: Maricopa
+Phone: 602-555-6884
+Plan selected: Desert Bloom HMO (SYN-H0003-002)
+PCP: Dr. Hana Kim
+Election: SEP   Sep reason: LOST_EMPLOYER_COVERAGE   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): JOHNSON JAMES / DOB 1956-01-02 / SEX M / MBI SYNPXEA8ZP / PART A 2021-01-01 / PART B 2021-01-01
+Attachment B (proof of address): 58 Oak St Phoenix AZ 85002

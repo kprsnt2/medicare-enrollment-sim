@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Helen",
+  "last_name": "Smith",
+  "dob": "1943-10-16",
+  "sex": "M",
+  "mbi": "SYNRATKAJY",
+  "part_a_eff": "2008-10-01",
+  "part_b_eff": "2008-10-01",
+  "address": "526 Park Ave",
+  "city": "Phoenix",
+  "state": "AZ",
+  "zip": "85001",
+  "county": "Maricopa",
+  "phone": "512-555-2257",
+  "plan_name": "Desert Bloom HMO",
+  "plan_id": "SYN-H0003-002",
+  "pcp_name": "Dr. Hana iKm",
+  "election_type": "SEP",
+  "sep_reason": "MOVED_TO_NEW_SERVICE_AREA",
+  "election_date": "2026-12-10",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "My regular doctor is Dr. Hana Kim at the clinic.",
+ "attachments": {
+  "card_text": "SMITH HELEN / DOB 1943-10-16 / SEX M / MBI SYNRATKAJY / PART A 2008-10-01 / PART B 2008-10-01",
+  "address_proof": "526 Park Ave Phoenix AZ 85001"
+ }
+}

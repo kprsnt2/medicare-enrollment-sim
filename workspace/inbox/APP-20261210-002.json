@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Michael",
+  "last_name": "Johnson",
+  "dob": "1931-02-03",
+  "sex": "M",
+  "mbi": "SYNQ5ZXTUU",
+  "part_a_eff": "1996-02-01",
+  "part_b_eff": "1996-02-01",
+  "address": "140 Oak St",
+  "city": "Chicago",
+  "state": "IL",
+  "zip": "60603",
+  "county": "Cook",
+  "phone": "713-555-5528",
+  "plan_name": "Lakeshore Prime HMO",
+  "plan_id": "SYN-H0002-001",
+  "pcp_name": "Dr. Priya Nair",
+  "election_type": "SEP",
+  "sep_reason": "DUAL_ELIGIBLE",
+  "election_date": "2026-12-10",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "JOHNSON MICHAEL / DOB 1931-02-03 / SEX M / MBI SYNQ5ZXTUU / PART A 1996-02-01 / PART B 1996-02-01",
+  "address_proof": "140 Oak St Chicago IL 60603"
+ }
+}

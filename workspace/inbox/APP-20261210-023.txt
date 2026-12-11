@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-10
+Name: THOMPSON, DAVID
+DOB: 1933-OB-l0   Sex: M
+Medicare No: SYNLJKBKK9
+Part A effective: 1998-08-01   Part B effective: 1998-08-01
+Address: 704 Oak St
+City: Chicago   State: IL   ZIP: 60601   County: Cook
+Phone: 602-555-3444
+Plan selected: Lakeshore Prime HMO (SYN-H0002-001)
+PCP: Dr. Laura Weiss
+Election: SEP   Sep reason: LOST_EMPLOYER_COVERAGE   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): THOMPSON DAVID / DOB 1933-08-10 / SEX M / MBI SYNLJK8KK9 / PART A 1998-08-01 / PART B 1998-08-01
+Attachment B (proof of address): 704 Oak St Chicago IL 60601

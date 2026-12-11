@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-10
+Name: ANDERSON, MARY
+DOB: 1935-09-07   Sex: F
+Medicare No: SYNJJ5LL6L
+Part A effective: 2000-09-01   Part B effective: 2000-09-01
+Address: 15 Hill St
+City: Chicago   State: IL   ZIP: 60602   County: Cook
+Phone: 602-555-6466
+Plan selected: Lakeshore Prime HMO (SYN-H0002-00X)
+PCP: Dr. Tom Becker
+Election: SEP   Sep reason: MOVED_TO_NEW_SERVICE_AREA   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): ANDERSON MARY / DOB 1935-09-07 / SEX F / MBI SYNJJ5LL6L / PART A 2000-09-01 / PART B 2000-09-01
+Attachment B (proof of address): 15 Hill St Chicago IL 60602

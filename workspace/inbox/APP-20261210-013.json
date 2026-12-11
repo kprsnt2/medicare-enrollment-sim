@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "James",
+  "last_name": "Miller",
+  "dob": "1940-10-27",
+  "sex": "F",
+  "mbi": "SYNH3EMMPF",
+  "part_a_eff": "2005-10-01",
+  "part_b_eff": "2005-10-01",
+  "address": "346 Elm St",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77001",
+  "county": "Harris",
+  "phone": "305-555-5562",
+  "plan_name": "Sunrise Care HMO",
+  "plan_id": "SYN-H0001-001",
+  "pcp_name": "Dr. Maya Iyre",
+  "election_type": "SEP",
+  "sep_reason": "MOVED_TO_NEW_SERVICE_AREA",
+  "election_date": "2026-12-10",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "MILLER JAMES / DOB 1940-10-27 / SEX F / MBI SYNH3EMMPF / PART A 2005-10-01 / PART B 2005-10-01",
+  "address_proof": "346 Elm St Houston TX 77001"
+ }
+}

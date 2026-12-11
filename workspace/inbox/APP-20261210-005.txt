@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-10
+Name: HERNANDEZ, ROBERT
+DOB: l944-0S-24   Sex: M
+Medicare No: SYN5ZNJYMF
+Part A effective: 2009-05-01   Part B effective: 2009-05-01
+Address: 905 Maple Ave
+City: Chicago   State: IL   ZIP: 606O1   County: Cook
+Phone: 305-555-1326
+Plan selected: Lakeshore Prime HMO (SYN-H0002-001)
+PCP: Dr. Laura Weiss
+Election: SEP   Sep reason: LOST_EMPLOYER_COVERAGE   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): HERNANDEZ ROBERT / DOB 1944-05-24 / SEX M / MBI SYN5ZNJYMF / PART A 2009-05-01 / PART B 2009-05-01
+Attachment B (proof of address): 905 Maple Ave Chicago IL 60601

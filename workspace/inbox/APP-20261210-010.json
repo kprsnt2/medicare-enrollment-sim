@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Helen",
+  "last_name": "Anderson",
+  "dob": "1944-10-11",
+  "sex": "M",
+  "mbi": "SYN2QQG3MR",
+  "part_a_eff": "2009-10-01",
+  "part_b_eff": "2009-10-01",
+  "address": "490 Park Ave",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77003",
+  "county": "Harris",
+  "phone": "312-555-4457",
+  "plan_name": "Sunrise Choice PPO",
+  "plan_id": "SYN-H0001-00X",
+  "pcp_name": "",
+  "election_type": "SEP",
+  "sep_reason": "PLAN_CONTRACT_ENDED",
+  "election_date": "2026-12-10",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "ANDERSON HELEN / DOB 1944-10-11 / SEX M / MBI SYN2QQG3MR / PART A 2009-10-01 / PART B 2009-10-01",
+  "address_proof": "490 Park Ave Houston TX 77003"
+ }
+}
