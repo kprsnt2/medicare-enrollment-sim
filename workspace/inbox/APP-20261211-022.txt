@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-11
+Name: JOHNSON, LINDA
+DOB: 1938-03-26   Sex: M
+Medicare No: SYNHMAP2C4
+Part A effective: 2003-03-01   Part B effective: 2003-03-01
+Address: 842 Park Ave
+City: Austin   State: TX   ZIP: 78703   County: Travis
+Phone: 305-555-2184
+Plan selected: Sunrise Care HMO (SYN-H0001-001)
+PCP: Dr. Neha uKlkarni
+Election: SEP   Sep reason: LOST_EMPLOYER_COVERAGE   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: My regular doctor is Dr. Neha Kulkarni at the clinic.
+Attachment A (Medicare card copy): JOHNSON LINDA / DOB 1938-03-26 / SEX M / MBI SYNHMAP2C4 / PART A 2003-03-01 / PART B 2003-03-01
+Attachment B (proof of address): 842 Park Ave Austin TX 78703

@@ -1,0 +1,29 @@
+{
+ "form": {
+  "first_name": "Joseph",
+  "last_name": "Lee",
+  "dob": "1935-11-26",
+  "sex": "F",
+  "mbi": "SYNVDZ9L5D",
+  "part_a_eff": "2000-11-01",
+  "part_b_eff": "2000-11-01",
+  "address": "76 Elm St",
+  "city": "Austin",
+  "state": "TX",
+  "zip": "78703",
+  "county": "Travis",
+  "phone": "312-555-0123",
+  "plan_name": "Sunrise Care HMO",
+  "plan_id": "SYN-H0001-001",
+  "pcp_name": "Dr. Neha Kulkarni",
+  "election_type": "SEP",
+  "sep_reason": "DUAL_ELIGIBLE",
+  "election_date": "2026-12-11",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "Please send materials in large print.",
+ "attachments": {
+  "address_proof": "76 Elm St Austin TX 78703"
+ }
+}

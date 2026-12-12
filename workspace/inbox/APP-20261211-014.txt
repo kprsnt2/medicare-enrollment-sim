@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-11
+Name: THOMPSON, MARY
+DOB: 1961-10-26   Sex: F
+Medicare No: SYN8K9224M
+Part A effective: 2026-10-01   Part B effective: 2026-10-01
+Address: 358 Park Ave
+City: Houston   State: TX   ZIP: 77002   County: Harris
+Phone: 312-555-6891
+Plan selected: Sunrise Choice PPO (SYN-H0001-002)
+PCP: -
+Election: IEP   Sep reason: -   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: I prefer morning phone calls.
+Attachment A (Medicare card copy): THOMPSON MARY / DOB 1961-10-26 / SEX F / MBI SYN8K9224M / PART A 2026-10-01 / PART B 2026-10-01
+Attachment B (proof of address): 358 Park Ave Houston TX 77002

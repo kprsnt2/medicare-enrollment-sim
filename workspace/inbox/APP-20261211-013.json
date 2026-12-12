@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Joseph",
+  "last_name": "Garcia",
+  "dob": "1961-10-12",
+  "sex": "M",
+  "mbi": "SYNL4AXPEJ",
+  "part_a_eff": "2026-10-01",
+  "part_b_eff": "2026-10-01",
+  "address": "188 Park Ave",
+  "city": "Phoenix",
+  "state": "AZ",
+  "zip": "85002",
+  "county": "Maricopa",
+  "phone": "512-555-5324",
+  "plan_name": "Palmetto Gold PPO",
+  "plan_id": "SYN-H0003-001",
+  "pcp_name": "",
+  "election_type": "IEP",
+  "sep_reason": "",
+  "election_date": "2026-12-11",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "GARCIA JOSEPH / DOB 1961-10-12 / SEX M / MBI SYNL4AXPEJ / PART A 2026-10-01 / PART B 2026-10-01",
+  "address_proof": "188 Park Ave Phoenix AZ 85002"
+ }
+}

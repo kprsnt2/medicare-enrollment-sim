@@ -1,0 +1,15 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-11
+Name: THOMPSON, THOMAS
+DOB: 1933-02-14   Sex: F
+Medicare No: SYN4GYM6JW
+Part A effective: 1998-02-01   Part B effective: 1998-02-01
+Address: 204 Pine Rd
+City: Houston   State: TX   ZIP: 77001   County: Harris
+Phone: 602-555-6382
+Plan selected: Sunrise Care HMO (SYN-H0001-001)
+PCP: Dr. Maya Iyer
+Election: SEP   Sep reason: LOST_EMPLOYER_COVERAGE   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: I prefer morning phone calls.
+Attachment A (Medicare card copy): THOMPSON THOMAS / DOB 1933-02-14 / SEX F / MBI SYN4GYM6JW / PART A 1998-02-01 / PART B 1998-02-01

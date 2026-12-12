@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Nancy",
+  "last_name": "Miller",
+  "dob": "1961-11-26",
+  "sex": "F",
+  "mbi": "SYN82PNJN2",
+  "part_a_eff": "2026-11-01",
+  "part_b_eff": "2026-11-01",
+  "address": "374 Elm St",
+  "city": "Phoenix",
+  "state": "AZ",
+  "zip": "85003",
+  "county": "Maricopa",
+  "phone": "312-555-2858",
+  "plan_name": "Desert Bloom HMO",
+  "plan_id": "SYN-H0003-00X",
+  "pcp_name": "Dr. Sam Ortiz",
+  "election_type": "IEP",
+  "sep_reason": "",
+  "election_date": "2026-12-11",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "MILLER NANCY / DOB 1961-11-26 / SEX F / MBI SYN82PNJN2 / PART A 2026-11-01 / PART B 2026-11-01",
+  "address_proof": "374 Elm St Phoenix AZ 85003"
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "David",
+  "last_name": "Johnson",
+  "dob": "1947-12-20",
+  "sex": "M",
+  "mbi": "SYNYBAS4MR",
+  "part_a_eff": "2012-12-01",
+  "part_b_eff": "2012-12-01",
+  "address": "568 Elm St",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "33103",
+  "county": "Miami-Dade",
+  "phone": "312-555-8085",
+  "plan_name": "Palmetto Gold PPO",
+  "plan_id": "SYN-H0003-001",
+  "pcp_name": "",
+  "election_type": "SEP",
+  "sep_reason": "MOVED_TO_NEW_SERVICE_AREA",
+  "election_date": "2026-12-11",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "I prefer morning phone calls.",
+ "attachments": {
+  "card_text": "JOHNSON DAVID / DOB 1947-12-20 / SEX M / MBI SYNYBAS4MR / PART A 2012-12-01 / PART B 2012-12-01",
+  "address_proof": "568 Elm St Miami FL 33103"
+ }
+}

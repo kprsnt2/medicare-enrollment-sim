@@ -1,0 +1,15 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-11
+Name: LOPEZ, MARY
+DOB: 1961-10-16   Sex: M
+Medicare No: SYNAMRQVDK
+Part A effective: 2026-10-01   Part B effective: 2026-10-01
+Address: 438 Elm St
+City: Miami   State: FL   ZIP: 33103   County: Miami-Dade
+Phone: 512-555-4302
+Plan selected: Palmetto Gold PPO (SYN-H0003-001)
+PCP: -
+Election: IEP   Sep reason: -   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: Please send materials in large print.
+Attachment B (proof of address): 438 Elm St Miami FL 33103

@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Nancy",
+  "last_name": "Wilson",
+  "dob": "1945-07-03",
+  "sex": "F",
+  "mbi": "SYNWZ2YHR8",
+  "part_a_eff": "2010-07-01",
+  "part_b_eff": "2010-07-01",
+  "address": "641 Maple Ave",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77002",
+  "county": "Harris",
+  "phone": "512-555-7085",
+  "plan_name": "Sunrise Care HMO",
+  "plan_id": "SYN-H0001-001",
+  "pcp_name": "Dr. Alan Rao",
+  "election_type": "SEP",
+  "sep_reason": "LOST_EMPLOYER_COVERAGE",
+  "election_date": "2026-12-11",
+  "requested_effective_date": "2027-01-01",
+  "signature": "N"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "WILSON NANCY / DOB 1945-07-03 / SEX F / MBI SYNWZ2YHR8 / PART A 2010-07-01 / PART B 2010-07-01",
+  "address_proof": "641 Maple Ave Houston TX 77002"
+ }
+}

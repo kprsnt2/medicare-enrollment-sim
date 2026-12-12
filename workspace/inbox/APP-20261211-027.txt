@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-11
+Name: WILLIAMS, ROBERT
+DOB: 1930-08-12   Sex: F
+Medicare No: SYN5BJYA8G
+Part A effective: 1995-08-01   Part B effective: 1995-08-01
+Address: 819 Oak St
+City: Miami   State: FL   ZIP: 78702   County: Miami-Dade
+Phone: 305-555-6019
+Plan selected: Palmetto Gold PPO (SYN-H0003-001)
+PCP: -
+Election: SEP   Sep reason: MOVED_TO_NEW_SERVICE_AREA   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): WILLIAMS ROBERT / DOB 1930-08-12 / SEX F / MBI SYN5BJYA8G / PART A 1995-08-01 / PART B 1995-08-01
+Attachment B (proof of address): 819 Oak St Miami FL 33101
