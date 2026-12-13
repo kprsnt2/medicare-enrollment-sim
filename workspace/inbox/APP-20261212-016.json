@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Nancy",
+  "last_name": "Brown",
+  "dob": "1953-06-04",
+  "sex": "M",
+  "mbi": "SYN4QASSR2",
+  "part_a_eff": "2018-06-01",
+  "part_b_eff": "2018-06-01",
+  "address": "461 Cedar Ln",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "33101",
+  "county": "Miami-Dade",
+  "phone": "512-555-8885",
+  "plan_name": "Palmetto Gold PPO",
+  "plan_id": "SYN-H0003-001",
+  "pcp_name": "",
+  "election_type": "SEP",
+  "sep_reason": "MOVED_TO_NEW_SERVICE_AREA",
+  "election_date": "2026-12-12",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "BROWN NANCY / DOB 1953-06-04 / SEX M / MBI SYN4QASSR2 / PART A 2018-06-01 / PART B 2018-06-01",
+  "address_proof": "461 Cedar Ln Miami FL 33101"
+ }
+}

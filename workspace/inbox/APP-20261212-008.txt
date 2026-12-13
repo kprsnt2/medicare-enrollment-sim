@@ -1,0 +1,15 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-12
+Name: LEE, RICHARD
+DOB: 1939-09-22   Sex: M
+Medicare No: SYNV3XGR9J
+Part A effective: 2004-09-01   Part B effective: 2005-09-01
+Address: 168 Oak St
+City: Phoenix   State: AZ   ZIP: 85001   County: Maricopa
+Phone: 602-555-9158
+Plan selected: Sunrise Choice PPO (SYN-H0001-002)
+PCP: -
+Election: SEP   Sep reason: MOVED_TO_NEW_SERVICE_AREA   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment B (proof of address): 168 Oak St Phoenix AZ 85001

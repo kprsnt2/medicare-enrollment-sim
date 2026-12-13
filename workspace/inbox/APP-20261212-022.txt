@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-12
+Name: DAVIS, JOHN
+DOB: 1949-03-04   Sex: F
+Medicare No: SYN84XA5FU
+Part A effective: 2014-03-01   Part B effective: 2014-03-01
+Address: 382 Oak St
+City: Miami   State: FL   ZIP: 33102   County: Miami-Dade
+Phone: 305-555-6664
+Plan selected: Palmetto Gold PPO (SYN-H0003-001)
+PCP: -
+Election: SEP   Sep reason: DUAL_ELIGIBLE   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: I prefer morning phone calls.
+Attachment A (Medicare card copy): DAVIS JOHN / DOB 1949-03-04 / SEX F / MBI SYN84XA5FU / PART A 2014-03-01 / PART B 2014-03-01
+Attachment B (proof of address): 382 Oak St Miami FL 33102

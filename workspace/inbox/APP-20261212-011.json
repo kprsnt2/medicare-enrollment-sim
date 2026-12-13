@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Charles",
+  "last_name": "Anderson",
+  "dob": "1962-02-16",
+  "sex": "M",
+  "mbi": "SYNNDGEMZJ",
+  "part_a_eff": "2027-02-01",
+  "part_b_eff": "2027-02-01",
+  "address": "377 Pine Rd",
+  "city": "Phoenix",
+  "state": "AZ",
+  "zip": "85003",
+  "county": "Maricopa",
+  "phone": "512-555-3849",
+  "plan_name": "Palmetto Gold PPO",
+  "plan_id": "SYN-H0003-001",
+  "pcp_name": "",
+  "election_type": "IEP",
+  "sep_reason": "",
+  "election_date": "2026-12-12",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "ANDERSON CHARLES / DOB 1962-02-16 / SEX M / MBI SYNNDGEMZJ / PART A 2027-02-01 / PART B 2027-02-01",
+  "address_proof": "377 Pine Rd Phoenix AZ 85003"
+ }
+}

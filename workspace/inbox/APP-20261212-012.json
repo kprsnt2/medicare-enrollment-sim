@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Michael",
+  "last_name": "Thomas",
+  "dob": "1957-06-04",
+  "sex": "M",
+  "mbi": "SYNB9RVRNG",
+  "part_a_eff": "2022-06-01",
+  "part_b_eff": "2022-06-01",
+  "address": "286 Lakeview Dr",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77001",
+  "county": "Harris",
+  "phone": "713-555-0436",
+  "plan_name": "Sunrise Care HMO",
+  "plan_id": "SYN-H0001-001",
+  "pcp_name": "Dr. Neha Kulkarni",
+  "election_type": "SEP",
+  "sep_reason": "DUAL_ELIGIBLE",
+  "election_date": "2026-12-12",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "THOMAS MICHAEL / DOB 1957-06-04 / SEX M / MBI SYNB9RVRNG / PART A 2022-06-01 / PART B 2022-06-01",
+  "address_proof": "286 Lakeview Dr Houston TX 77001"
+ }
+}

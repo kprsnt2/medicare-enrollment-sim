@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-12
+Name: SMITH, PATRICIA
+DOB: 1934-05-24   Sex: F
+Medicare No: SYN5F8YVHK
+Part A effective: 1999-05-01   Part B effective: 2000-05-01
+Address: 138 Park Ave
+City: Phoenix   State: AZ   ZIP: 85003   County: Maricopa
+Phone: 312-555-5976
+Plan selected: Desert Bloom HMO (SYN-H0003-002)
+PCP: Dr. Hana Kim
+Election: SEP   Sep reason: MOVED_TO_NEW_SERVICE_AREA   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): SMITH PATRICIA / DOB 1934-05-24 / SEX F / MBI SYN5F8YVHK / PART A 1999-05-01 / PART B 2000-05-01
+Attachment B (proof of address): 138 Park Ave Phoenix AZ 85003

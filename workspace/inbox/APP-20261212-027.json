@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Mary",
+  "last_name": "Thompson",
+  "dob": "1930-01-24",
+  "sex": "F",
+  "mbi": "SYN9QLSHFU",
+  "part_a_eff": "1995-01-01",
+  "part_b_eff": "1995-01-01",
+  "address": "769 Lakeview Dr",
+  "city": "Austin",
+  "state": "TX",
+  "zip": "78701",
+  "county": "Travis",
+  "phone": "305-555-1944",
+  "plan_name": "Sunrise Care HMO",
+  "plan_id": "SYN-H0001-001",
+  "pcp_name": "Dr. Maya yIer",
+  "election_type": "SEP",
+  "sep_reason": "LOST_EMPLOYER_COVERAGE",
+  "election_date": "2026-12-12",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "My regular doctor is Dr. Maya Iyer at the clinic.",
+ "attachments": {
+  "card_text": "THOMPSON MARY / DOB 1930-01-24 / SEX F / MBI SYN9QLSHFU / PART A 1995-01-01 / PART B 1995-01-01",
+  "address_proof": "769 Lakeview Dr Austin TX 78701"
+ }
+}

@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-12
+Name: JOHNSON, JAMES
+DOB: 1931-11-15   Sex: M
+Medicare No: SYNMH5L9MU
+Part A effective: 1996-11-01   Part B effective: 1996-11-01
+Address: 628 Cedar Ln
+City: Miami   State: FL   ZIP: 33101   County: Miami-Dade
+Phone: 713-555-5789
+Plan selected: Palmetto Gold PPO (SYN-H0003-001)
+PCP: -
+Election: SEP   Sep reason: MOVED_TO_NEW_SERVICE_AREA   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): JOHNSON JAMES / DOB 1931-11-15 / SEX M / MBI SYNMH5L9MU / PART A 1996-11-01 / PART B 1996-11-01
+Attachment B (proof of address): 628 Cedar Ln Miami FL 33101

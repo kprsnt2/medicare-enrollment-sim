@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-12
+Name: SMITH, MARY
+DOB: 1935-12-09   Sex: M
+Medicare No: SYNJVNR7U9
+Part A effective: 2000-12-01   Part B effective: 2000-12-01
+Address: 767 Hill St
+City: Miami   State: FL   ZIP: 33102   County: Miami-Dade
+Phone: 512-555-2869
+Plan selected: Palmetto Gold PPO (SYN-H0003-001)
+PCP: -
+Election: SEP   Sep reason: MOVED_TO_NEW_SERVICE_AREA   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): SMITH MARY / DOB 1935-12-09 / SEX M / MBI SYNJVNR7U9 / PART A 2000-12-01 / PART B 2000-12-01
+Attachment B (proof of address): 767 Hill St Miami FL 33102

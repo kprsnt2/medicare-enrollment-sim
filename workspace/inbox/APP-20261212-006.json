@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Richard",
+  "last_name": "Miller",
+  "dob": "1949-02-22",
+  "sex": "M",
+  "mbi": "SYNFY5WXQQ",
+  "part_a_eff": "2014-02-01",
+  "part_b_eff": "2014-02-01",
+  "address": "851 Elm St",
+  "city": "Chicago",
+  "state": "IL",
+  "zip": "60603",
+  "county": "Cook",
+  "phone": "312-555-9962",
+  "plan_name": "Lakeshore Prime HMO",
+  "plan_id": "SYN-H0002-001",
+  "pcp_name": "Dr. Laura Weiss",
+  "election_type": "SEP",
+  "sep_reason": "MOVED_TO_NEW_SERVICE_AREA",
+  "election_date": "2026-12-12",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "Thank you for your help.",
+ "attachments": {
+  "card_text": "MILLER RICHARD / DOB 1949-02-22 / SEX M / MBI SYNFY5WXQQ / PART A 2014-02-01 / PART B 2014-02-01",
+  "address_proof": "851 Elm St Chicago IL 60603"
+ }
+}

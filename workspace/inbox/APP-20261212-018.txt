@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-12
+Name: JONES, JOHN
+DOB: 1958-12-22   Sex: F
+Medicare No: SYN2HAW85K
+Part A effective: 2023-12-01   Part B effective: 2023-12-01
+Address: 971 Cedar Ln
+City: Chicago   State: IL   ZIP: 60601   County: Cook
+Phone: 512-555-9062
+Plan selected: Lakeshore Prime HMO (SYN-H0002-00X)
+PCP: Dr. Laura Weiss
+Election: SEP   Sep reason: LOST_EMPLOYER_COVERAGE   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: Please send materials in large print.
+Attachment A (Medicare card copy): JONES JOHN / DOB 1958-12-22 / SEX F / MBI SYN2HAW85K / PART A 2023-12-01 / PART B 2023-12-01
+Attachment B (proof of address): 971 Cedar Ln Chicago IL 60601

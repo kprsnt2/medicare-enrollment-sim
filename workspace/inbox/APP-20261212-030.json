@@ -1,0 +1,29 @@
+{
+ "form": {
+  "first_name": "Michael",
+  "last_name": "Miller",
+  "dob": "1954-10-02",
+  "sex": "F",
+  "mbi": "SYNSU2SX4V",
+  "part_a_eff": "2019-10-01",
+  "part_b_eff": "2019-10-01",
+  "address": "589 Cedar Ln",
+  "city": "Austin",
+  "state": "TX",
+  "zip": "78702",
+  "county": "Travis",
+  "phone": "305-555-4856",
+  "plan_name": "Sunrise Care HMO",
+  "plan_id": "SYN-H0001-001",
+  "pcp_name": "Dr. Alan Rao",
+  "election_type": "SEP",
+  "sep_reason": "PLAN_CONTRACT_ENDED",
+  "election_date": "2026-12-12",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "MILLER MICHAEL / DOB 1954-10-02 / SEX F / MBI SYNSU2SX4V / PART A 2019-10-01 / PART B 2019-10-01"
+ }
+}

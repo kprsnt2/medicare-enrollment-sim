@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Karen",
+  "last_name": "Anderson",
+  "dob": "1958-02-19",
+  "sex": "M",
+  "mbi": "SYNK9MMVNU",
+  "part_a_eff": "2023-02-01",
+  "part_b_eff": "2023-02-01",
+  "address": "809 Pine Rd",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77002",
+  "county": "Harris",
+  "phone": "602-555-3362",
+  "plan_name": "Desert Bloom HMO",
+  "plan_id": "SYN-H0003-002",
+  "pcp_name": "Dr. Hana Kim",
+  "election_type": "SEP",
+  "sep_reason": "MOVED_TO_NEW_SERVICE_AREA",
+  "election_date": "2026-12-12",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "Please send materials in large print.",
+ "attachments": {
+  "card_text": "ANDERSON KAREN / DOB 1958-02-19 / SEX M / MBI SYNK9MMVNU / PART A 2023-02-01 / PART B 2023-02-01",
+  "address_proof": "809 Pine Rd Houston TX 77002"
+ }
+}

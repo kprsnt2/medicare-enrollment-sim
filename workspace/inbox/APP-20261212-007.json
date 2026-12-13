@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Robert",
+  "last_name": "Anderson",
+  "dob": "1937-04-02",
+  "sex": "F",
+  "mbi": "SYN9PLU4NF",
+  "part_a_eff": "2002-04-01",
+  "part_b_eff": "2002-04-01",
+  "address": "169 Maple Ave",
+  "city": "Austin",
+  "state": "TX",
+  "zip": "78701",
+  "county": "Travis",
+  "phone": "512-555-1885",
+  "plan_name": "Sunrise Care HMO",
+  "plan_id": "SYN-H0001-001",
+  "pcp_name": "Dr. Neha Kulkarni",
+  "election_type": "SEP",
+  "sep_reason": "PLAN_CONTRACT_ENDED",
+  "election_date": "2026-12-12",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "ANDERSON ROBERT / DOB 1937-04-02 / SEX F / MBI SYN9PLU4NF / PART A 2002-04-01 / PART B 2002-04-01",
+  "address_proof": "169 Maple Ave Austin TX 78701"
+ }
+}

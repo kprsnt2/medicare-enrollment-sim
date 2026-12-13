@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Patricia",
+  "last_name": "Wilson",
+  "dob": "1937-10-26",
+  "sex": "M",
+  "mbi": "SYNS5EHBKB",
+  "part_a_eff": "2002-10-01",
+  "part_b_eff": "2002-10-01",
+  "address": "833 Hill St",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77003",
+  "county": "Harris",
+  "phone": "305-555-3215",
+  "plan_name": "Sunrise Care HMO",
+  "plan_id": "SYN-H0001-001",
+  "pcp_name": "Dr. Chris Doyle",
+  "election_type": "SEP",
+  "sep_reason": "DUAL_ELIGIBLE",
+  "election_date": "2026-12-12",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "I prefer morning phone calls.",
+ "attachments": {
+  "card_text": "WILSON PATRICIA / DOB 1937-10-26 / SEX M / MBI SYNS5EHBKB / PART A 2002-10-01 / PART B 2002-10-01",
+  "address_proof": "833 Hill St Houston TX 77003"
+ }
+}

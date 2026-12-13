@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "David",
+  "last_name": "Williams",
+  "dob": "1950-08-21",
+  "sex": "F",
+  "mbi": "SYNCGJAZPG",
+  "part_a_eff": "2015-08-01",
+  "part_b_eff": "2015-08-01",
+  "address": "78 Hill St",
+  "city": "Phoenix",
+  "state": "AZ",
+  "zip": "85003",
+  "county": "Maricopa",
+  "phone": "602-555-0504",
+  "plan_name": "Palmetto Gold PPO",
+  "plan_id": "SYN-H0003-00X",
+  "pcp_name": "",
+  "election_type": "SEP",
+  "sep_reason": "PLAN_CONTRACT_ENDED",
+  "election_date": "2026-12-12",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "WILLIAMS DAVID / DOB 1950-08-21 / SEX F / MBI SYNCGJAZPG / PART A 2015-08-01 / PART B 2015-08-01",
+  "address_proof": "78 Hill St Phoenix AZ 85003"
+ }
+}

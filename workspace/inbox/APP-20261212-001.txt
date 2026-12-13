@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-12
+Name: DAVIS, RICHARD
+DOB: 1953-03-11   Sex: M
+Medicare No: SYNUYQXBQN
+Part A effective: 2018-03-01   Part B effective: 2018-03-01
+Address: 304 Elm St
+City: Phoenix   State: AZ   ZIP: 85003   County: Maricopa
+Phone: 713-555-0369
+Plan selected: Palmetto Gold PPO (SYN-H0003-001)
+PCP: -
+Election: AEP   Sep reason: -   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): DAVIS RICHARD / DOB 1953-03-11 / SEX M / MBI SYNUYQXBQN / PART A 2018-03-01 / PART B 2018-03-01
+Attachment B (proof of address): 304 Elm St Phoenix AZ 85003
