@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Richard",
+  "last_name": "Hernandez",
+  "dob": "1952-08-27",
+  "sex": "M",
+  "mbi": "SYNQX4TVLA",
+  "part_a_eff": "2017-08-01",
+  "part_b_eff": "2017-08-01",
+  "address": "590 Pine Rd",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "33103",
+  "county": "Miami-Dade",
+  "phone": "312-555-2303",
+  "plan_name": "Palmetto Gold PPO",
+  "plan_id": "SYN-H0003-001",
+  "pcp_name": "",
+  "election_type": "SEP",
+  "sep_reason": "LOST_EMPLOYER_COVERAGE",
+  "election_date": "2026-12-13",
+  "requested_effective_date": "2026-12-01",
+  "signature": "Y"
+ },
+ "notes": "Thank you for your help.",
+ "attachments": {
+  "card_text": "HERNANDEZ RICHARD / DOB 1952-08-27 / SEX M / MBI SYNQX4TVLA / PART A 2017-08-01 / PART B 2017-08-01",
+  "address_proof": "590 Pine Rd Miami FL 33103"
+ }
+}

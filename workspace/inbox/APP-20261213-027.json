@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Joseph",
+  "last_name": "Brown",
+  "dob": "1939-11-11",
+  "sex": "M",
+  "mbi": "SYNF5F9868",
+  "part_a_eff": "2004-11-01",
+  "part_b_eff": "2004-11-01",
+  "address": "243 Maple Ave",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77003",
+  "county": "Harris",
+  "phone": "512-555-2435",
+  "plan_name": "Sunrise Care HMO",
+  "plan_id": "SYN-H0001-001",
+  "pcp_name": "Dr. Chris Dyole",
+  "election_type": "SEP",
+  "sep_reason": "PLAN_CONTRACT_ENDED",
+  "election_date": "2026-12-13",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "My regular doctor is Dr. Chris Doyle at the clinic.",
+ "attachments": {
+  "card_text": "BROWN JOSEPH / DOB 1939-11-11 / SEX M / MBI SYNF5F9868 / PART A 2004-11-01 / PART B 2004-11-01",
+  "address_proof": "243 Maple Ave Houston TX 77003"
+ }
+}

@@ -1,0 +1,15 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-13
+Name: JACKSON, MICHAEL
+DOB: 1941-01-26   Sex: F
+Medicare No: SYNMAZTHJP
+Part A effective: 2006-01-01   Part B effective: 2006-01-01
+Address: 138 Cedar Ln
+City: Houston   State: TX   ZIP: 77002   County: Harris
+Phone: 305-555-1004
+Plan selected: Sunrise Choice PPO (SYN-H0001-002)
+PCP: -
+Election: SEP   Sep reason: MOVED_TO_NEW_SERVICE_AREA   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment B (proof of address): 138 Cedar Ln Houston TX 77002

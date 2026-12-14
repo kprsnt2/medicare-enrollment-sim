@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Charles",
+  "last_name": "Taylor",
+  "dob": "1947-06-20",
+  "sex": "M",
+  "mbi": "SYNZLR6ZD6",
+  "part_a_eff": "2012-06-01",
+  "part_b_eff": "2012-06-01",
+  "address": "392 Hill St",
+  "city": "Phoenix",
+  "state": "AZ",
+  "zip": "85001",
+  "county": "Maricopa",
+  "phone": "512-555-5288",
+  "plan_name": "Palmetto Gold PPO",
+  "plan_id": "SYN-H0003-001",
+  "pcp_name": "",
+  "election_type": "SEP",
+  "sep_reason": "DUAL_ELIGIBLE",
+  "election_date": "2026-12-13",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "TAYLOR CHARLES / DOB 1947-06-20 / SEX M / MBI SYNZLR6ZD6 / PART A 2012-06-01 / PART B 2012-06-01",
+  "address_proof": "392 Hill St Phoenix AZ 85001"
+ }
+}

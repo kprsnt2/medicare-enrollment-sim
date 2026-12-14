@@ -1,0 +1,29 @@
+{
+ "form": {
+  "first_name": "Charles",
+  "last_name": "Brown",
+  "dob": "1935-04-14",
+  "sex": "F",
+  "mbi": "SYNZ3NM4ZF",
+  "part_a_eff": "2000-04-01",
+  "part_b_eff": "2000-04-01",
+  "address": "373 Elm St",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "33101",
+  "county": "Harris",
+  "phone": "305-555-5397",
+  "plan_name": "Sunrise Care HMO",
+  "plan_id": "SYN-H0001-001",
+  "pcp_name": "Dr. Neha Kulkarni",
+  "election_type": "SEP",
+  "sep_reason": "PLAN_CONTRACT_ENDED",
+  "election_date": "2026-12-13",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "address_proof": "373 Elm St Houston TX 77003"
+ }
+}

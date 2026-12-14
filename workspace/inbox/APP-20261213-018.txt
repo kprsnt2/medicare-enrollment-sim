@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-13
+Name: MOORE, HELEN
+DOB: 1941-06-26   Sex: M
+Medicare No: SYN6U3RF2R
+Part A effective: 2006-06-01   Part B effective: 2006-06-01
+Address: 409 Cedar Ln
+City: Austin   State: TX   ZIP: 78702   County: Travis
+Phone: 312-555-4684
+Plan selected: Sunrise Care HMO (SYN-H0001-00X)
+PCP: Dr. Neha Kulkarni
+Election: SEP   Sep reason: LOST_EMPLOYER_COVERAGE   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): MOORE HELEN / DOB 1941-06-26 / SEX M / MBI SYN6U3RF2R / PART A 2006-06-01 / PART B 2006-06-01
+Attachment B (proof of address): 409 Cedar Ln Austin TX 78702

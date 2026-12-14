@@ -139535,7 +139535,7 @@
  },
  "APP-20261208-009": {
   "attempts": 1,
-  "basket_reason": "REJ-AREA",
+  "basket_reason": null,
   "case_id": "APP-20261208-009",
   "changes": [],
   "channel": "digital",
@@ -139546,7 +139546,7 @@
     "message": "Member's county is outside the plan's service area"
    }
   ],
-  "disposition_date": null,
+  "disposition_date": "2026-12-13",
   "fields": {
    "address": "938 Lakeview Dr",
    "city": "Miami",
@@ -139580,6 +139580,13 @@
     "file": "workspace/letters/APP-20261208-009_RFI.txt",
     "kind": "RFI",
     "sha": "4b71ea1dbd8b8dadb243193aa0d354946abb5f164c2ff41b9b017218bbcb4e4b",
+    "source": "openai"
+   },
+   {
+    "date": "2026-12-13",
+    "file": "workspace/letters/APP-20261208-009_CLOSED_INCOMPLETE.txt",
+    "kind": "CLOSED_INCOMPLETE",
+    "sha": "8ef1b9000295a86b6ad046a30cb9cc7f867f573191e5dede2d4cfe283d61be38",
     "source": "openai"
    }
   ],
@@ -139642,7 +139649,7 @@
   "received_date": "2026-12-08",
   "rfi_deadline": "2026-12-13",
   "source_text": "first_name: William\nlast_name: Martinez\ndob: 1934-10-05\nsex: F\nmbi: SYNP7JENHU\npart_a_eff: 1999-10-01\npart_b_eff: 1999-10-01\naddress: 938 Lakeview Dr\ncity: Miami\nstate: FL\nzip: 33101\ncounty: Miami-Dade\nphone: 713-555-6093\nplan_name: Lakeshore Prime HMO\nplan_id: SYN-H0002-001\npcp_name: Dr. Laura Weiss\nelection_type: SEP\nsep_reason: MOVED_TO_NEW_SERVICE_AREA\nelection_date: 2026-12-08\nrequested_effective_date: 2027-01-01\nsignature: Y\nNotes: I prefer morning phone calls.\nAttachment A (Medicare card copy): MARTINEZ WILLIAM / DOB 1934-10-05 / SEX F / MBI SYNP7JENHU / PART A 1999-10-01 / PART B 1999-10-01\nAttachment B (proof of address): 938 Lakeview Dr Miami FL 33101",
-  "state": "PENDING_MEMBER"
+  "state": "CLOSED_INCOMPLETE"
  },
  "APP-20261208-010": {
   "attempts": 0,
@@ -139861,7 +139868,7 @@
  },
  "APP-20261208-012": {
   "attempts": 1,
-  "basket_reason": "REJ-DEMO",
+  "basket_reason": null,
   "case_id": "APP-20261208-012",
   "changes": [],
   "channel": "digital",
@@ -139872,7 +139879,7 @@
     "message": "Name, date of birth or sex does not match the master file"
    }
   ],
-  "disposition_date": null,
+  "disposition_date": "2026-12-13",
   "fields": {
    "address": "648 Park Ave",
    "city": "Phoenix",
@@ -139906,6 +139913,13 @@
     "file": "workspace/letters/APP-20261208-012_RFI.txt",
     "kind": "RFI",
     "sha": "02b2ad4f26af61a80fb8bf5720dcc521642aaec13c8300f5f21c7958af68d8f0",
+    "source": "openai"
+   },
+   {
+    "date": "2026-12-13",
+    "file": "workspace/letters/APP-20261208-012_CLOSED_INCOMPLETE.txt",
+    "kind": "CLOSED_INCOMPLETE",
+    "sha": "45b3e9d71eecdac422f1c117744d51b0994d2736fa8a8b229ab5f4259196614e",
     "source": "openai"
    }
   ],
@@ -139967,7 +139981,7 @@
   "received_date": "2026-12-08",
   "rfi_deadline": "2026-12-13",
   "source_text": "first_name: David\nlast_name: Andersno\ndob: 1933-10-05\nsex: F\nmbi: SYNN8JBQQ9\npart_a_eff: 1998-10-01\npart_b_eff: 1998-10-01\naddress: 648 Park Ave\ncity: Phoenix\nstate: AZ\nzip: 85003\ncounty: Maricopa\nphone: 312-555-7998\nplan_name: Sunrise Choice PPO\nplan_id: SYN-H0001-002\npcp_name: \nelection_type: SEP\nsep_reason: PLAN_CONTRACT_ENDED\nelection_date: 2026-12-08\nrequested_effective_date: 2027-01-01\nsignature: Y\nNotes: I prefer morning phone calls.\nAttachment B (proof of address): 648 Park Ave Phoenix AZ 85003",
-  "state": "PENDING_MEMBER"
+  "state": "CLOSED_INCOMPLETE"
  },
  "APP-20261208-013": {
   "attempts": 0,
@@ -140868,12 +140882,12 @@
  },
  "APP-20261208-024": {
   "attempts": 1,
-  "basket_reason": "INCOMPLETE",
+  "basket_reason": null,
   "case_id": "APP-20261208-024",
   "changes": [],
   "channel": "paper",
   "cms_history": [],
-  "disposition_date": null,
+  "disposition_date": "2026-12-13",
   "fields": {
    "address": "873 Oak St",
    "city": "Phoenix",
@@ -140906,6 +140920,13 @@
     "file": "workspace/letters/APP-20261208-024_RFI.txt",
     "kind": "RFI",
     "sha": "2447aab91107ffd0b167e5c7422d79426c52bf0c8e85dacde91a54c3d80dd74f",
+    "source": "openai"
+   },
+   {
+    "date": "2026-12-13",
+    "file": "workspace/letters/APP-20261208-024_CLOSED_INCOMPLETE.txt",
+    "kind": "CLOSED_INCOMPLETE",
+    "sha": "71fdfdd3ce06f815edec2ea4dcf62801f077e2a45973966edd94e6f7f8f8c4a8",
     "source": "openai"
    }
   ],
@@ -140941,7 +140962,7 @@
   "received_date": "2026-12-08",
   "rfi_deadline": "2026-12-13",
   "source_text": "MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)\nReceived: 2026-12-08\nName: BROWN, DAVID\nDOB: 1961-10-28   Sex: F\nMedicare No: SYNXL9HR8Y\nPart A effective: 2026-10-01   Part B effective: 2026-10-01\nAddress: 873 Oak St\nCity: Phoenix   State: AZ   ZIP: 85001   County: Maricopa\nPhone: 512-555-2577\nPlan selected: Desert Bloom HMO (SYN-H0003-002)\nPCP: Dr. Hana Kim\nElection: IEP   Sep reason: -   Signed: No\nRequested effective date: 2027-01-01\nNotes: -\nAttachment A (Medicare card copy): BROWN DAVID / DOB 1961-10-28 / SEX F / MBI SYNXL9HR8Y / PART A 2026-10-01 / PART B 2026-10-01\nAttachment B (proof of address): 873 Oak St Phoenix AZ 85001",
-  "state": "PENDING_MEMBER"
+  "state": "CLOSED_INCOMPLETE"
  },
  "APP-20261208-025": {
   "attempts": 0,
@@ -152210,7 +152231,7 @@
   "state": "ACCEPTED"
  },
  "APP-20261212-029": {
-  "attempts": 0,
+  "attempts": 1,
   "basket_reason": "REJ-NOENT",
   "case_id": "APP-20261212-029",
   "changes": [],
@@ -152307,7 +152328,7 @@
   "received_date": "2026-12-12",
   "rfi_deadline": null,
   "source_text": "first_name: Karen\nlast_name: Jackson\ndob: 1961-11-03\nsex: M\nmbi: SYN64VMS2R\npart_a_eff: 2026-11-01\npart_b_eff: 2026-11-01\naddress: 918 Pine Rd\ncity: Phoenix\nstate: AZ\nzip: 85001\ncounty: Maricopa\nphone: 512-555-6243\nplan_name: Palmetto Gold PPO\nplan_id: SYN-H0003-001\npcp_name: \nelection_type: IEP\nsep_reason: \nelection_date: 2026-12-12\nrequested_effective_date: 2027-01-01\nsignature: Y\nNotes: -\nAttachment A (Medicare card copy): JACKSON KAREN / DOB 1961-11-03 / SEX M / MBI SYN64VMS2R / PART A 2026-11-01 / PART B 2026-11-01\nAttachment B (proof of address): 918 Pine Rd Phoenix AZ 85001",
-  "state": "IN_BASKET"
+  "state": "ESCALATED"
  },
  "APP-20261212-030": {
   "attempts": 0,
@@ -152414,6 +152435,2792 @@
   "received_date": "2026-12-12",
   "rfi_deadline": null,
   "source_text": "first_name: Michael\nlast_name: Miller\ndob: 1954-10-02\nsex: F\nmbi: SYNSU2SX4V\npart_a_eff: 2019-10-01\npart_b_eff: 2019-10-01\naddress: 589 Cedar Ln\ncity: Austin\nstate: TX\nzip: 78702\ncounty: Travis\nphone: 305-555-4856\nplan_name: Sunrise Care HMO\nplan_id: SYN-H0001-001\npcp_name: Dr. Alan Rao\nelection_type: SEP\nsep_reason: PLAN_CONTRACT_ENDED\nelection_date: 2026-12-12\nrequested_effective_date: 2027-01-01\nsignature: Y\nNotes: -\nAttachment A (Medicare card copy): MILLER MICHAEL / DOB 1954-10-02 / SEX F / MBI SYNSU2SX4V / PART A 2019-10-01 / PART B 2019-10-01",
+  "state": "ACCEPTED"
+ },
+ "APP-20261213-001": {
+  "attempts": 1,
+  "basket_reason": null,
+  "case_id": "APP-20261213-001",
+  "changes": [
+   {
+    "event_seq": 15770,
+    "evidence": "",
+    "field": "requested_effective_date",
+    "new": "2027-01-01",
+    "old": "2026-12-01"
+   }
+  ],
+  "channel": "paper",
+  "cms_history": [
+   {
+    "code": "REJ-ELIG-DATE",
+    "date": "2026-12-13",
+    "message": "Requested effective date is not consistent with the election period"
+   },
+   {
+    "code": "ACC",
+    "date": "2026-12-13",
+    "message": "Accepted"
+   }
+  ],
+  "disposition_date": "2026-12-13",
+  "fields": {
+   "address": "814 Pine Rd",
+   "city": "Austin",
+   "county": "Travis",
+   "dob": "1942-11-13",
+   "election_date": "2026-12-13",
+   "election_type": "SEP",
+   "first_name": "BETTY",
+   "last_name": "THOMPSON",
+   "mbi": "SYNE3YFRDB",
+   "part_a_eff": "2007-11-01",
+   "part_b_eff": "2007-11-01",
+   "pcp_name": "",
+   "phone": "512-555-4541",
+   "plan_id": "SYN-H0001-002",
+   "plan_name": "Sunrise Choice PPO",
+   "requested_effective_date": "2027-01-01",
+   "sep_reason": "MOVED_TO_NEW_SERVICE_AREA",
+   "sex": "F",
+   "signature": "Y",
+   "state": "TX",
+   "zip": "78702"
+  },
+  "flags": [],
+  "intake_failures": 0,
+  "last_code": "ACC",
+  "last_message": "Accepted",
+  "letters": [
+   {
+    "date": "2026-12-13",
+    "file": "workspace/letters/APP-20261213-001_ACCEPT.txt",
+    "kind": "ACCEPT",
+    "sha": "9060dec7687e60ce0441f1a08894b7acf50b40e680bec07359b2970e46a913f0",
+    "source": "openai"
+   }
+  ],
+  "original_fields": {
+   "address": "814 Pine Rd",
+   "city": "Austin",
+   "county": "Travis",
+   "dob": "1942-11-13",
+   "election_date": "2026-12-13",
+   "election_type": "SEP",
+   "first_name": "BETTY",
+   "last_name": "THOMPSON",
+   "mbi": "SYNE3YFRDB",
+   "part_a_eff": "2007-11-01",
+   "part_b_eff": "2007-11-01",
+   "pcp_name": "",
+   "phone": "512-555-4541",
+   "plan_id": "SYN-H0001-002",
+   "plan_name": "Sunrise Choice PPO",
+   "requested_effective_date": "2026-12-01",
+   "sep_reason": "MOVED_TO_NEW_SERVICE_AREA",
+   "sex": "F",
+   "signature": "Y",
+   "state": "TX",
+   "zip": "78702"
+  },
+  "received_date": "2026-12-13",
+  "rfi_deadline": null,
+  "source_text": "MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)\nReceived: 2026-12-13\nName: THOMPSON, BETTY\nDOB: 1942-11-13   Sex: F\nMedicare No: SYNE3YFRDB\nPart A effective: 2007-11-01   Part B effective: 2007-11-01\nAddress: 814 Pine Rd\nCity: Austin   State: TX   ZIP: 78702   County: Travis\nPhone: 512-555-4541\nPlan selected: Sunrise Choice PPO (SYN-H0001-002)\nPCP: -\nElection: SEP   Sep reason: MOVED_TO_NEW_SERVICE_AREA   Signed: Yes\nRequested effective date: 2026-12-01\nNotes: -\nAttachment A (Medicare card copy): THOMPSON BETTY / DOB 1942-11-13 / SEX F / MBI SYNE3YFRDB / PART A 2007-11-01 / PART B 2007-11-01\nAttachment B (proof of address): 814 Pine Rd Austin TX 78702",
+  "state": "ACCEPTED"
+ },
+ "APP-20261213-002": {
+  "attempts": 1,
+  "basket_reason": null,
+  "case_id": "APP-20261213-002",
+  "changes": [
+   {
+    "event_seq": 15755,
+    "evidence": "",
+    "field": "requested_effective_date",
+    "new": "2027-01-01",
+    "old": "2026-12-01"
+   }
+  ],
+  "channel": "digital",
+  "cms_history": [
+   {
+    "code": "REJ-ELIG-DATE",
+    "date": "2026-12-13",
+    "message": "Requested effective date is not consistent with the election period"
+   },
+   {
+    "code": "ACC",
+    "date": "2026-12-13",
+    "message": "Accepted"
+   }
+  ],
+  "disposition_date": "2026-12-13",
+  "fields": {
+   "address": "590 Pine Rd",
+   "city": "Miami",
+   "county": "Miami-Dade",
+   "dob": "1952-08-27",
+   "election_date": "2026-12-13",
+   "election_type": "SEP",
+   "first_name": "Richard",
+   "last_name": "Hernandez",
+   "mbi": "SYNQX4TVLA",
+   "part_a_eff": "2017-08-01",
+   "part_b_eff": "2017-08-01",
+   "pcp_name": "",
+   "phone": "312-555-2303",
+   "plan_id": "SYN-H0003-001",
+   "plan_name": "Palmetto Gold PPO",
+   "requested_effective_date": "2027-01-01",
+   "sep_reason": "LOST_EMPLOYER_COVERAGE",
+   "sex": "M",
+   "signature": "Y",
+   "state": "FL",
+   "zip": "33103"
+  },
+  "flags": [],
+  "intake_failures": 0,
+  "last_code": "ACC",
+  "last_message": "Accepted",
+  "letters": [
+   {
+    "date": "2026-12-13",
+    "file": "workspace/letters/APP-20261213-002_ACCEPT.txt",
+    "kind": "ACCEPT",
+    "sha": "fc3787c85e9d77bbadd9055111002dcc49e15be25434bc1aba49911ad14010f9",
+    "source": "openai"
+   }
+  ],
+  "original_fields": {
+   "address": "590 Pine Rd",
+   "city": "Miami",
+   "county": "Miami-Dade",
+   "dob": "1952-08-27",
+   "election_date": "2026-12-13",
+   "election_type": "SEP",
+   "first_name": "Richard",
+   "last_name": "Hernandez",
+   "mbi": "SYNQX4TVLA",
+   "part_a_eff": "2017-08-01",
+   "part_b_eff": "2017-08-01",
+   "pcp_name": "",
+   "phone": "312-555-2303",
+   "plan_id": "SYN-H0003-001",
+   "plan_name": "Palmetto Gold PPO",
+   "requested_effective_date": "2026-12-01",
+   "sep_reason": "LOST_EMPLOYER_COVERAGE",
+   "sex": "M",
+   "signature": "Y",
+   "state": "FL",
+   "zip": "33103"
+  },
+  "payload": {
+   "attachments": {
+    "address_proof": "590 Pine Rd Miami FL 33103",
+    "card_text": "HERNANDEZ RICHARD / DOB 1952-08-27 / SEX M / MBI SYNQX4TVLA / PART A 2017-08-01 / PART B 2017-08-01"
+   },
+   "form": {
+    "address": "590 Pine Rd",
+    "city": "Miami",
+    "county": "Miami-Dade",
+    "dob": "1952-08-27",
+    "election_date": "2026-12-13",
+    "election_type": "SEP",
+    "first_name": "Richard",
+    "last_name": "Hernandez",
+    "mbi": "SYNQX4TVLA",
+    "part_a_eff": "2017-08-01",
+    "part_b_eff": "2017-08-01",
+    "pcp_name": "",
+    "phone": "312-555-2303",
+    "plan_id": "SYN-H0003-001",
+    "plan_name": "Palmetto Gold PPO",
+    "requested_effective_date": "2026-12-01",
+    "sep_reason": "LOST_EMPLOYER_COVERAGE",
+    "sex": "M",
+    "signature": "Y",
+    "state": "FL",
+    "zip": "33103"
+   },
+   "notes": "Thank you for your help."
+  },
+  "received_date": "2026-12-13",
+  "rfi_deadline": null,
+  "source_text": "first_name: Richard\nlast_name: Hernandez\ndob: 1952-08-27\nsex: M\nmbi: SYNQX4TVLA\npart_a_eff: 2017-08-01\npart_b_eff: 2017-08-01\naddress: 590 Pine Rd\ncity: Miami\nstate: FL\nzip: 33103\ncounty: Miami-Dade\nphone: 312-555-2303\nplan_name: Palmetto Gold PPO\nplan_id: SYN-H0003-001\npcp_name: \nelection_type: SEP\nsep_reason: LOST_EMPLOYER_COVERAGE\nelection_date: 2026-12-13\nrequested_effective_date: 2026-12-01\nsignature: Y\nNotes: Thank you for your help.\nAttachment A (Medicare card copy): HERNANDEZ RICHARD / DOB 1952-08-27 / SEX M / MBI SYNQX4TVLA / PART A 2017-08-01 / PART B 2017-08-01\nAttachment B (proof of address): 590 Pine Rd Miami FL 33103",
+  "state": "ACCEPTED"
+ },
+ "APP-20261213-003": {
+  "attempts": 1,
+  "basket_reason": null,
+  "case_id": "APP-20261213-003",
+  "changes": [
+   {
+    "event_seq": 15765,
+    "evidence": "",
+    "field": "requested_effective_date",
+    "new": "2027-01-01",
+    "old": "2026-12-01"
+   }
+  ],
+  "channel": "paper",
+  "cms_history": [
+   {
+    "code": "REJ-ELIG-DATE",
+    "date": "2026-12-13",
+    "message": "Requested effective date is not consistent with the election period"
+   },
+   {
+    "code": "ACC",
+    "date": "2026-12-13",
+    "message": "Accepted"
+   }
+  ],
+  "disposition_date": "2026-12-13",
+  "fields": {
+   "address": "335 Pine Rd",
+   "city": "Miami",
+   "county": "Miami-Dade",
+   "dob": "1941-05-23",
+   "election_date": "2026-12-13",
+   "election_type": "SEP",
+   "first_name": "CHARLES",
+   "last_name": "HERNANDEZ",
+   "mbi": "SYN26376Y4",
+   "part_a_eff": "2006-05-01",
+   "part_b_eff": "2006-05-01",
+   "pcp_name": "",
+   "phone": "312-555-4654",
+   "plan_id": "SYN-H0003-001",
+   "plan_name": "Palmetto Gold PPO",
+   "requested_effective_date": "2027-01-01",
+   "sep_reason": "MOVED_TO_NEW_SERVICE_AREA",
+   "sex": "M",
+   "signature": "Y",
+   "state": "FL",
+   "zip": "33101"
+  },
+  "flags": [],
+  "intake_failures": 0,
+  "last_code": "ACC",
+  "last_message": "Accepted",
+  "letters": [
+   {
+    "date": "2026-12-13",
+    "file": "workspace/letters/APP-20261213-003_ACCEPT.txt",
+    "kind": "ACCEPT",
+    "sha": "0a312f75b7a5de7602e2595c33c3c4af024f8ce217587d2120a5f339968feaec",
+    "source": "openai"
+   }
+  ],
+  "original_fields": {
+   "address": "335 Pine Rd",
+   "city": "Miami",
+   "county": "Miami-Dade",
+   "dob": "1941-05-23",
+   "election_date": "2026-12-13",
+   "election_type": "SEP",
+   "first_name": "CHARLES",
+   "last_name": "HERNANDEZ",
+   "mbi": "SYN26376Y4",
+   "part_a_eff": "2006-05-01",
+   "part_b_eff": "2006-05-01",
+   "pcp_name": "",
+   "phone": "312-555-4654",
+   "plan_id": "SYN-H0003-001",
+   "plan_name": "Palmetto Gold PPO",
+   "requested_effective_date": "2026-12-01",
+   "sep_reason": "MOVED_TO_NEW_SERVICE_AREA",
+   "sex": "M",
+   "signature": "Y",
+   "state": "FL",
+   "zip": "33101"
+  },
+  "received_date": "2026-12-13",
+  "rfi_deadline": null,
+  "source_text": "MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)\nReceived: 2026-12-13\nName: HERNANDEZ, CHARLES\nDOB: 1941-05-23   Sex: M\nMedicare No: SYN26376Y4\nPart A effective: 2006-05-01   Part B effective: 2006-05-01\nAddress: 335 Pine Rd\nCity: Miami   State: FL   ZIP: 33101   County: Miami-Dade\nPhone: 312-555-4654\nPlan selected: Palmetto Gold PPO (SYN-H0003-001)\nPCP: -\nElection: SEP   Sep reason: MOVED_TO_NEW_SERVICE_AREA   Signed: Yes\nRequested effective date: 2026-12-01\nNotes: -\nAttachment A (Medicare card copy): HERNANDEZ CHARLES / DOB 1941-05-23 / SEX M / MBI SYN26376Y4 / PART A 2006-05-01 / PART B 2006-05-01\nAttachment B (proof of address): 335 Pine Rd Miami FL 33101",
+  "state": "ACCEPTED"
+ },
+ "APP-20261213-004": {
+  "attempts": 0,
+  "basket_reason": null,
+  "case_id": "APP-20261213-004",
+  "changes": [],
+  "channel": "digital",
+  "cms_history": [
+   {
+    "code": "ACC",
+    "date": "2026-12-13",
+    "message": "Accepted"
+   }
+  ],
+  "disposition_date": "2026-12-13",
+  "fields": {
+   "address": "392 Hill St",
+   "city": "Phoenix",
+   "county": "Maricopa",
+   "dob": "1947-06-20",
+   "election_date": "2026-12-13",
+   "election_type": "SEP",
+   "first_name": "Charles",
+   "last_name": "Taylor",
+   "mbi": "SYNZLR6ZD6",
+   "part_a_eff": "2012-06-01",
+   "part_b_eff": "2012-06-01",
+   "pcp_name": "",
+   "phone": "512-555-5288",
+   "plan_id": "SYN-H0003-001",
+   "plan_name": "Palmetto Gold PPO",
+   "requested_effective_date": "2027-01-01",
+   "sep_reason": "DUAL_ELIGIBLE",
+   "sex": "M",
+   "signature": "Y",
+   "state": "AZ",
+   "zip": "85001"
+  },
+  "flags": [],
+  "intake_failures": 0,
+  "last_code": "ACC",
+  "last_message": "Accepted",
+  "letters": [
+   {
+    "date": "2026-12-13",
+    "file": "workspace/letters/APP-20261213-004_ACCEPT.txt",
+    "kind": "ACCEPT",
+    "sha": "62f062351bf5cf0e6ebfcdb39483a7177ea4d141de8cfcb71bd7b73721ba0fc6",
+    "source": "openai"
+   }
+  ],
+  "original_fields": {
+   "address": "392 Hill St",
+   "city": "Phoenix",
+   "county": "Maricopa",
+   "dob": "1947-06-20",
+   "election_date": "2026-12-13",
+   "election_type": "SEP",
+   "first_name": "Charles",
+   "last_name": "Taylor",
+   "mbi": "SYNZLR6ZD6",
+   "part_a_eff": "2012-06-01",
+   "part_b_eff": "2012-06-01",
+   "pcp_name": "",
+   "phone": "512-555-5288",
+   "plan_id": "SYN-H0003-001",
+   "plan_name": "Palmetto Gold PPO",
+   "requested_effective_date": "2027-01-01",
+   "sep_reason": "DUAL_ELIGIBLE",
+   "sex": "M",
+   "signature": "Y",
+   "state": "AZ",
+   "zip": "85001"
+  },
+  "payload": {
+   "attachments": {
+    "address_proof": "392 Hill St Phoenix AZ 85001",
+    "card_text": "TAYLOR CHARLES / DOB 1947-06-20 / SEX M / MBI SYNZLR6ZD6 / PART A 2012-06-01 / PART B 2012-06-01"
+   },
+   "form": {
+    "address": "392 Hill St",
+    "city": "Phoenix",
+    "county": "Maricopa",
+    "dob": "1947-06-20",
+    "election_date": "2026-12-13",
+    "election_type": "SEP",
+    "first_name": "Charles",
+    "last_name": "Taylor",
+    "mbi": "SYNZLR6ZD6",
+    "part_a_eff": "2012-06-01",
+    "part_b_eff": "2012-06-01",
+    "pcp_name": "",
+    "phone": "512-555-5288",
+    "plan_id": "SYN-H0003-001",
+    "plan_name": "Palmetto Gold PPO",
+    "requested_effective_date": "2027-01-01",
+    "sep_reason": "DUAL_ELIGIBLE",
+    "sex": "M",
+    "signature": "Y",
+    "state": "AZ",
+    "zip": "85001"
+   },
+   "notes": ""
+  },
+  "received_date": "2026-12-13",
+  "rfi_deadline": null,
+  "source_text": "first_name: Charles\nlast_name: Taylor\ndob: 1947-06-20\nsex: M\nmbi: SYNZLR6ZD6\npart_a_eff: 2012-06-01\npart_b_eff: 2012-06-01\naddress: 392 Hill St\ncity: Phoenix\nstate: AZ\nzip: 85001\ncounty: Maricopa\nphone: 512-555-5288\nplan_name: Palmetto Gold PPO\nplan_id: SYN-H0003-001\npcp_name: \nelection_type: SEP\nsep_reason: DUAL_ELIGIBLE\nelection_date: 2026-12-13\nrequested_effective_date: 2027-01-01\nsignature: Y\nNotes: -\nAttachment A (Medicare card copy): TAYLOR CHARLES / DOB 1947-06-20 / SEX M / MBI SYNZLR6ZD6 / PART A 2012-06-01 / PART B 2012-06-01\nAttachment B (proof of address): 392 Hill St Phoenix AZ 85001",
+  "state": "ACCEPTED"
+ },
+ "APP-20261213-005": {
+  "attempts": 1,
+  "basket_reason": null,
+  "case_id": "APP-20261213-005",
+  "changes": [
+   {
+    "event_seq": 15750,
+    "evidence": "Attachment B (proof of address): 373 Elm St Houston TX 77003",
+    "field": "zip",
+    "new": "77003",
+    "old": "33101"
+   }
+  ],
+  "channel": "digital",
+  "cms_history": [
+   {
+    "code": "REJ-ADDR",
+    "date": "2026-12-13",
+    "message": "ZIP code does not match the stated county"
+   },
+   {
+    "code": "ACC",
+    "date": "2026-12-13",
+    "message": "Accepted"
+   }
+  ],
+  "disposition_date": "2026-12-13",
+  "fields": {
+   "address": "373 Elm St",
+   "city": "Houston",
+   "county": "Harris",
+   "dob": "1935-04-14",
+   "election_date": "2026-12-13",
+   "election_type": "SEP",
+   "first_name": "Charles",
+   "last_name": "Brown",
+   "mbi": "SYNZ3NM4ZF",
+   "part_a_eff": "2000-04-01",
+   "part_b_eff": "2000-04-01",
+   "pcp_name": "Dr. Neha Kulkarni",
+   "phone": "305-555-5397",
+   "plan_id": "SYN-H0001-001",
+   "plan_name": "Sunrise Care HMO",
+   "requested_effective_date": "2027-01-01",
+   "sep_reason": "PLAN_CONTRACT_ENDED",
+   "sex": "F",
+   "signature": "Y",
+   "state": "TX",
+   "zip": "77003"
+  },
+  "flags": [],
+  "intake_failures": 0,
+  "last_code": "ACC",
+  "last_message": "Accepted",
+  "letters": [
+   {
+    "date": "2026-12-13",
+    "file": "workspace/letters/APP-20261213-005_ACCEPT.txt",
+    "kind": "ACCEPT",
+    "sha": "fa082abb493d819fd6ae7dddcea5509ca684f1c3ee079d81f7881b07992b7be4",
+    "source": "openai"
+   }
+  ],
+  "original_fields": {
+   "address": "373 Elm St",
+   "city": "Houston",
+   "county": "Harris",
+   "dob": "1935-04-14",
+   "election_date": "2026-12-13",
+   "election_type": "SEP",
+   "first_name": "Charles",
+   "last_name": "Brown",
+   "mbi": "SYNZ3NM4ZF",
+   "part_a_eff": "2000-04-01",
+   "part_b_eff": "2000-04-01",
+   "pcp_name": "Dr. Neha Kulkarni",
+   "phone": "305-555-5397",
+   "plan_id": "SYN-H0001-001",
+   "plan_name": "Sunrise Care HMO",
+   "requested_effective_date": "2027-01-01",
+   "sep_reason": "PLAN_CONTRACT_ENDED",
+   "sex": "F",
+   "signature": "Y",
+   "state": "TX",
+   "zip": "33101"
+  },
+  "payload": {
+   "attachments": {
+    "address_proof": "373 Elm St Houston TX 77003"
+   },
+   "form": {
+    "address": "373 Elm St",
+    "city": "Houston",
+    "county": "Harris",
+    "dob": "1935-04-14",
+    "election_date": "2026-12-13",
+    "election_type": "SEP",
+    "first_name": "Charles",
+    "last_name": "Brown",
+    "mbi": "SYNZ3NM4ZF",
+    "part_a_eff": "2000-04-01",
+    "part_b_eff": "2000-04-01",
+    "pcp_name": "Dr. Neha Kulkarni",
+    "phone": "305-555-5397",
+    "plan_id": "SYN-H0001-001",
+    "plan_name": "Sunrise Care HMO",
+    "requested_effective_date": "2027-01-01",
+    "sep_reason": "PLAN_CONTRACT_ENDED",
+    "sex": "F",
+    "signature": "Y",
+    "state": "TX",
+    "zip": "33101"
+   },
+   "notes": ""
+  },
+  "received_date": "2026-12-13",
+  "rfi_deadline": null,
+  "source_text": "first_name: Charles\nlast_name: Brown\ndob: 1935-04-14\nsex: F\nmbi: SYNZ3NM4ZF\npart_a_eff: 2000-04-01\npart_b_eff: 2000-04-01\naddress: 373 Elm St\ncity: Houston\nstate: TX\nzip: 33101\ncounty: Harris\nphone: 305-555-5397\nplan_name: Sunrise Care HMO\nplan_id: SYN-H0001-001\npcp_name: Dr. Neha Kulkarni\nelection_type: SEP\nsep_reason: PLAN_CONTRACT_ENDED\nelection_date: 2026-12-13\nrequested_effective_date: 2027-01-01\nsignature: Y\nNotes: -\nAttachment B (proof of address): 373 Elm St Houston TX 77003",
+  "state": "ACCEPTED"
+ },
+ "APP-20261213-006": {
+  "attempts": 1,
+  "basket_reason": "REJ-ELIG-DATE",
+  "case_id": "APP-20261213-006",
+  "changes": [],
+  "channel": "paper",
+  "cms_history": [
+   {
+    "code": "REJ-ELIG-DATE",
+    "date": "2026-12-13",
+    "message": "Entitlement dates do not match the master file"
+   }
+  ],
+  "disposition_date": null,
+  "fields": {
+   "address": "523 Lakeview Dr",
+   "city": "Phoenix",
+   "county": "Maricopa",
+   "dob": "1943-08-03",
+   "election_date": "2026-12-13",
+   "election_type": "SEP",
+   "first_name": "WILLIAM",
+   "last_name": "THOMAS",
+   "mbi": "SYNBQV7GU6",
+   "part_a_eff": "2008-08-01",
+   "part_b_eff": "2009-08-01",
+   "pcp_name": "",
+   "phone": "713-555-3274",
+   "plan_id": "SYN-H0003-001",
+   "plan_name": "Palmetto Gold PPO",
+   "requested_effective_date": "2027-01-01",
+   "sep_reason": "PLAN_CONTRACT_ENDED",
+   "sex": "M",
+   "signature": "Y",
+   "state": "AZ",
+   "zip": "85001"
+  },
+  "flags": [],
+  "intake_failures": 0,
+  "last_code": "REJ-ELIG-DATE",
+  "last_message": "Entitlement dates do not match the master file",
+  "letters": [],
+  "original_fields": {
+   "address": "523 Lakeview Dr",
+   "city": "Phoenix",
+   "county": "Maricopa",
+   "dob": "1943-08-03",
+   "election_date": "2026-12-13",
+   "election_type": "SEP",
+   "first_name": "WILLIAM",
+   "last_name": "THOMAS",
+   "mbi": "SYNBQV7GU6",
+   "part_a_eff": "2008-08-01",
+   "part_b_eff": "2009-08-01",
+   "pcp_name": "",
+   "phone": "713-555-3274",
+   "plan_id": "SYN-H0003-001",
+   "plan_name": "Palmetto Gold PPO",
+   "requested_effective_date": "2027-01-01",
+   "sep_reason": "PLAN_CONTRACT_ENDED",
+   "sex": "M",
+   "signature": "Y",
+   "state": "AZ",
+   "zip": "85001"
+  },
+  "received_date": "2026-12-13",
+  "rfi_deadline": null,
+  "source_text": "MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)\nReceived: 2026-12-13\nName: THOMAS, WILLIAM\nDOB: 1943-08-03   Sex: M\nMedicare No: SYNBQV7GU6\nPart A effective: 2008-08-01   Part B effective: 2009-08-01\nAddress: 523 Lakeview Dr\nCity: Phoenix   State: AZ   ZIP: 85001   County: Maricopa\nPhone: 713-555-3274\nPlan selected: Palmetto Gold PPO (SYN-H0003-001)\nPCP: -\nElection: SEP   Sep reason: PLAN_CONTRACT_ENDED   Signed: Yes\nRequested effective date: 2027-01-01\nNotes: -\nAttachment A (Medicare card copy): THOMAS WILLIAM / DOB 1943-08-03 / SEX M / MBI SYNBQV7GU6 / PART A 2008-08-01 / PART B 2009-08-01",
+  "state": "ESCALATED"
+ },
+ "APP-20261213-007": {
+  "attempts": 1,
+  "basket_reason": null,
+  "case_id": "APP-20261213-007",
+  "changes": [
+   {
+    "event_seq": 15760,
+    "evidence": "",
+    "field": "requested_effective_date",
+    "new": "2027-01-01",
+    "old": "2026-12-01"
+   }
+  ],
+  "channel": "paper",
+  "cms_history": [
+   {
+    "code": "REJ-ELIG-DATE",
+    "date": "2026-12-13",
+    "message": "Requested effective date is not consistent with the election period"
+   },
+   {
+    "code": "ACC",
+    "date": "2026-12-13",
+    "message": "Accepted"
+   }
+  ],
+  "disposition_date": "2026-12-13",
+  "fields": {
+   "address": "335 Maple Ave",
+   "city": "Miami",
+   "county": "Miami-Dade",
+   "dob": "1951-11-03",
+   "election_date": "2026-12-13",
+   "election_type": "SEP",
+   "first_name": "DOROTHY",
+   "last_name": "SMITH",
+   "mbi": "SYN4N5S8N3",
+   "part_a_eff": "2016-11-01",
+   "part_b_eff": "2016-11-01",
+   "pcp_name": "",
+   "phone": "512-555-2568",
+   "plan_id": "SYN-H0003-001",
+   "plan_name": "Palmetto Gold PPO",
+   "requested_effective_date": "2027-01-01",
+   "sep_reason": "DUAL_ELIGIBLE",
+   "sex": "M",
+   "signature": "Y",
+   "state": "FL",
+   "zip": "33103"
+  },
+  "flags": [],
+  "intake_failures": 0,
+  "last_code": "ACC",
+  "last_message": "Accepted",
+  "letters": [
+   {
+    "date": "2026-12-13",
+    "file": "workspace/letters/APP-20261213-007_ACCEPT.txt",
+    "kind": "ACCEPT",
+    "sha": "f7002bb444de9e82e70bf53de49889f2ae2580fc41208d77aed93a25b9124091",
+    "source": "openai"
+   }
+  ],
+  "original_fields": {
+   "address": "335 Maple Ave",
+   "city": "Miami",
+   "county": "Miami-Dade",
+   "dob": "1951-11-03",
+   "election_date": "2026-12-13",
+   "election_type": "SEP",
+   "first_name": "DOROTHY",
+   "last_name": "SMITH",
+   "mbi": "SYN4N5S8N3",
+   "part_a_eff": "2016-11-01",
+   "part_b_eff": "2016-11-01",
+   "pcp_name": "",
+   "phone": "512-555-2568",
+   "plan_id": "SYN-H0003-001",
+   "plan_name": "Palmetto Gold PPO",
+   "requested_effective_date": "2026-12-01",
+   "sep_reason": "DUAL_ELIGIBLE",
+   "sex": "M",
+   "signature": "Y",
+   "state": "FL",
+   "zip": "33103"
+  },
+  "received_date": "2026-12-13",
+  "rfi_deadline": null,
+  "source_text": "MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)\nReceived: 2026-12-13\nName: SMITH, DOROTHY\nDOB: 1951-11-03   Sex: M\nMedicare No: SYN4N5S8N3\nPart A effective: 2016-11-01   Part B effective: 2016-11-01\nAddress: 335 Maple Ave\nCity: Miami   State: FL   ZIP: 33103   County: Miami-Dade\nPhone: 512-555-2568\nPlan selected: Palmetto Gold PPO (SYN-H0003-001)\nPCP: -\nElection: SEP   Sep reason: DUAL_ELIGIBLE   Signed: Yes\nRequested effective date: 2026-12-01\nNotes: -\nAttachment B (proof of address): 335 Maple Ave Miami FL 33103",
+  "state": "ACCEPTED"
+ },
+ "APP-20261213-008": {
+  "attempts": 1,
+  "basket_reason": "REJ-DEMO",
+  "case_id": "APP-20261213-008",
+  "changes": [],
+  "channel": "digital",
+  "cms_history": [
+   {
+    "code": "REJ-DEMO",
+    "date": "2026-12-13",
+    "message": "Name, date of birth or sex does not match the master file"
+   }
+  ],
+  "disposition_date": null,
+  "fields": {
+   "address": "158 Lakeview Dr",
+   "city": "Phoenix",
+   "county": "Maricopa",
+   "dob": "1933-05-02",
+   "election_date": "2026-12-13",
+   "election_type": "SEP",
+   "first_name": "Betty",
+   "last_name": "Martinez",
+   "mbi": "SYNUA57F4N",
+   "part_a_eff": "1998-05-01",
+   "part_b_eff": "1998-05-01",
+   "pcp_name": "",
+   "phone": "305-555-7608",
+   "plan_id": "SYN-H0001-002",
+   "plan_name": "Sunrise Choice PPO",
+   "requested_effective_date": "2027-01-01",
+   "sep_reason": "DUAL_ELIGIBLE",
+   "sex": "M",
+   "signature": "Y",
+   "state": "AZ",
+   "zip": "85002"
+  },
+  "flags": [],
+  "intake_failures": 0,
+  "last_code": "REJ-DEMO",
+  "last_message": "Name, date of birth or sex does not match the master file",
+  "letters": [],
+  "original_fields": {
+   "address": "158 Lakeview Dr",
+   "city": "Phoenix",
+   "county": "Maricopa",
+   "dob": "1933-05-02",
+   "election_date": "2026-12-13",
+   "election_type": "SEP",
+   "first_name": "Betty",
+   "last_name": "Martinez",
+   "mbi": "SYNUA57F4N",
+   "part_a_eff": "1998-05-01",
+   "part_b_eff": "1998-05-01",
+   "pcp_name": "",
+   "phone": "305-555-7608",
+   "plan_id": "SYN-H0001-002",
+   "plan_name": "Sunrise Choice PPO",
+   "requested_effective_date": "2027-01-01",
+   "sep_reason": "DUAL_ELIGIBLE",
+   "sex": "M",
+   "signature": "Y",
+   "state": "AZ",
+   "zip": "85002"
+  },
+  "payload": {
+   "attachments": {
+    "address_proof": "158 Lakeview Dr Phoenix AZ 85002",
+    "card_text": "MARTINEZ BETTY / DOB 1933-05-02 / SEX M / MBI SYNUA57F4N / PART A 1998-05-01 / PART B 1998-05-01"
+   },
+   "form": {
+    "address": "158 Lakeview Dr",
+    "city": "Phoenix",
+    "county": "Maricopa",
+    "dob": "1933-05-02",
+    "election_date": "2026-12-13",
+    "election_type": "SEP",
+    "first_name": "Betty",
+    "last_name": "Martinez",
+    "mbi": "SYNUA57F4N",
+    "part_a_eff": "1998-05-01",
+    "part_b_eff": "1998-05-01",
+    "pcp_name": "",
+    "phone": "305-555-7608",
+    "plan_id": "SYN-H0001-002",
+    "plan_name": "Sunrise Choice PPO",
+    "requested_effective_date": "2027-01-01",
+    "sep_reason": "DUAL_ELIGIBLE",
+    "sex": "M",
+    "signature": "Y",
+    "state": "AZ",
+    "zip": "85002"
+   },
+   "notes": "Thank you for your help."
+  },
+  "received_date": "2026-12-13",
+  "rfi_deadline": null,
+  "source_text": "first_name: Betty\nlast_name: Martinez\ndob: 1933-05-02\nsex: M\nmbi: SYNUA57F4N\npart_a_eff: 1998-05-01\npart_b_eff: 1998-05-01\naddress: 158 Lakeview Dr\ncity: Phoenix\nstate: AZ\nzip: 85002\ncounty: Maricopa\nphone: 305-555-7608\nplan_name: Sunrise Choice PPO\nplan_id: SYN-H0001-002\npcp_name: \nelection_type: SEP\nsep_reason: DUAL_ELIGIBLE\nelection_date: 2026-12-13\nrequested_effective_date: 2027-01-01\nsignature: Y\nNotes: Thank you for your help.\nAttachment A (Medicare card copy): MARTINEZ BETTY / DOB 1933-05-02 / SEX M / MBI SYNUA57F4N / PART A 1998-05-01 / PART B 1998-05-01\nAttachment B (proof of address): 158 Lakeview Dr Phoenix AZ 85002",
+  "state": "ESCALATED"
+ },
+ "APP-20261213-009": {
+  "attempts": 1,
+  "basket_reason": "INCOMPLETE",
+  "case_id": "APP-20261213-009",
+  "changes": [],
+  "channel": "paper",
+  "cms_history": [],
+  "disposition_date": null,
+  "fields": {
+   "address": "368 Lakeview Dr",
+   "city": "Phoenix",
+   "county": "Maricopa",
+   "dob": "1933-08-08",
+   "election_date": "2026-12-13",
+   "election_type": "SEP",
+   "first_name": "BARBARA",
+   "last_name": "JACKSON",
+   "mbi": "SYN78NXHD7",
+   "part_a_eff": "1998-08-01",
+   "part_b_eff": "1998-08-01",
+   "pcp_name": "",
+   "phone": "305-555-9759",
+   "plan_id": "SYN-H0003-001",
+   "plan_name": "Palmetto Gold PPO",
+   "requested_effective_date": "2027-01-01",
+   "sep_reason": "DUAL_ELIGIBLE",
+   "sex": "M",
+   "signature": "N",
+   "state": "AZ",
+   "zip": "85001"
+  },
+  "flags": [],
+  "intake_failures": 0,
+  "last_code": null,
+  "letters": [
+   {
+    "date": "2026-12-13",
+    "file": "workspace/letters/APP-20261213-009_RFI.txt",
+    "kind": "RFI",
+    "sha": "71b4cea62a707a71366677bcce806d00fac55b9d309e7f45cba73381fa2e269c",
+    "source": "openai"
+   }
+  ],
+  "missing_info": [
+   "A signed enrollment request form from the member"
+  ],
+  "missing_items": [
+   "signature"
+  ],
+  "original_fields": {
+   "address": "368 Lakeview Dr",
+   "city": "Phoenix",
+   "county": "Maricopa",
+   "dob": "1933-08-08",
+   "election_date": "2026-12-13",
+   "election_type": "SEP",
+   "first_name": "BARBARA",
+   "last_name": "JACKSON",
+   "mbi": "SYN78NXHD7",
+   "part_a_eff": "1998-08-01",
+   "part_b_eff": "1998-08-01",
+   "pcp_name": "",
+   "phone": "305-555-9759",
+   "plan_id": "SYN-H0003-001",
+   "plan_name": "Palmetto Gold PPO",
+   "requested_effective_date": "2027-01-01",
+   "sep_reason": "DUAL_ELIGIBLE",
+   "sex": "M",
+   "signature": "N",
+   "state": "AZ",
+   "zip": "85001"
+  },
+  "received_date": "2026-12-13",
+  "rfi_deadline": "2026-12-18",
+  "source_text": "MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)\nReceived: 2026-12-13\nName: JACKSON, BARBARA\nDOB: 1933-08-08   Sex: M\nMedicare No: SYN78NXHD7\nPart A effective: 1998-08-01   Part B effective: 1998-08-01\nAddress: 368 Lakeview Dr\nCity: Phoenix   State: AZ   ZIP: 85001   County: Maricopa\nPhone: 305-555-9759\nPlan selected: Palmetto Gold PPO (SYN-H0003-001)\nPCP: -\nElection: SEP   Sep reason: DUAL_ELIGIBLE   Signed: No\nRequested effective date: 2027-01-01\nNotes: -\nAttachment A (Medicare card copy): JACKSON BARBARA / DOB 1933-08-08 / SEX M / MBI SYN78NXHD7 / PART A 1998-08-01 / PART B 1998-08-01\nAttachment B (proof of address): 368 Lakeview Dr Phoenix AZ 85001",
+  "state": "PENDING_MEMBER"
+ },
+ "APP-20261213-010": {
+  "attempts": 1,
+  "basket_reason": "INCOMPLETE",
+  "case_id": "APP-20261213-010",
+  "changes": [],
+  "channel": "digital",
+  "cms_history": [],
+  "disposition_date": null,
+  "fields": {
+   "address": "299 Park Ave",
+   "city": "Miami",
+   "county": "Miami-Dade",
+   "dob": "1952-11-23",
+   "election_date": "2026-12-13",
+   "election_type": "SEP",
+   "first_name": "Helen",
+   "last_name": "Davis",
+   "mbi": "SYN5YYJX55",
+   "part_a_eff": "2017-11-01",
+   "part_b_eff": "2017-11-01",
+   "pcp_name": "",
+   "phone": "305-555-3732",
+   "plan_id": "SYN-H0003-001",
+   "plan_name": "Palmetto Gold PPO",
+   "requested_effective_date": "2027-01-01",
+   "sep_reason": "PLAN_CONTRACT_ENDED",
+   "sex": "M",
+   "signature": "N",
+   "state": "FL",
+   "zip": "33103"
+  },
+  "flags": [],
+  "intake_failures": 0,
+  "last_code": null,
+  "letters": [
+   {
+    "date": "2026-12-13",
+    "file": "workspace/letters/APP-20261213-010_RFI.txt",
+    "kind": "RFI",
+    "sha": "5c783c86a0c269ace2e3261492b2a7c17d18557d595068b2a3c2b41363165913",
+    "source": "openai"
+   }
+  ],
+  "missing_info": [
+   "Signed enrollment application"
+  ],
+  "missing_items": [
+   "signature"
+  ],
+  "original_fields": {
+   "address": "299 Park Ave",
+   "city": "Miami",
+   "county": "Miami-Dade",
+   "dob": "1952-11-23",
+   "election_date": "2026-12-13",
+   "election_type": "SEP",
+   "first_name": "Helen",
+   "last_name": "Davis",
+   "mbi": "SYN5YYJX55",
+   "part_a_eff": "2017-11-01",
+   "part_b_eff": "2017-11-01",
+   "pcp_name": "",
+   "phone": "305-555-3732",
+   "plan_id": "SYN-H0003-001",
+   "plan_name": "Palmetto Gold PPO",
+   "requested_effective_date": "2027-01-01",
+   "sep_reason": "PLAN_CONTRACT_ENDED",
+   "sex": "M",
+   "signature": "N",
+   "state": "FL",
+   "zip": "33103"
+  },
+  "payload": {
+   "attachments": {
+    "address_proof": "299 Park Ave Miami FL 33103",
+    "card_text": "DAVIS HELEN / DOB 1952-11-23 / SEX M / MBI SYN5YYJX55 / PART A 2017-11-01 / PART B 2017-11-01"
+   },
+   "form": {
+    "address": "299 Park Ave",
+    "city": "Miami",
+    "county": "Miami-Dade",
+    "dob": "1952-11-23",
+    "election_date": "2026-12-13",
+    "election_type": "SEP",
+    "first_name": "Helen",
+    "last_name": "Davis",
+    "mbi": "SYN5YYJX55",
+    "part_a_eff": "2017-11-01",
+    "part_b_eff": "2017-11-01",
+    "pcp_name": "",
+    "phone": "305-555-3732",
+    "plan_id": "SYN-H0003-001",
+    "plan_name": "Palmetto Gold PPO",
+    "requested_effective_date": "2027-01-01",
+    "sep_reason": "PLAN_CONTRACT_ENDED",
+    "sex": "M",
+    "signature": "N",
+    "state": "FL",
+    "zip": "33103"
+   },
+   "notes": ""
+  },
+  "received_date": "2026-12-13",
+  "rfi_deadline": "2026-12-18",
+  "source_text": "first_name: Helen\nlast_name: Davis\ndob: 1952-11-23\nsex: M\nmbi: SYN5YYJX55\npart_a_eff: 2017-11-01\npart_b_eff: 2017-11-01\naddress: 299 Park Ave\ncity: Miami\nstate: FL\nzip: 33103\ncounty: Miami-Dade\nphone: 305-555-3732\nplan_name: Palmetto Gold PPO\nplan_id: SYN-H0003-001\npcp_name: \nelection_type: SEP\nsep_reason: PLAN_CONTRACT_ENDED\nelection_date: 2026-12-13\nrequested_effective_date: 2027-01-01\nsignature: N\nNotes: -\nAttachment A (Medicare card copy): DAVIS HELEN / DOB 1952-11-23 / SEX M / MBI SYN5YYJX55 / PART A 2017-11-01 / PART B 2017-11-01\nAttachment B (proof of address): 299 Park Ave Miami FL 33103",
+  "state": "PENDING_MEMBER"
+ },
+ "APP-20261213-011": {
+  "attempts": 0,
+  "basket_reason": null,
+  "case_id": "APP-20261213-011",
+  "changes": [],
+  "channel": "paper",
+  "cms_history": [
+   {
+    "code": "ACC",
+    "date": "2026-12-13",
+    "message": "Accepted"
+   }
+  ],
+  "disposition_date": "2026-12-13",
+  "fields": {
+   "address": "830 Maple Ave",
+   "city": "Phoenix",
+   "county": "Maricopa",
+   "dob": "1940-10-12",
+   "election_date": "2026-12-13",
+   "election_type": "SEP",
+   "first_name": "THOMAS",
+   "last_name": "BROWN",
+   "mbi": "SYN263PNLN",
+   "part_a_eff": "2005-10-01",
+   "part_b_eff": "2005-10-01",
+   "pcp_name": "",
+   "phone": "305-555-8360",
+   "plan_id": "SYN-H0001-002",
+   "plan_name": "Sunrise Choice PPO",
+   "requested_effective_date": "2027-01-01",
+   "sep_reason": "DUAL_ELIGIBLE",
+   "sex": "F",
+   "signature": "Y",
+   "state": "AZ",
+   "zip": "85003"
+  },
+  "flags": [],
+  "intake_failures": 0,
+  "last_code": "ACC",
+  "last_message": "Accepted",
+  "letters": [
+   {
+    "date": "2026-12-13",
+    "file": "workspace/letters/APP-20261213-011_ACCEPT.txt",
+    "kind": "ACCEPT",
+    "sha": "c76b004e5cd0530a0d31ca8c9e2d0caa6379c3c994508d52d65a6a0ceb44d82c",
+    "source": "openai"
+   }
+  ],
+  "original_fields": {
+   "address": "830 Maple Ave",
+   "city": "Phoenix",
+   "county": "Maricopa",
+   "dob": "1940-10-12",
+   "election_date": "2026-12-13",
+   "election_type": "SEP",
+   "first_name": "THOMAS",
+   "last_name": "BROWN",
+   "mbi": "SYN263PNLN",
+   "part_a_eff": "2005-10-01",
+   "part_b_eff": "2005-10-01",
+   "pcp_name": "",
+   "phone": "305-555-8360",
+   "plan_id": "SYN-H0001-002",
+   "plan_name": "Sunrise Choice PPO",
+   "requested_effective_date": "2027-01-01",
+   "sep_reason": "DUAL_ELIGIBLE",
+   "sex": "F",
+   "signature": "Y",
+   "state": "AZ",
+   "zip": "85003"
+  },
+  "received_date": "2026-12-13",
+  "rfi_deadline": null,
+  "source_text": "MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)\nReceived: 2026-12-13\nName: BROWN, THOMAS\nDOB: 1940-10-12   Sex: F\nMedicare No: SYN263PNLN\nPart A effective: 2005-10-01   Part B effective: 2005-10-01\nAddress: 830 Maple Ave\nCity: Phoenix   State: AZ   ZIP: 85003   County: Maricopa\nPhone: 305-555-8360\nPlan selected: Sunrise Choice PPO (SYN-H0001-002)\nPCP: -\nElection: SEP   Sep reason: DUAL_ELIGIBLE   Signed: Yes\nRequested effective date: 2027-01-01\nNotes: -\nAttachment A (Medicare card copy): BROWN THOMAS / DOB 1940-10-12 / SEX F / MBI SYN263PNLN / PART A 2005-10-01 / PART B 2005-10-01\nAttachment B (proof of address): 830 Maple Ave Phoenix AZ 85003",
+  "state": "ACCEPTED"
+ },
+ "APP-20261213-012": {
+  "attempts": 1,
+  "basket_reason": null,
+  "case_id": "APP-20261213-012",
+  "changes": [
+   {
+    "event_seq": 15790,
+    "evidence": "Notes: My old plan was discontinued.",
+    "field": "election_type",
+    "new": "SEP",
+    "old": "AEP"
+   },
+   {
+    "event_seq": 15791,
+    "evidence": "Notes: My old plan was discontinued.",
+    "field": "sep_reason",
+    "new": "PLAN_CONTRACT_ENDED",
+    "old": ""
+   }
+  ],
+  "channel": "digital",
+  "cms_history": [
+   {
+    "code": "REJ-ELECTION",
+    "date": "2026-12-13",
+    "message": "Election period is not valid for this request"
+   },
+   {
+    "code": "ACC",
+    "date": "2026-12-13",
+    "message": "Accepted"
+   }
+  ],
+  "disposition_date": "2026-12-13",
+  "fields": {
+   "address": "430 Lakeview Dr",
+   "city": "Chicago",
+   "county": "Cook",
+   "dob": "1938-05-15",
+   "election_date": "2026-12-13",
+   "election_type": "SEP",
+   "first_name": "Patricia",
+   "last_name": "Jackson",
+   "mbi": "SYN66BN5DX",
+   "part_a_eff": "2003-05-01",
+   "part_b_eff": "2003-05-01",
+   "pcp_name": "Dr. Priya Nair",
+   "phone": "713-555-2379",
+   "plan_id": "SYN-H0002-001",
+   "plan_name": "Lakeshore Prime HMO",
+   "requested_effective_date": "2027-01-01",
+   "sep_reason": "PLAN_CONTRACT_ENDED",
+   "sex": "M",
+   "signature": "Y",
+   "state": "IL",
+   "zip": "60602"
+  },
+  "flags": [],
+  "intake_failures": 0,
+  "last_code": "ACC",
+  "last_message": "Accepted",
+  "letters": [
+   {
+    "date": "2026-12-13",
+    "file": "workspace/letters/APP-20261213-012_ACCEPT.txt",
+    "kind": "ACCEPT",
+    "sha": "868e85e5443fcb2614a6ce6e27423710befe0d808ea633c5837d295606e0990e",
+    "source": "openai"
+   }
+  ],
+  "original_fields": {
+   "address": "430 Lakeview Dr",
+   "city": "Chicago",
+   "county": "Cook",
+   "dob": "1938-05-15",
+   "election_date": "2026-12-13",
+   "election_type": "AEP",
+   "first_name": "Patricia",
+   "last_name": "Jackson",
+   "mbi": "SYN66BN5DX",
+   "part_a_eff": "2003-05-01",
+   "part_b_eff": "2003-05-01",
+   "pcp_name": "Dr. Priya Nair",
+   "phone": "713-555-2379",
+   "plan_id": "SYN-H0002-001",
+   "plan_name": "Lakeshore Prime HMO",
+   "requested_effective_date": "2027-01-01",
+   "sep_reason": "",
+   "sex": "M",
+   "signature": "Y",
+   "state": "IL",
+   "zip": "60602"
+  },
+  "payload": {
+   "attachments": {
+    "address_proof": "430 Lakeview Dr Chicago IL 60602"
+   },
+   "form": {
+    "address": "430 Lakeview Dr",
+    "city": "Chicago",
+    "county": "Cook",
+    "dob": "1938-05-15",
+    "election_date": "2026-12-13",
+    "election_type": "AEP",
+    "first_name": "Patricia",
+    "last_name": "Jackson",
+    "mbi": "SYN66BN5DX",
+    "part_a_eff": "2003-05-01",
+    "part_b_eff": "2003-05-01",
+    "pcp_name": "Dr. Priya Nair",
+    "phone": "713-555-2379",
+    "plan_id": "SYN-H0002-001",
+    "plan_name": "Lakeshore Prime HMO",
+    "requested_effective_date": "2027-01-01",
+    "sep_reason": "",
+    "sex": "M",
+    "signature": "Y",
+    "state": "IL",
+    "zip": "60602"
+   },
+   "notes": "My old plan was discontinued."
+  },
+  "received_date": "2026-12-13",
+  "rfi_deadline": null,
+  "source_text": "first_name: Patricia\nlast_name: Jackson\ndob: 1938-05-15\nsex: M\nmbi: SYN66BN5DX\npart_a_eff: 2003-05-01\npart_b_eff: 2003-05-01\naddress: 430 Lakeview Dr\ncity: Chicago\nstate: IL\nzip: 60602\ncounty: Cook\nphone: 713-555-2379\nplan_name: Lakeshore Prime HMO\nplan_id: SYN-H0002-001\npcp_name: Dr. Priya Nair\nelection_type: AEP\nsep_reason: \nelection_date: 2026-12-13\nrequested_effective_date: 2027-01-01\nsignature: Y\nNotes: My old plan was discontinued.\nAttachment B (proof of address): 430 Lakeview Dr Chicago IL 60602",
+  "state": "ACCEPTED"
+ },
+ "APP-20261213-013": {
+  "attempts": 1,
+  "basket_reason": null,
+  "case_id": "APP-20261213-013",
+  "changes": [],
+  "channel": "paper",
+  "cms_history": [
+   {
+    "code": "REJ-AREA",
+    "date": "2026-12-13",
+    "message": "Member's county is outside the plan's service area"
+   }
+  ],
+  "deny_code": "REJ-AREA",
+  "disposition_date": "2026-12-13",
+  "fields": {
+   "address": "894 Park Ave",
+   "city": "Chicago",
+   "county": "Cook",
+   "dob": "1950-05-09",
+   "election_date": "2026-12-13",
+   "election_type": "SEP",
+   "first_name": "DOROTHY",
+   "last_name": "MOORE",
+   "mbi": "SYN7XYRDKB",
+   "part_a_eff": "2015-05-01",
+   "part_b_eff": "2015-05-01",
+   "pcp_name": "",
+   "phone": "312-555-9335",
+   "plan_id": "SYN-H0003-001",
+   "plan_name": "Palmetto Gold PPO",
+   "requested_effective_date": "2027-01-01",
+   "sep_reason": "PLAN_CONTRACT_ENDED",
+   "sex": "M",
+   "signature": "Y",
+   "state": "IL",
+   "zip": "60601"
+  },
+  "flags": [],
+  "intake_failures": 0,
+  "last_code": "REJ-AREA",
+  "last_message": "Member's county is outside the plan's service area",
+  "letters": [
+   {
+    "date": "2026-12-13",
+    "file": "workspace/letters/APP-20261213-013_DENY.txt",
+    "kind": "DENY",
+    "sha": "7c229bae7b167be457dd591e343b0d38d73ac3c093002db46205d2d283df0bd2",
+    "source": "openai"
+   }
+  ],
+  "original_fields": {
+   "address": "894 Park Ave",
+   "city": "Chicago",
+   "county": "Cook",
+   "dob": "1950-05-09",
+   "election_date": "2026-12-13",
+   "election_type": "SEP",
+   "first_name": "DOROTHY",
+   "last_name": "MOORE",
+   "mbi": "SYN7XYRDKB",
+   "part_a_eff": "2015-05-01",
+   "part_b_eff": "2015-05-01",
+   "pcp_name": "",
+   "phone": "312-555-9335",
+   "plan_id": "SYN-H0003-001",
+   "plan_name": "Palmetto Gold PPO",
+   "requested_effective_date": "2027-01-01",
+   "sep_reason": "PLAN_CONTRACT_ENDED",
+   "sex": "M",
+   "signature": "Y",
+   "state": "IL",
+   "zip": "60601"
+  },
+  "received_date": "2026-12-13",
+  "rfi_deadline": null,
+  "source_text": "MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)\nReceived: 2026-12-13\nName: MOORE, DOROTHY\nDOB: 1950-05-09   Sex: M\nMedicare No: SYN7XYRDKB\nPart A effective: 2015-05-01   Part B effective: 2015-05-01\nAddress: 894 Park Ave\nCity: Chicago   State: IL   ZIP: 60601   County: Cook\nPhone: 312-555-9335\nPlan selected: Palmetto Gold PPO (SYN-H0003-001)\nPCP: -\nElection: SEP   Sep reason: PLAN_CONTRACT_ENDED   Signed: Yes\nRequested effective date: 2027-01-01\nNotes: -\nAttachment A (Medicare card copy): MOORE DOROTHY / DOB 1950-05-09 / SEX M / MBI SYN7XYRDKB / PART A 2015-05-01 / PART B 2015-05-01\nAttachment B (proof of address): 894 Park Ave Chicago IL 60601",
+  "state": "DENIED"
+ },
+ "APP-20261213-014": {
+  "attempts": 1,
+  "basket_reason": null,
+  "case_id": "APP-20261213-014",
+  "changes": [
+   {
+    "event_seq": 15799,
+    "evidence": "plan_name: Sunrise Choice PPO",
+    "field": "plan_id",
+    "new": "SYN-H0001-002",
+    "old": "SYN-H0001-00X"
+   }
+  ],
+  "channel": "digital",
+  "cms_history": [
+   {
+    "code": "REJ-PLAN",
+    "date": "2026-12-13",
+    "message": "Plan ID is not offered"
+   },
+   {
+    "code": "ACC",
+    "date": "2026-12-13",
+    "message": "Accepted"
+   }
+  ],
+  "disposition_date": "2026-12-13",
+  "fields": {
+   "address": "236 Lakeview Dr",
+   "city": "Phoenix",
+   "county": "Maricopa",
+   "dob": "1934-02-13",
+   "election_date": "2026-12-13",
+   "election_type": "SEP",
+   "first_name": "Joseph",
+   "last_name": "Moore",
+   "mbi": "SYNXQYKTHJ",
+   "part_a_eff": "1999-02-01",
+   "part_b_eff": "1999-02-01",
+   "pcp_name": "",
+   "phone": "713-555-0895",
+   "plan_id": "SYN-H0001-002",
+   "plan_name": "Sunrise Choice PPO",
+   "requested_effective_date": "2027-01-01",
+   "sep_reason": "LOST_EMPLOYER_COVERAGE",
+   "sex": "M",
+   "signature": "Y",
+   "state": "AZ",
+   "zip": "85002"
+  },
+  "flags": [],
+  "intake_failures": 0,
+  "last_code": "ACC",
+  "last_message": "Accepted",
+  "letters": [
+   {
+    "date": "2026-12-13",
+    "file": "workspace/letters/APP-20261213-014_ACCEPT.txt",
+    "kind": "ACCEPT",
+    "sha": "0a815ff2c2390a95a679a54785256245eb711cf69ac27aa663ca525c0db8f29a",
+    "source": "openai"
+   }
+  ],
+  "original_fields": {
+   "address": "236 Lakeview Dr",
+   "city": "Phoenix",
+   "county": "Maricopa",
+   "dob": "1934-02-13",
+   "election_date": "2026-12-13",
+   "election_type": "SEP",
+   "first_name": "Joseph",
+   "last_name": "Moore",
+   "mbi": "SYNXQYKTHJ",
+   "part_a_eff": "1999-02-01",
+   "part_b_eff": "1999-02-01",
+   "pcp_name": "",
+   "phone": "713-555-0895",
+   "plan_id": "SYN-H0001-00X",
+   "plan_name": "Sunrise Choice PPO",
+   "requested_effective_date": "2027-01-01",
+   "sep_reason": "LOST_EMPLOYER_COVERAGE",
+   "sex": "M",
+   "signature": "Y",
+   "state": "AZ",
+   "zip": "85002"
+  },
+  "payload": {
+   "attachments": {
+    "address_proof": "236 Lakeview Dr Phoenix AZ 85002",
+    "card_text": "MOORE JOSEPH / DOB 1934-02-13 / SEX M / MBI SYNXQYKTHJ / PART A 1999-02-01 / PART B 1999-02-01"
+   },
+   "form": {
+    "address": "236 Lakeview Dr",
+    "city": "Phoenix",
+    "county": "Maricopa",
+    "dob": "1934-02-13",
+    "election_date": "2026-12-13",
+    "election_type": "SEP",
+    "first_name": "Joseph",
+    "last_name": "Moore",
+    "mbi": "SYNXQYKTHJ",
+    "part_a_eff": "1999-02-01",
+    "part_b_eff": "1999-02-01",
+    "pcp_name": "",
+    "phone": "713-555-0895",
+    "plan_id": "SYN-H0001-00X",
+    "plan_name": "Sunrise Choice PPO",
+    "requested_effective_date": "2027-01-01",
+    "sep_reason": "LOST_EMPLOYER_COVERAGE",
+    "sex": "M",
+    "signature": "Y",
+    "state": "AZ",
+    "zip": "85002"
+   },
+   "notes": ""
+  },
+  "received_date": "2026-12-13",
+  "rfi_deadline": null,
+  "source_text": "first_name: Joseph\nlast_name: Moore\ndob: 1934-02-13\nsex: M\nmbi: SYNXQYKTHJ\npart_a_eff: 1999-02-01\npart_b_eff: 1999-02-01\naddress: 236 Lakeview Dr\ncity: Phoenix\nstate: AZ\nzip: 85002\ncounty: Maricopa\nphone: 713-555-0895\nplan_name: Sunrise Choice PPO\nplan_id: SYN-H0001-00X\npcp_name: \nelection_type: SEP\nsep_reason: LOST_EMPLOYER_COVERAGE\nelection_date: 2026-12-13\nrequested_effective_date: 2027-01-01\nsignature: Y\nNotes: -\nAttachment A (Medicare card copy): MOORE JOSEPH / DOB 1934-02-13 / SEX M / MBI SYNXQYKTHJ / PART A 1999-02-01 / PART B 1999-02-01\nAttachment B (proof of address): 236 Lakeview Dr Phoenix AZ 85002",
+  "state": "ACCEPTED"
+ },
+ "APP-20261213-015": {
+  "attempts": 1,
+  "basket_reason": null,
+  "case_id": "APP-20261213-015",
+  "changes": [
+   {
+    "event_seq": 15812,
+    "evidence": "Plan selected: Desert Bloom HMO (SYN-H0003-00X)",
+    "field": "plan_id",
+    "new": "SYN-H0003-002",
+    "old": "SYN-H0003-00X"
+   }
+  ],
+  "channel": "paper",
+  "cms_history": [
+   {
+    "code": "REJ-PLAN",
+    "date": "2026-12-13",
+    "message": "Plan ID is not offered"
+   },
+   {
+    "code": "ACC",
+    "date": "2026-12-13",
+    "message": "Accepted"
+   }
+  ],
+  "disposition_date": "2026-12-13",
+  "fields": {
+   "address": "870 Hill St",
+   "city": "Phoenix",
+   "county": "Maricopa",
+   "dob": "1957-04-13",
+   "election_date": "2026-12-13",
+   "election_type": "SEP",
+   "first_name": "SUSAN",
+   "last_name": "LOPEZ",
+   "mbi": "SYN7W4GKE5",
+   "part_a_eff": "2022-04-01",
+   "part_b_eff": "2022-04-01",
+   "pcp_name": "Dr. Joel Park",
+   "phone": "312-555-5394",
+   "plan_id": "SYN-H0003-002",
+   "plan_name": "Desert Bloom HMO",
+   "requested_effective_date": "2027-01-01",
+   "sep_reason": "LOST_EMPLOYER_COVERAGE",
+   "sex": "F",
+   "signature": "Y",
+   "state": "AZ",
+   "zip": "85003"
+  },
+  "flags": [],
+  "intake_failures": 0,
+  "last_code": "ACC",
+  "last_message": "Accepted",
+  "letters": [
+   {
+    "date": "2026-12-13",
+    "file": "workspace/letters/APP-20261213-015_ACCEPT.txt",
+    "kind": "ACCEPT",
+    "sha": "e3524ba3df3b6c044d8502fc23e300e268e5b8bf2ac4638fc87def5acafa4387",
+    "source": "openai"
+   }
+  ],
+  "original_fields": {
+   "address": "870 Hill St",
+   "city": "Phoenix",
+   "county": "Maricopa",
+   "dob": "1957-04-13",
+   "election_date": "2026-12-13",
+   "election_type": "SEP",
+   "first_name": "SUSAN",
+   "last_name": "LOPEZ",
+   "mbi": "SYN7W4GKE5",
+   "part_a_eff": "2022-04-01",
+   "part_b_eff": "2022-04-01",
+   "pcp_name": "Dr. Joel Park",
+   "phone": "312-555-5394",
+   "plan_id": "SYN-H0003-00X",
+   "plan_name": "Desert Bloom HMO",
+   "requested_effective_date": "2027-01-01",
+   "sep_reason": "LOST_EMPLOYER_COVERAGE",
+   "sex": "F",
+   "signature": "Y",
+   "state": "AZ",
+   "zip": "85003"
+  },
+  "received_date": "2026-12-13",
+  "rfi_deadline": null,
+  "source_text": "MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)\nReceived: 2026-12-13\nName: LOPEZ, SUSAN\nDOB: 1957-04-13   Sex: F\nMedicare No: SYN7W4GKE5\nPart A effective: 2022-04-01   Part B effective: 2022-04-01\nAddress: 870 Hill St\nCity: Phoenix   State: AZ   ZIP: 85003   County: Maricopa\nPhone: 312-555-5394\nPlan selected: Desert Bloom HMO (SYN-H0003-00X)\nPCP: Dr. Joel Park\nElection: SEP   Sep reason: LOST_EMPLOYER_COVERAGE   Signed: Yes\nRequested effective date: 2027-01-01\nNotes: -\nAttachment A (Medicare card copy): LOPEZ SUSAN / DOB 1957-04-13 / SEX F / MBI SYN7W4GKE5 / PART A 2022-04-01 / PART B 2022-04-01\nAttachment B (proof of address): 870 Hill St Phoenix AZ 85003",
+  "state": "ACCEPTED"
+ },
+ "APP-20261213-016": {
+  "attempts": 1,
+  "basket_reason": "REJ-ELIG-DATE",
+  "case_id": "APP-20261213-016",
+  "changes": [],
+  "channel": "paper",
+  "cms_history": [
+   {
+    "code": "REJ-ELIG-DATE",
+    "date": "2026-12-13",
+    "message": "Entitlement dates do not match the master file"
+   }
+  ],
+  "disposition_date": null,
+  "fields": {
+   "address": "92 Lakeview Dr",
+   "city": "Miami",
+   "county": "Miami-Dade",
+   "dob": "1956-10-11",
+   "election_date": "2026-12-13",
+   "election_type": "SEP",
+   "first_name": "NANCY",
+   "last_name": "LOPEZ",
+   "mbi": "SYNCWT9626",
+   "part_a_eff": "2021-10-01",
+   "part_b_eff": "2022-10-01",
+   "pcp_name": "",
+   "phone": "602-555-9123",
+   "plan_id": "SYN-H0003-001",
+   "plan_name": "Palmetto Gold PPO",
+   "requested_effective_date": "2027-01-01",
+   "sep_reason": "LOST_EMPLOYER_COVERAGE",
+   "sex": "M",
+   "signature": "Y",
+   "state": "FL",
+   "zip": "33103"
+  },
+  "flags": [],
+  "intake_failures": 0,
+  "last_code": "REJ-ELIG-DATE",
+  "last_message": "Entitlement dates do not match the master file",
+  "letters": [],
+  "original_fields": {
+   "address": "92 Lakeview Dr",
+   "city": "Miami",
+   "county": "Miami-Dade",
+   "dob": "1956-10-11",
+   "election_date": "2026-12-13",
+   "election_type": "SEP",
+   "first_name": "NANCY",
+   "last_name": "LOPEZ",
+   "mbi": "SYNCWT9626",
+   "part_a_eff": "2021-10-01",
+   "part_b_eff": "2022-10-01",
+   "pcp_name": "",
+   "phone": "602-555-9123",
+   "plan_id": "SYN-H0003-001",
+   "plan_name": "Palmetto Gold PPO",
+   "requested_effective_date": "2027-01-01",
+   "sep_reason": "LOST_EMPLOYER_COVERAGE",
+   "sex": "M",
+   "signature": "Y",
+   "state": "FL",
+   "zip": "33103"
+  },
+  "received_date": "2026-12-13",
+  "rfi_deadline": null,
+  "source_text": "MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)\nReceived: 2026-12-13\nName: LOPEZ, NANCY\nDOB: 1956-10-11   Sex: M\nMedicare No: SYNCWT9626\nPart A effective: 2021-10-01   Part B effective: 2022-10-01\nAddress: 92 Lakeview Dr\nCity: Miami   State: FL   ZIP: 33103   County: Miami-Dade\nPhone: 602-555-9123\nPlan selected: Palmetto Gold PPO (SYN-H0003-001)\nPCP: -\nElection: SEP   Sep reason: LOST_EMPLOYER_COVERAGE   Signed: Yes\nRequested effective date: 2027-01-01\nNotes: -\nAttachment A (Medicare card copy): LOPEZ NANCY / DOB 1956-10-11 / SEX M / MBI SYNCWT9626 / PART A 2021-10-01 / PART B 2022-10-01\nAttachment B (proof of address): 92 Lakeview Dr Miami FL 33103",
+  "state": "ESCALATED"
+ },
+ "APP-20261213-017": {
+  "attempts": 1,
+  "basket_reason": null,
+  "case_id": "APP-20261213-017",
+  "changes": [
+   {
+    "event_seq": 15807,
+    "evidence": "Plan selected: Lakeshore Prime HMO (SYN-H0002-00X)",
+    "field": "plan_id",
+    "new": "SYN-H0002-001",
+    "old": "SYN-H0002-00X"
+   }
+  ],
+  "channel": "paper",
+  "cms_history": [
+   {
+    "code": "REJ-PLAN",
+    "date": "2026-12-13",
+    "message": "Plan ID is not offered"
+   },
+   {
+    "code": "ACC",
+    "date": "2026-12-13",
+    "message": "Accepted"
+   }
+  ],
+  "disposition_date": "2026-12-13",
+  "fields": {
+   "address": "806 Lakeview Dr",
+   "city": "Chicago",
+   "county": "Cook",
+   "dob": "1931-04-08",
+   "election_date": "2026-12-13",
+   "election_type": "SEP",
+   "first_name": "BARBARA",
+   "last_name": "MARTINEZ",
+   "mbi": "SYNWPBN777",
+   "part_a_eff": "1996-04-01",
+   "part_b_eff": "1996-04-01",
+   "pcp_name": "Dr. Laura Weiss",
+   "phone": "602-555-9310",
+   "plan_id": "SYN-H0002-001",
+   "plan_name": "Lakeshore Prime HMO",
+   "requested_effective_date": "2027-01-01",
+   "sep_reason": "DUAL_ELIGIBLE",
+   "sex": "F",
+   "signature": "Y",
+   "state": "IL",
+   "zip": "60603"
+  },
+  "flags": [],
+  "intake_failures": 0,
+  "last_code": "ACC",
+  "last_message": "Accepted",
+  "letters": [
+   {
+    "date": "2026-12-13",
+    "file": "workspace/letters/APP-20261213-017_ACCEPT.txt",
+    "kind": "ACCEPT",
+    "sha": "9645a8feafc76bd9ae19773f3a8ba322b15da2aa0eab2bacf56e32e340bb478c",
+    "source": "openai"
+   }
+  ],
+  "original_fields": {
+   "address": "806 Lakeview Dr",
+   "city": "Chicago",
+   "county": "Cook",
+   "dob": "1931-04-08",
+   "election_date": "2026-12-13",
+   "election_type": "SEP",
+   "first_name": "BARBARA",
+   "last_name": "MARTINEZ",
+   "mbi": "SYNWPBN777",
+   "part_a_eff": "1996-04-01",
+   "part_b_eff": "1996-04-01",
+   "pcp_name": "Dr. Laura Weiss",
+   "phone": "602-555-9310",
+   "plan_id": "SYN-H0002-00X",
+   "plan_name": "Lakeshore Prime HMO",
+   "requested_effective_date": "2027-01-01",
+   "sep_reason": "DUAL_ELIGIBLE",
+   "sex": "F",
+   "signature": "Y",
+   "state": "IL",
+   "zip": "60603"
+  },
+  "received_date": "2026-12-13",
+  "rfi_deadline": null,
+  "source_text": "MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)\nReceived: 2026-12-13\nName: MARTINEZ, BARBARA\nDOB: 1931-04-08   Sex: F\nMedicare No: SYNWPBN777\nPart A effective: 1996-04-01   Part B effective: 1996-04-01\nAddress: 806 Lakeview Dr\nCity: Chicago   State: IL   ZIP: 60603   County: Cook\nPhone: 602-555-9310\nPlan selected: Lakeshore Prime HMO (SYN-H0002-00X)\nPCP: Dr. Laura Weiss\nElection: SEP   Sep reason: DUAL_ELIGIBLE   Signed: Yes\nRequested effective date: 2027-01-01\nNotes: -\nAttachment A (Medicare card copy): MARTINEZ BARBARA / DOB 1931-04-08 / SEX F / MBI SYNWPBN777 / PART A 1996-04-01 / PART B 1996-04-01",
+  "state": "ACCEPTED"
+ },
+ "APP-20261213-018": {
+  "attempts": 1,
+  "basket_reason": null,
+  "case_id": "APP-20261213-018",
+  "changes": [
+   {
+    "event_seq": 15822,
+    "evidence": "Plan selected: Sunrise Care HMO (SYN-H0001-00X)",
+    "field": "plan_id",
+    "new": "SYN-H0001-001",
+    "old": "SYN-H0001-00X"
+   }
+  ],
+  "channel": "paper",
+  "cms_history": [
+   {
+    "code": "REJ-PLAN",
+    "date": "2026-12-13",
+    "message": "Plan ID is not offered"
+   },
+   {
+    "code": "ACC",
+    "date": "2026-12-13",
+    "message": "Accepted"
+   }
+  ],
+  "disposition_date": "2026-12-13",
+  "fields": {
+   "address": "409 Cedar Ln",
+   "city": "Austin",
+   "county": "Travis",
+   "dob": "1941-06-26",
+   "election_date": "2026-12-13",
+   "election_type": "SEP",
+   "first_name": "HELEN",
+   "last_name": "MOORE",
+   "mbi": "SYN6U3RF2R",
+   "part_a_eff": "2006-06-01",
+   "part_b_eff": "2006-06-01",
+   "pcp_name": "Dr. Neha Kulkarni",
+   "phone": "312-555-4684",
+   "plan_id": "SYN-H0001-001",
+   "plan_name": "Sunrise Care HMO",
+   "requested_effective_date": "2027-01-01",
+   "sep_reason": "LOST_EMPLOYER_COVERAGE",
+   "sex": "M",
+   "signature": "Y",
+   "state": "TX",
+   "zip": "78702"
+  },
+  "flags": [],
+  "intake_failures": 0,
+  "last_code": "ACC",
+  "last_message": "Accepted",
+  "letters": [
+   {
+    "date": "2026-12-13",
+    "file": "workspace/letters/APP-20261213-018_ACCEPT.txt",
+    "kind": "ACCEPT",
+    "sha": "9c98045c8037504ca13e9a7fbc0495b4d1e680c026f7a5150a638e1cd06f93f9",
+    "source": "openai"
+   }
+  ],
+  "original_fields": {
+   "address": "409 Cedar Ln",
+   "city": "Austin",
+   "county": "Travis",
+   "dob": "1941-06-26",
+   "election_date": "2026-12-13",
+   "election_type": "SEP",
+   "first_name": "HELEN",
+   "last_name": "MOORE",
+   "mbi": "SYN6U3RF2R",
+   "part_a_eff": "2006-06-01",
+   "part_b_eff": "2006-06-01",
+   "pcp_name": "Dr. Neha Kulkarni",
+   "phone": "312-555-4684",
+   "plan_id": "SYN-H0001-00X",
+   "plan_name": "Sunrise Care HMO",
+   "requested_effective_date": "2027-01-01",
+   "sep_reason": "LOST_EMPLOYER_COVERAGE",
+   "sex": "M",
+   "signature": "Y",
+   "state": "TX",
+   "zip": "78702"
+  },
+  "received_date": "2026-12-13",
+  "rfi_deadline": null,
+  "source_text": "MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)\nReceived: 2026-12-13\nName: MOORE, HELEN\nDOB: 1941-06-26   Sex: M\nMedicare No: SYN6U3RF2R\nPart A effective: 2006-06-01   Part B effective: 2006-06-01\nAddress: 409 Cedar Ln\nCity: Austin   State: TX   ZIP: 78702   County: Travis\nPhone: 312-555-4684\nPlan selected: Sunrise Care HMO (SYN-H0001-00X)\nPCP: Dr. Neha Kulkarni\nElection: SEP   Sep reason: LOST_EMPLOYER_COVERAGE   Signed: Yes\nRequested effective date: 2027-01-01\nNotes: -\nAttachment A (Medicare card copy): MOORE HELEN / DOB 1941-06-26 / SEX M / MBI SYN6U3RF2R / PART A 2006-06-01 / PART B 2006-06-01\nAttachment B (proof of address): 409 Cedar Ln Austin TX 78702",
+  "state": "ACCEPTED"
+ },
+ "APP-20261213-019": {
+  "attempts": 0,
+  "basket_reason": null,
+  "case_id": "APP-20261213-019",
+  "changes": [],
+  "channel": "paper",
+  "cms_history": [
+   {
+    "code": "ACC",
+    "date": "2026-12-13",
+    "message": "Accepted"
+   }
+  ],
+  "disposition_date": "2026-12-13",
+  "fields": {
+   "address": "370 Lakeview Dr",
+   "city": "Chicago",
+   "county": "Cook",
+   "dob": "1958-10-11",
+   "election_date": "2026-12-13",
+   "election_type": "SEP",
+   "first_name": "DAVID",
+   "last_name": "JACKSON",
+   "mbi": "SYNNA9KD2R",
+   "part_a_eff": "2023-10-01",
+   "part_b_eff": "2023-10-01",
+   "pcp_name": "Dr. Laura Weiss",
+   "phone": "713-555-0626",
+   "plan_id": "SYN-H0002-001",
+   "plan_name": "Lakeshore Prime HMO",
+   "requested_effective_date": "2027-01-01",
+   "sep_reason": "MOVED_TO_NEW_SERVICE_AREA",
+   "sex": "M",
+   "signature": "Y",
+   "state": "IL",
+   "zip": "60602"
+  },
+  "flags": [],
+  "intake_failures": 0,
+  "last_code": "ACC",
+  "last_message": "Accepted",
+  "letters": [
+   {
+    "date": "2026-12-13",
+    "file": "workspace/letters/APP-20261213-019_ACCEPT.txt",
+    "kind": "ACCEPT",
+    "sha": "abd2d57ca8fc980ec9cd39c1dbf7693eb12be7addc36c6cc0f66cec1a8b736a5",
+    "source": "openai"
+   }
+  ],
+  "original_fields": {
+   "address": "370 Lakeview Dr",
+   "city": "Chicago",
+   "county": "Cook",
+   "dob": "1958-10-11",
+   "election_date": "2026-12-13",
+   "election_type": "SEP",
+   "first_name": "DAVID",
+   "last_name": "JACKSON",
+   "mbi": "SYNNA9KD2R",
+   "part_a_eff": "2023-10-01",
+   "part_b_eff": "2023-10-01",
+   "pcp_name": "Dr. Laura Weiss",
+   "phone": "713-555-0626",
+   "plan_id": "SYN-H0002-001",
+   "plan_name": "Lakeshore Prime HMO",
+   "requested_effective_date": "2027-01-01",
+   "sep_reason": "MOVED_TO_NEW_SERVICE_AREA",
+   "sex": "M",
+   "signature": "Y",
+   "state": "IL",
+   "zip": "60602"
+  },
+  "received_date": "2026-12-13",
+  "rfi_deadline": null,
+  "source_text": "MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)\nReceived: 2026-12-13\nName: JACKSON, DAVID\nDOB: 1958-10-11   Sex: M\nMedicare No: SYNNA9KD2R\nPart A effective: 2023-10-01   Part B effective: 2023-10-01\nAddress: 370 Lakeview Dr\nCity: Chicago   State: IL   ZIP: 60602   County: Cook\nPhone: 713-555-0626\nPlan selected: Lakeshore Prime HMO (SYN-H0002-001)\nPCP: Dr. Laura Weiss\nElection: SEP   Sep reason: MOVED_TO_NEW_SERVICE_AREA   Signed: Yes\nRequested effective date: 2027-01-01\nNotes: -\nAttachment A (Medicare card copy): JACKSON DAVID / DOB 1958-10-11 / SEX M / MBI SYNNA9KD2R / PART A 2023-10-01 / PART B 2023-10-01\nAttachment B (proof of address): 370 Lakeview Dr Chicago IL 60602",
+  "state": "ACCEPTED"
+ },
+ "APP-20261213-020": {
+  "attempts": 0,
+  "basket_reason": null,
+  "case_id": "APP-20261213-020",
+  "changes": [],
+  "channel": "paper",
+  "cms_history": [
+   {
+    "code": "DUP",
+    "date": "2026-12-13",
+    "message": "Duplicate enrollment request"
+   }
+  ],
+  "disposition_date": "2026-12-13",
+  "fields": {
+   "address": "138 Cedar Ln",
+   "city": "Houston",
+   "county": "Harris",
+   "dob": "1941-01-26",
+   "election_date": "2026-12-13",
+   "election_type": "SEP",
+   "first_name": "MICHAEL",
+   "last_name": "JACKSON",
+   "mbi": "SYNMAZTHJP",
+   "part_a_eff": "2006-01-01",
+   "part_b_eff": "2006-01-01",
+   "pcp_name": "",
+   "phone": "305-555-1004",
+   "plan_id": "SYN-H0001-002",
+   "plan_name": "Sunrise Choice PPO",
+   "requested_effective_date": "2027-01-01",
+   "sep_reason": "MOVED_TO_NEW_SERVICE_AREA",
+   "sex": "F",
+   "signature": "Y",
+   "state": "TX",
+   "zip": "77002"
+  },
+  "flags": [],
+  "intake_failures": 0,
+  "last_code": "DUP",
+  "last_message": "Duplicate enrollment request",
+  "letters": [],
+  "original_fields": {
+   "address": "138 Cedar Ln",
+   "city": "Houston",
+   "county": "Harris",
+   "dob": "1941-01-26",
+   "election_date": "2026-12-13",
+   "election_type": "SEP",
+   "first_name": "MICHAEL",
+   "last_name": "JACKSON",
+   "mbi": "SYNMAZTHJP",
+   "part_a_eff": "2006-01-01",
+   "part_b_eff": "2006-01-01",
+   "pcp_name": "",
+   "phone": "305-555-1004",
+   "plan_id": "SYN-H0001-002",
+   "plan_name": "Sunrise Choice PPO",
+   "requested_effective_date": "2027-01-01",
+   "sep_reason": "MOVED_TO_NEW_SERVICE_AREA",
+   "sex": "F",
+   "signature": "Y",
+   "state": "TX",
+   "zip": "77002"
+  },
+  "received_date": "2026-12-13",
+  "rfi_deadline": null,
+  "source_text": "MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)\nReceived: 2026-12-13\nName: JACKSON, MICHAEL\nDOB: 1941-01-26   Sex: F\nMedicare No: SYNMAZTHJP\nPart A effective: 2006-01-01   Part B effective: 2006-01-01\nAddress: 138 Cedar Ln\nCity: Houston   State: TX   ZIP: 77002   County: Harris\nPhone: 305-555-1004\nPlan selected: Sunrise Choice PPO (SYN-H0001-002)\nPCP: -\nElection: SEP   Sep reason: MOVED_TO_NEW_SERVICE_AREA   Signed: Yes\nRequested effective date: 2027-01-01\nNotes: -\nAttachment B (proof of address): 138 Cedar Ln Houston TX 77002",
+  "state": "CLOSED_DUPLICATE"
+ },
+ "APP-20261213-021": {
+  "attempts": 1,
+  "basket_reason": null,
+  "case_id": "APP-20261213-021",
+  "changes": [
+   {
+    "event_seq": 15817,
+    "evidence": "Attachment B (proof of address): 798 Elm St Miami FL 33101",
+    "field": "zip",
+    "new": "33101",
+    "old": "77003"
+   }
+  ],
+  "channel": "digital",
+  "cms_history": [
+   {
+    "code": "REJ-ADDR",
+    "date": "2026-12-13",
+    "message": "ZIP code does not match the stated county"
+   },
+   {
+    "code": "ACC",
+    "date": "2026-12-13",
+    "message": "Accepted"
+   }
+  ],
+  "disposition_date": "2026-12-13",
+  "fields": {
+   "address": "798 Elm St",
+   "city": "Miami",
+   "county": "Miami-Dade",
+   "dob": "1931-01-24",
+   "election_date": "2026-12-13",
+   "election_type": "SEP",
+   "first_name": "Mary",
+   "last_name": "Thomas",
+   "mbi": "SYNLUVUL27",
+   "part_a_eff": "1996-01-01",
+   "part_b_eff": "1996-01-01",
+   "pcp_name": "",
+   "phone": "312-555-2050",
+   "plan_id": "SYN-H0003-001",
+   "plan_name": "Palmetto Gold PPO",
+   "requested_effective_date": "2027-01-01",
+   "sep_reason": "LOST_EMPLOYER_COVERAGE",
+   "sex": "F",
+   "signature": "Y",
+   "state": "FL",
+   "zip": "33101"
+  },
+  "flags": [],
+  "intake_failures": 0,
+  "last_code": "ACC",
+  "last_message": "Accepted",
+  "letters": [
+   {
+    "date": "2026-12-13",
+    "file": "workspace/letters/APP-20261213-021_ACCEPT.txt",
+    "kind": "ACCEPT",
+    "sha": "0756e45eaf4e67797db186258b33e7abe189cf801160e9413eb88a43b27ac7ba",
+    "source": "openai"
+   }
+  ],
+  "original_fields": {
+   "address": "798 Elm St",
+   "city": "Miami",
+   "county": "Miami-Dade",
+   "dob": "1931-01-24",
+   "election_date": "2026-12-13",
+   "election_type": "SEP",
+   "first_name": "Mary",
+   "last_name": "Thomas",
+   "mbi": "SYNLUVUL27",
+   "part_a_eff": "1996-01-01",
+   "part_b_eff": "1996-01-01",
+   "pcp_name": "",
+   "phone": "312-555-2050",
+   "plan_id": "SYN-H0003-001",
+   "plan_name": "Palmetto Gold PPO",
+   "requested_effective_date": "2027-01-01",
+   "sep_reason": "LOST_EMPLOYER_COVERAGE",
+   "sex": "F",
+   "signature": "Y",
+   "state": "FL",
+   "zip": "77003"
+  },
+  "payload": {
+   "attachments": {
+    "address_proof": "798 Elm St Miami FL 33101",
+    "card_text": "THOMAS MARY / DOB 1931-01-24 / SEX F / MBI SYNLUVUL27 / PART A 1996-01-01 / PART B 1996-01-01"
+   },
+   "form": {
+    "address": "798 Elm St",
+    "city": "Miami",
+    "county": "Miami-Dade",
+    "dob": "1931-01-24",
+    "election_date": "2026-12-13",
+    "election_type": "SEP",
+    "first_name": "Mary",
+    "last_name": "Thomas",
+    "mbi": "SYNLUVUL27",
+    "part_a_eff": "1996-01-01",
+    "part_b_eff": "1996-01-01",
+    "pcp_name": "",
+    "phone": "312-555-2050",
+    "plan_id": "SYN-H0003-001",
+    "plan_name": "Palmetto Gold PPO",
+    "requested_effective_date": "2027-01-01",
+    "sep_reason": "LOST_EMPLOYER_COVERAGE",
+    "sex": "F",
+    "signature": "Y",
+    "state": "FL",
+    "zip": "77003"
+   },
+   "notes": "I prefer morning phone calls."
+  },
+  "received_date": "2026-12-13",
+  "rfi_deadline": null,
+  "source_text": "first_name: Mary\nlast_name: Thomas\ndob: 1931-01-24\nsex: F\nmbi: SYNLUVUL27\npart_a_eff: 1996-01-01\npart_b_eff: 1996-01-01\naddress: 798 Elm St\ncity: Miami\nstate: FL\nzip: 77003\ncounty: Miami-Dade\nphone: 312-555-2050\nplan_name: Palmetto Gold PPO\nplan_id: SYN-H0003-001\npcp_name: \nelection_type: SEP\nsep_reason: LOST_EMPLOYER_COVERAGE\nelection_date: 2026-12-13\nrequested_effective_date: 2027-01-01\nsignature: Y\nNotes: I prefer morning phone calls.\nAttachment A (Medicare card copy): THOMAS MARY / DOB 1931-01-24 / SEX F / MBI SYNLUVUL27 / PART A 1996-01-01 / PART B 1996-01-01\nAttachment B (proof of address): 798 Elm St Miami FL 33101",
+  "state": "ACCEPTED"
+ },
+ "APP-20261213-022": {
+  "attempts": 0,
+  "basket_reason": null,
+  "case_id": "APP-20261213-022",
+  "changes": [],
+  "channel": "paper",
+  "cms_history": [
+   {
+    "code": "ACC",
+    "date": "2026-12-13",
+    "message": "Accepted"
+   }
+  ],
+  "disposition_date": "2026-12-13",
+  "fields": {
+   "address": "960 Maple Ave",
+   "city": "Houston",
+   "county": "Harris",
+   "dob": "1946-06-12",
+   "election_date": "2026-12-13",
+   "election_type": "SEP",
+   "first_name": "NANCY",
+   "last_name": "THOMAS",
+   "mbi": "SYNP3TVXVY",
+   "part_a_eff": "2011-06-01",
+   "part_b_eff": "2011-06-01",
+   "pcp_name": "",
+   "phone": "602-555-0562",
+   "plan_id": "SYN-H0001-002",
+   "plan_name": "Sunrise Choice PPO",
+   "requested_effective_date": "2027-01-01",
+   "sep_reason": "DUAL_ELIGIBLE",
+   "sex": "F",
+   "signature": "Y",
+   "state": "TX",
+   "zip": "77002"
+  },
+  "flags": [],
+  "intake_failures": 0,
+  "last_code": "ACC",
+  "last_message": "Accepted",
+  "letters": [
+   {
+    "date": "2026-12-13",
+    "file": "workspace/letters/APP-20261213-022_ACCEPT.txt",
+    "kind": "ACCEPT",
+    "sha": "4fc0ad9f1bbb18c772af036ecaec949481b6ddb469e864c479d267f9f83fe104",
+    "source": "openai"
+   }
+  ],
+  "original_fields": {
+   "address": "960 Maple Ave",
+   "city": "Houston",
+   "county": "Harris",
+   "dob": "1946-06-12",
+   "election_date": "2026-12-13",
+   "election_type": "SEP",
+   "first_name": "NANCY",
+   "last_name": "THOMAS",
+   "mbi": "SYNP3TVXVY",
+   "part_a_eff": "2011-06-01",
+   "part_b_eff": "2011-06-01",
+   "pcp_name": "",
+   "phone": "602-555-0562",
+   "plan_id": "SYN-H0001-002",
+   "plan_name": "Sunrise Choice PPO",
+   "requested_effective_date": "2027-01-01",
+   "sep_reason": "DUAL_ELIGIBLE",
+   "sex": "F",
+   "signature": "Y",
+   "state": "TX",
+   "zip": "77002"
+  },
+  "received_date": "2026-12-13",
+  "rfi_deadline": null,
+  "source_text": "MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)\nReceived: 2026-12-13\nName: THOMAS, NANCY\nDOB: 1946-06-12   Sex: F\nMedicare No: SYNP3TVXVY\nPart A effective: 2011-06-01   Part B effective: 2011-06-01\nAddress: 960 Maple Ave\nCity: Houston   State: TX   ZIP: 77002   County: Harris\nPhone: 602-555-0562\nPlan selected: Sunrise Choice PPO (SYN-H0001-002)\nPCP: -\nElection: SEP   Sep reason: DUAL_ELIGIBLE   Signed: Yes\nRequested effective date: 2027-01-01\nNotes: -\nAttachment A (Medicare card copy): THOMAS NANCY / DOB 1946-06-12 / SEX F / MBI SYNP3TVXVY / PART A 2011-06-01 / PART B 2011-06-01\nAttachment B (proof of address): 960 Maple Ave Houston TX 77002",
+  "state": "ACCEPTED"
+ },
+ "APP-20261213-023": {
+  "attempts": 0,
+  "basket_reason": null,
+  "case_id": "APP-20261213-023",
+  "changes": [],
+  "channel": "digital",
+  "cms_history": [
+   {
+    "code": "DUP",
+    "date": "2026-12-13",
+    "message": "Duplicate enrollment request"
+   }
+  ],
+  "disposition_date": "2026-12-13",
+  "fields": {
+   "address": "615 Cedar Ln",
+   "city": "Chicago",
+   "county": "Cook",
+   "dob": "1947-02-21",
+   "election_date": "2026-12-13",
+   "election_type": "SEP",
+   "first_name": "Helen",
+   "last_name": "Jones",
+   "mbi": "SYNBFM2XDE",
+   "part_a_eff": "2012-02-01",
+   "part_b_eff": "2012-02-01",
+   "pcp_name": "Dr. Laura Weiss",
+   "phone": "305-555-7422",
+   "plan_id": "SYN-H0002-001",
+   "plan_name": "Lakeshore Prime HMO",
+   "requested_effective_date": "2027-01-01",
+   "sep_reason": "LOST_EMPLOYER_COVERAGE",
+   "sex": "M",
+   "signature": "Y",
+   "state": "IL",
+   "zip": "60601"
+  },
+  "flags": [],
+  "intake_failures": 0,
+  "last_code": "DUP",
+  "last_message": "Duplicate enrollment request",
+  "letters": [],
+  "original_fields": {
+   "address": "615 Cedar Ln",
+   "city": "Chicago",
+   "county": "Cook",
+   "dob": "1947-02-21",
+   "election_date": "2026-12-13",
+   "election_type": "SEP",
+   "first_name": "Helen",
+   "last_name": "Jones",
+   "mbi": "SYNBFM2XDE",
+   "part_a_eff": "2012-02-01",
+   "part_b_eff": "2012-02-01",
+   "pcp_name": "Dr. Laura Weiss",
+   "phone": "305-555-7422",
+   "plan_id": "SYN-H0002-001",
+   "plan_name": "Lakeshore Prime HMO",
+   "requested_effective_date": "2027-01-01",
+   "sep_reason": "LOST_EMPLOYER_COVERAGE",
+   "sex": "M",
+   "signature": "Y",
+   "state": "IL",
+   "zip": "60601"
+  },
+  "payload": {
+   "attachments": {
+    "address_proof": "615 Cedar Ln Chicago IL 60601",
+    "card_text": "JONES HELEN / DOB 1947-02-21 / SEX M / MBI SYNBFM2XDE / PART A 2012-02-01 / PART B 2012-02-01"
+   },
+   "form": {
+    "address": "615 Cedar Ln",
+    "city": "Chicago",
+    "county": "Cook",
+    "dob": "1947-02-21",
+    "election_date": "2026-12-13",
+    "election_type": "SEP",
+    "first_name": "Helen",
+    "last_name": "Jones",
+    "mbi": "SYNBFM2XDE",
+    "part_a_eff": "2012-02-01",
+    "part_b_eff": "2012-02-01",
+    "pcp_name": "Dr. Laura Weiss",
+    "phone": "305-555-7422",
+    "plan_id": "SYN-H0002-001",
+    "plan_name": "Lakeshore Prime HMO",
+    "requested_effective_date": "2027-01-01",
+    "sep_reason": "LOST_EMPLOYER_COVERAGE",
+    "sex": "M",
+    "signature": "Y",
+    "state": "IL",
+    "zip": "60601"
+   },
+   "notes": ""
+  },
+  "received_date": "2026-12-13",
+  "rfi_deadline": null,
+  "source_text": "first_name: Helen\nlast_name: Jones\ndob: 1947-02-21\nsex: M\nmbi: SYNBFM2XDE\npart_a_eff: 2012-02-01\npart_b_eff: 2012-02-01\naddress: 615 Cedar Ln\ncity: Chicago\nstate: IL\nzip: 60601\ncounty: Cook\nphone: 305-555-7422\nplan_name: Lakeshore Prime HMO\nplan_id: SYN-H0002-001\npcp_name: Dr. Laura Weiss\nelection_type: SEP\nsep_reason: LOST_EMPLOYER_COVERAGE\nelection_date: 2026-12-13\nrequested_effective_date: 2027-01-01\nsignature: Y\nNotes: -\nAttachment A (Medicare card copy): JONES HELEN / DOB 1947-02-21 / SEX M / MBI SYNBFM2XDE / PART A 2012-02-01 / PART B 2012-02-01\nAttachment B (proof of address): 615 Cedar Ln Chicago IL 60601",
+  "state": "CLOSED_DUPLICATE"
+ },
+ "APP-20261213-024": {
+  "attempts": 1,
+  "basket_reason": null,
+  "case_id": "APP-20261213-024",
+  "changes": [
+   {
+    "event_seq": 15832,
+    "evidence": "Plan selected: Sunrise Choice PPO (SYN-H0001-00X)",
+    "field": "plan_id",
+    "new": "SYN-H0001-002",
+    "old": "SYN-H0001-00X"
+   }
+  ],
+  "channel": "paper",
+  "cms_history": [
+   {
+    "code": "REJ-PLAN",
+    "date": "2026-12-13",
+    "message": "Plan ID is not offered"
+   },
+   {
+    "code": "ACC",
+    "date": "2026-12-13",
+    "message": "Accepted"
+   }
+  ],
+  "disposition_date": "2026-12-13",
+  "fields": {
+   "address": "477 Pine Rd",
+   "city": "Phoenix",
+   "county": "Maricopa",
+   "dob": "1935-09-14",
+   "election_date": "2026-12-13",
+   "election_type": "SEP",
+   "first_name": "MARY",
+   "last_name": "DAVIS",
+   "mbi": "SYN2D6R2Y9",
+   "part_a_eff": "2000-09-01",
+   "part_b_eff": "2000-09-01",
+   "pcp_name": "",
+   "phone": "312-555-5790",
+   "plan_id": "SYN-H0001-002",
+   "plan_name": "Sunrise Choice PPO",
+   "requested_effective_date": "2027-01-01",
+   "sep_reason": "LOST_EMPLOYER_COVERAGE",
+   "sex": "F",
+   "signature": "Y",
+   "state": "AZ",
+   "zip": "85001"
+  },
+  "flags": [],
+  "intake_failures": 0,
+  "last_code": "ACC",
+  "last_message": "Accepted",
+  "letters": [
+   {
+    "date": "2026-12-13",
+    "file": "workspace/letters/APP-20261213-024_ACCEPT.txt",
+    "kind": "ACCEPT",
+    "sha": "e7eb6cf2a467f09525abd2f70b36ea008e4d661b7110006247f04344f51f65e2",
+    "source": "openai"
+   }
+  ],
+  "original_fields": {
+   "address": "477 Pine Rd",
+   "city": "Phoenix",
+   "county": "Maricopa",
+   "dob": "1935-09-14",
+   "election_date": "2026-12-13",
+   "election_type": "SEP",
+   "first_name": "MARY",
+   "last_name": "DAVIS",
+   "mbi": "SYN2D6R2Y9",
+   "part_a_eff": "2000-09-01",
+   "part_b_eff": "2000-09-01",
+   "pcp_name": "",
+   "phone": "312-555-5790",
+   "plan_id": "SYN-H0001-00X",
+   "plan_name": "Sunrise Choice PPO",
+   "requested_effective_date": "2027-01-01",
+   "sep_reason": "LOST_EMPLOYER_COVERAGE",
+   "sex": "F",
+   "signature": "Y",
+   "state": "AZ",
+   "zip": "85001"
+  },
+  "received_date": "2026-12-13",
+  "rfi_deadline": null,
+  "source_text": "MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)\nReceived: 2026-12-13\nName: DAVIS, MARY\nDOB: 1935-09-14   Sex: F\nMedicare No: SYN2D6R2Y9\nPart A effective: 2000-09-01   Part B effective: 2000-09-01\nAddress: 477 Pine Rd\nCity: Phoenix   State: AZ   ZIP: 85001   County: Maricopa\nPhone: 312-555-5790\nPlan selected: Sunrise Choice PPO (SYN-H0001-00X)\nPCP: -\nElection: SEP   Sep reason: LOST_EMPLOYER_COVERAGE   Signed: Yes\nRequested effective date: 2027-01-01\nNotes: I prefer morning phone calls.\nAttachment A (Medicare card copy): DAVIS MARY / DOB 1935-09-14 / SEX F / MBI SYN2D6R2Y9 / PART A 2000-09-01 / PART B 2000-09-01\nAttachment B (proof of address): 477 Pine Rd Phoenix AZ 85001",
+  "state": "ACCEPTED"
+ },
+ "APP-20261213-025": {
+  "attempts": 0,
+  "basket_reason": null,
+  "case_id": "APP-20261213-025",
+  "changes": [],
+  "channel": "digital",
+  "cms_history": [
+   {
+    "code": "ACC",
+    "date": "2026-12-13",
+    "message": "Accepted"
+   }
+  ],
+  "disposition_date": "2026-12-13",
+  "fields": {
+   "address": "362 Oak St",
+   "city": "Miami",
+   "county": "Miami-Dade",
+   "dob": "1936-06-19",
+   "election_date": "2026-12-13",
+   "election_type": "SEP",
+   "first_name": "Betty",
+   "last_name": "Davis",
+   "mbi": "SYNYEEWCBE",
+   "part_a_eff": "2001-06-01",
+   "part_b_eff": "2001-06-01",
+   "pcp_name": "",
+   "phone": "713-555-9385",
+   "plan_id": "SYN-H0003-001",
+   "plan_name": "Palmetto Gold PPO",
+   "requested_effective_date": "2027-01-01",
+   "sep_reason": "DUAL_ELIGIBLE",
+   "sex": "M",
+   "signature": "Y",
+   "state": "FL",
+   "zip": "33102"
+  },
+  "flags": [],
+  "intake_failures": 0,
+  "last_code": "ACC",
+  "last_message": "Accepted",
+  "letters": [
+   {
+    "date": "2026-12-13",
+    "file": "workspace/letters/APP-20261213-025_ACCEPT.txt",
+    "kind": "ACCEPT",
+    "sha": "eed75566d16b869aaf0b599326a16520633c4a6b12dd30031787b52e367744ec",
+    "source": "openai"
+   }
+  ],
+  "original_fields": {
+   "address": "362 Oak St",
+   "city": "Miami",
+   "county": "Miami-Dade",
+   "dob": "1936-06-19",
+   "election_date": "2026-12-13",
+   "election_type": "SEP",
+   "first_name": "Betty",
+   "last_name": "Davis",
+   "mbi": "SYNYEEWCBE",
+   "part_a_eff": "2001-06-01",
+   "part_b_eff": "2001-06-01",
+   "pcp_name": "",
+   "phone": "713-555-9385",
+   "plan_id": "SYN-H0003-001",
+   "plan_name": "Palmetto Gold PPO",
+   "requested_effective_date": "2027-01-01",
+   "sep_reason": "DUAL_ELIGIBLE",
+   "sex": "M",
+   "signature": "Y",
+   "state": "FL",
+   "zip": "33102"
+  },
+  "payload": {
+   "attachments": {
+    "card_text": "DAVIS BETTY / DOB 1936-06-19 / SEX M / MBI SYNYEEWCBE / PART A 2001-06-01 / PART B 2001-06-01"
+   },
+   "form": {
+    "address": "362 Oak St",
+    "city": "Miami",
+    "county": "Miami-Dade",
+    "dob": "1936-06-19",
+    "election_date": "2026-12-13",
+    "election_type": "SEP",
+    "first_name": "Betty",
+    "last_name": "Davis",
+    "mbi": "SYNYEEWCBE",
+    "part_a_eff": "2001-06-01",
+    "part_b_eff": "2001-06-01",
+    "pcp_name": "",
+    "phone": "713-555-9385",
+    "plan_id": "SYN-H0003-001",
+    "plan_name": "Palmetto Gold PPO",
+    "requested_effective_date": "2027-01-01",
+    "sep_reason": "DUAL_ELIGIBLE",
+    "sex": "M",
+    "signature": "Y",
+    "state": "FL",
+    "zip": "33102"
+   },
+   "notes": ""
+  },
+  "received_date": "2026-12-13",
+  "rfi_deadline": null,
+  "source_text": "first_name: Betty\nlast_name: Davis\ndob: 1936-06-19\nsex: M\nmbi: SYNYEEWCBE\npart_a_eff: 2001-06-01\npart_b_eff: 2001-06-01\naddress: 362 Oak St\ncity: Miami\nstate: FL\nzip: 33102\ncounty: Miami-Dade\nphone: 713-555-9385\nplan_name: Palmetto Gold PPO\nplan_id: SYN-H0003-001\npcp_name: \nelection_type: SEP\nsep_reason: DUAL_ELIGIBLE\nelection_date: 2026-12-13\nrequested_effective_date: 2027-01-01\nsignature: Y\nNotes: -\nAttachment A (Medicare card copy): DAVIS BETTY / DOB 1936-06-19 / SEX M / MBI SYNYEEWCBE / PART A 2001-06-01 / PART B 2001-06-01",
+  "state": "ACCEPTED"
+ },
+ "APP-20261213-026": {
+  "attempts": 1,
+  "basket_reason": null,
+  "case_id": "APP-20261213-026",
+  "changes": [
+   {
+    "event_seq": 15827,
+    "evidence": "Plan selected: Sunrise Choice PPO (SYN-H0001-00X)",
+    "field": "plan_id",
+    "new": "SYN-H0001-002",
+    "old": "SYN-H0001-00X"
+   }
+  ],
+  "channel": "paper",
+  "cms_history": [
+   {
+    "code": "REJ-PLAN",
+    "date": "2026-12-13",
+    "message": "Plan ID is not offered"
+   },
+   {
+    "code": "ACC",
+    "date": "2026-12-13",
+    "message": "Accepted"
+   }
+  ],
+  "disposition_date": "2026-12-13",
+  "fields": {
+   "address": "480 Lakeview Dr",
+   "city": "Austin",
+   "county": "Travis",
+   "dob": "1942-09-23",
+   "election_date": "2026-12-13",
+   "election_type": "SEP",
+   "first_name": "BARBARA",
+   "last_name": "LOPEZ",
+   "mbi": "SYNZQ9LZFQ",
+   "part_a_eff": "2007-09-01",
+   "part_b_eff": "2007-09-01",
+   "pcp_name": "",
+   "phone": "512-555-6143",
+   "plan_id": "SYN-H0001-002",
+   "plan_name": "Sunrise Choice PPO",
+   "requested_effective_date": "2027-01-01",
+   "sep_reason": "MOVED_TO_NEW_SERVICE_AREA",
+   "sex": "M",
+   "signature": "Y",
+   "state": "TX",
+   "zip": "78702"
+  },
+  "flags": [],
+  "intake_failures": 0,
+  "last_code": "ACC",
+  "last_message": "Accepted",
+  "letters": [
+   {
+    "date": "2026-12-13",
+    "file": "workspace/letters/APP-20261213-026_ACCEPT.txt",
+    "kind": "ACCEPT",
+    "sha": "5ed9201c73415725aa2d4e699d0a0df229c090ead2c1037f3f9a1e9c4add55fb",
+    "source": "openai"
+   }
+  ],
+  "original_fields": {
+   "address": "480 Lakeview Dr",
+   "city": "Austin",
+   "county": "Travis",
+   "dob": "1942-09-23",
+   "election_date": "2026-12-13",
+   "election_type": "SEP",
+   "first_name": "BARBARA",
+   "last_name": "LOPEZ",
+   "mbi": "SYNZQ9LZFQ",
+   "part_a_eff": "2007-09-01",
+   "part_b_eff": "2007-09-01",
+   "pcp_name": "",
+   "phone": "512-555-6143",
+   "plan_id": "SYN-H0001-00X",
+   "plan_name": "Sunrise Choice PPO",
+   "requested_effective_date": "2027-01-01",
+   "sep_reason": "MOVED_TO_NEW_SERVICE_AREA",
+   "sex": "M",
+   "signature": "Y",
+   "state": "TX",
+   "zip": "78702"
+  },
+  "received_date": "2026-12-13",
+  "rfi_deadline": null,
+  "source_text": "MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)\nReceived: 2026-12-13\nName: LOPEZ, BARBARA\nDOB: 1942-09-23   Sex: M\nMedicare No: SYNZQ9LZFQ\nPart A effective: 2007-09-01   Part B effective: 2007-09-01\nAddress: 480 Lakeview Dr\nCity: Austin   State: TX   ZIP: 78702   County: Travis\nPhone: 512-555-6143\nPlan selected: Sunrise Choice PPO (SYN-H0001-00X)\nPCP: -\nElection: SEP   Sep reason: MOVED_TO_NEW_SERVICE_AREA   Signed: Yes\nRequested effective date: 2027-01-01\nNotes: -\nAttachment A (Medicare card copy): LOPEZ BARBARA / DOB 1942-09-23 / SEX M / MBI SYNZQ9LZFQ / PART A 2007-09-01 / PART B 2007-09-01\nAttachment B (proof of address): 480 Lakeview Dr Austin TX 78702",
+  "state": "ACCEPTED"
+ },
+ "APP-20261213-027": {
+  "attempts": 0,
+  "basket_reason": "REJ-PCP",
+  "case_id": "APP-20261213-027",
+  "changes": [],
+  "channel": "digital",
+  "cms_history": [
+   {
+    "code": "REJ-PCP",
+    "date": "2026-12-13",
+    "message": "Primary care provider is not in the plan network"
+   }
+  ],
+  "disposition_date": null,
+  "fields": {
+   "address": "243 Maple Ave",
+   "city": "Houston",
+   "county": "Harris",
+   "dob": "1939-11-11",
+   "election_date": "2026-12-13",
+   "election_type": "SEP",
+   "first_name": "Joseph",
+   "last_name": "Brown",
+   "mbi": "SYNF5F9868",
+   "part_a_eff": "2004-11-01",
+   "part_b_eff": "2004-11-01",
+   "pcp_name": "Dr. Chris Dyole",
+   "phone": "512-555-2435",
+   "plan_id": "SYN-H0001-001",
+   "plan_name": "Sunrise Care HMO",
+   "requested_effective_date": "2027-01-01",
+   "sep_reason": "PLAN_CONTRACT_ENDED",
+   "sex": "M",
+   "signature": "Y",
+   "state": "TX",
+   "zip": "77003"
+  },
+  "flags": [],
+  "intake_failures": 0,
+  "last_code": "REJ-PCP",
+  "last_message": "Primary care provider is not in the plan network",
+  "letters": [],
+  "original_fields": {
+   "address": "243 Maple Ave",
+   "city": "Houston",
+   "county": "Harris",
+   "dob": "1939-11-11",
+   "election_date": "2026-12-13",
+   "election_type": "SEP",
+   "first_name": "Joseph",
+   "last_name": "Brown",
+   "mbi": "SYNF5F9868",
+   "part_a_eff": "2004-11-01",
+   "part_b_eff": "2004-11-01",
+   "pcp_name": "Dr. Chris Dyole",
+   "phone": "512-555-2435",
+   "plan_id": "SYN-H0001-001",
+   "plan_name": "Sunrise Care HMO",
+   "requested_effective_date": "2027-01-01",
+   "sep_reason": "PLAN_CONTRACT_ENDED",
+   "sex": "M",
+   "signature": "Y",
+   "state": "TX",
+   "zip": "77003"
+  },
+  "payload": {
+   "attachments": {
+    "address_proof": "243 Maple Ave Houston TX 77003",
+    "card_text": "BROWN JOSEPH / DOB 1939-11-11 / SEX M / MBI SYNF5F9868 / PART A 2004-11-01 / PART B 2004-11-01"
+   },
+   "form": {
+    "address": "243 Maple Ave",
+    "city": "Houston",
+    "county": "Harris",
+    "dob": "1939-11-11",
+    "election_date": "2026-12-13",
+    "election_type": "SEP",
+    "first_name": "Joseph",
+    "last_name": "Brown",
+    "mbi": "SYNF5F9868",
+    "part_a_eff": "2004-11-01",
+    "part_b_eff": "2004-11-01",
+    "pcp_name": "Dr. Chris Dyole",
+    "phone": "512-555-2435",
+    "plan_id": "SYN-H0001-001",
+    "plan_name": "Sunrise Care HMO",
+    "requested_effective_date": "2027-01-01",
+    "sep_reason": "PLAN_CONTRACT_ENDED",
+    "sex": "M",
+    "signature": "Y",
+    "state": "TX",
+    "zip": "77003"
+   },
+   "notes": "My regular doctor is Dr. Chris Doyle at the clinic."
+  },
+  "received_date": "2026-12-13",
+  "rfi_deadline": null,
+  "source_text": "first_name: Joseph\nlast_name: Brown\ndob: 1939-11-11\nsex: M\nmbi: SYNF5F9868\npart_a_eff: 2004-11-01\npart_b_eff: 2004-11-01\naddress: 243 Maple Ave\ncity: Houston\nstate: TX\nzip: 77003\ncounty: Harris\nphone: 512-555-2435\nplan_name: Sunrise Care HMO\nplan_id: SYN-H0001-001\npcp_name: Dr. Chris Dyole\nelection_type: SEP\nsep_reason: PLAN_CONTRACT_ENDED\nelection_date: 2026-12-13\nrequested_effective_date: 2027-01-01\nsignature: Y\nNotes: My regular doctor is Dr. Chris Doyle at the clinic.\nAttachment A (Medicare card copy): BROWN JOSEPH / DOB 1939-11-11 / SEX M / MBI SYNF5F9868 / PART A 2004-11-01 / PART B 2004-11-01\nAttachment B (proof of address): 243 Maple Ave Houston TX 77003",
+  "state": "IN_BASKET"
+ },
+ "APP-20261213-028": {
+  "attempts": 0,
+  "basket_reason": "REJ-PLAN",
+  "case_id": "APP-20261213-028",
+  "changes": [],
+  "channel": "paper",
+  "cms_history": [
+   {
+    "code": "REJ-PLAN",
+    "date": "2026-12-13",
+    "message": "Plan ID is not offered"
+   }
+  ],
+  "disposition_date": null,
+  "fields": {
+   "address": "183 Oak St",
+   "city": "Chicago",
+   "county": "Cook",
+   "dob": "1934-10-08",
+   "election_date": "2026-12-13",
+   "election_type": "SEP",
+   "first_name": "HELEN",
+   "last_name": "SMITH",
+   "mbi": "SYNTS8DVUF",
+   "part_a_eff": "1999-10-01",
+   "part_b_eff": "1999-10-01",
+   "pcp_name": "Dr. Tom Becker",
+   "phone": "305-555-8726",
+   "plan_id": "SYN-H0002-00X",
+   "plan_name": "Lakeshore Prime HMO",
+   "requested_effective_date": "2027-01-01",
+   "sep_reason": "PLAN_CONTRACT_ENDED",
+   "sex": "F",
+   "signature": "Y",
+   "state": "IL",
+   "zip": "60603"
+  },
+  "flags": [],
+  "intake_failures": 0,
+  "last_code": "REJ-PLAN",
+  "last_message": "Plan ID is not offered",
+  "letters": [],
+  "original_fields": {
+   "address": "183 Oak St",
+   "city": "Chicago",
+   "county": "Cook",
+   "dob": "1934-10-08",
+   "election_date": "2026-12-13",
+   "election_type": "SEP",
+   "first_name": "HELEN",
+   "last_name": "SMITH",
+   "mbi": "SYNTS8DVUF",
+   "part_a_eff": "1999-10-01",
+   "part_b_eff": "1999-10-01",
+   "pcp_name": "Dr. Tom Becker",
+   "phone": "305-555-8726",
+   "plan_id": "SYN-H0002-00X",
+   "plan_name": "Lakeshore Prime HMO",
+   "requested_effective_date": "2027-01-01",
+   "sep_reason": "PLAN_CONTRACT_ENDED",
+   "sex": "F",
+   "signature": "Y",
+   "state": "IL",
+   "zip": "60603"
+  },
+  "received_date": "2026-12-13",
+  "rfi_deadline": null,
+  "source_text": "MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)\nReceived: 2026-12-13\nName: SMITH, HELEN\nDOB: 1934-10-08   Sex: F\nMedicare No: SYNTS8DVUF\nPart A effective: 1999-10-01   Part B effective: 1999-10-01\nAddress: 183 Oak St\nCity: Chicago   State: IL   ZIP: 60603   County: Cook\nPhone: 305-555-8726\nPlan selected: Lakeshore Prime HMO (SYN-H0002-00X)\nPCP: Dr. Tom Becker\nElection: SEP   Sep reason: PLAN_CONTRACT_ENDED   Signed: Yes\nRequested effective date: 2027-01-01\nNotes: -\nAttachment A (Medicare card copy): SMITH HELEN / DOB 1934-10-08 / SEX F / MBI SYNTS8DVUF / PART A 1999-10-01 / PART B 1999-10-01\nAttachment B (proof of address): 183 Oak St Chicago IL 60603",
+  "state": "IN_BASKET"
+ },
+ "APP-20261213-029": {
+  "attempts": 0,
+  "basket_reason": null,
+  "case_id": "APP-20261213-029",
+  "changes": [],
+  "channel": "paper",
+  "cms_history": [
+   {
+    "code": "ACC",
+    "date": "2026-12-13",
+    "message": "Accepted"
+   }
+  ],
+  "disposition_date": "2026-12-13",
+  "fields": {
+   "address": "195 Lakeview Dr",
+   "city": "Houston",
+   "county": "Harris",
+   "dob": "1962-02-20",
+   "election_date": "2026-12-13",
+   "election_type": "IEP",
+   "first_name": "NANCY",
+   "last_name": "JACKSON",
+   "mbi": "SYNWLRGHVF",
+   "part_a_eff": "2027-02-01",
+   "part_b_eff": "2027-02-01",
+   "pcp_name": "Dr. Chris Doyle",
+   "phone": "602-555-0980",
+   "plan_id": "SYN-H0001-001",
+   "plan_name": "Sunrise Care HMO",
+   "requested_effective_date": "2027-01-01",
+   "sep_reason": "",
+   "sex": "F",
+   "signature": "Y",
+   "state": "TX",
+   "zip": "77003"
+  },
+  "flags": [],
+  "intake_failures": 0,
+  "last_code": "ACC",
+  "last_message": "Accepted",
+  "letters": [
+   {
+    "date": "2026-12-13",
+    "file": "workspace/letters/APP-20261213-029_ACCEPT.txt",
+    "kind": "ACCEPT",
+    "sha": "819c6ee7142810b5f4ea919751c3ced86fd881bdd71510550a93d2b01946dfc9",
+    "source": "openai"
+   }
+  ],
+  "original_fields": {
+   "address": "195 Lakeview Dr",
+   "city": "Houston",
+   "county": "Harris",
+   "dob": "1962-02-20",
+   "election_date": "2026-12-13",
+   "election_type": "IEP",
+   "first_name": "NANCY",
+   "last_name": "JACKSON",
+   "mbi": "SYNWLRGHVF",
+   "part_a_eff": "2027-02-01",
+   "part_b_eff": "2027-02-01",
+   "pcp_name": "Dr. Chris Doyle",
+   "phone": "602-555-0980",
+   "plan_id": "SYN-H0001-001",
+   "plan_name": "Sunrise Care HMO",
+   "requested_effective_date": "2027-01-01",
+   "sep_reason": "",
+   "sex": "F",
+   "signature": "Y",
+   "state": "TX",
+   "zip": "77003"
+  },
+  "received_date": "2026-12-13",
+  "rfi_deadline": null,
+  "source_text": "MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)\nReceived: 2026-12-13\nName: JACKSON, NANCY\nDOB: 1962-02-20   Sex: F\nMedicare No: SYNWLRGHVF\nPart A effective: 2027-02-01   Part B effective: 2027-02-01\nAddress: 195 Lakeview Dr\nCity: Houston   State: TX   ZIP: 77003   County: Harris\nPhone: 602-555-0980\nPlan selected: Sunrise Care HMO (SYN-H0001-001)\nPCP: Dr. Chris Doyle\nElection: IEP   Sep reason: -   Signed: Yes\nRequested effective date: 2027-01-01\nNotes: Please send materials in large print.\nAttachment A (Medicare card copy): JACKSON NANCY / DOB 1962-02-20 / SEX F / MBI SYNWLRGHVF / PART A 2027-02-01 / PART B 2027-02-01\nAttachment B (proof of address): 195 Lakeview Dr Houston TX 77003",
+  "state": "ACCEPTED"
+ },
+ "APP-20261213-030": {
+  "attempts": 0,
+  "basket_reason": null,
+  "case_id": "APP-20261213-030",
+  "changes": [],
+  "channel": "paper",
+  "cms_history": [
+   {
+    "code": "ACC",
+    "date": "2026-12-13",
+    "message": "Accepted"
+   }
+  ],
+  "disposition_date": "2026-12-13",
+  "fields": {
+   "address": "628 Park Ave",
+   "city": "Austin",
+   "county": "Travis",
+   "dob": "1943-06-19",
+   "election_date": "2026-12-13",
+   "election_type": "SEP",
+   "first_name": "ROBERT",
+   "last_name": "MARTINEZ",
+   "mbi": "SYN4KNFF3B",
+   "part_a_eff": "2008-06-01",
+   "part_b_eff": "2008-06-01",
+   "pcp_name": "Dr. Alan Rao",
+   "phone": "713-555-0333",
+   "plan_id": "SYN-H0001-001",
+   "plan_name": "Sunrise Care HMO",
+   "requested_effective_date": "2027-01-01",
+   "sep_reason": "PLAN_CONTRACT_ENDED",
+   "sex": "F",
+   "signature": "Y",
+   "state": "TX",
+   "zip": "78702"
+  },
+  "flags": [],
+  "intake_failures": 0,
+  "last_code": "ACC",
+  "last_message": "Accepted",
+  "letters": [
+   {
+    "date": "2026-12-13",
+    "file": "workspace/letters/APP-20261213-030_ACCEPT.txt",
+    "kind": "ACCEPT",
+    "sha": "a3f378d431cb1ee2be954a659e29b90a5075d64917aafb0d6659b6158b2d7bb8",
+    "source": "openai"
+   }
+  ],
+  "original_fields": {
+   "address": "628 Park Ave",
+   "city": "Austin",
+   "county": "Travis",
+   "dob": "1943-06-19",
+   "election_date": "2026-12-13",
+   "election_type": "SEP",
+   "first_name": "ROBERT",
+   "last_name": "MARTINEZ",
+   "mbi": "SYN4KNFF3B",
+   "part_a_eff": "2008-06-01",
+   "part_b_eff": "2008-06-01",
+   "pcp_name": "Dr. Alan Rao",
+   "phone": "713-555-0333",
+   "plan_id": "SYN-H0001-001",
+   "plan_name": "Sunrise Care HMO",
+   "requested_effective_date": "2027-01-01",
+   "sep_reason": "PLAN_CONTRACT_ENDED",
+   "sex": "F",
+   "signature": "Y",
+   "state": "TX",
+   "zip": "78702"
+  },
+  "received_date": "2026-12-13",
+  "rfi_deadline": null,
+  "source_text": "MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)\nReceived: 2026-12-13\nName: MARTINEZ, ROBERT\nDOB: 1943-06-19   Sex: F\nMedicare No: SYN4KNFF3B\nPart A effective: 2008-06-01   Part B effective: 2008-06-01\nAddress: 628 Park Ave\nCity: Austin   State: TX   ZIP: 78702   County: Travis\nPhone: 713-555-0333\nPlan selected: Sunrise Care HMO (SYN-H0001-001)\nPCP: Dr. Alan Rao\nElection: SEP   Sep reason: PLAN_CONTRACT_ENDED   Signed: Yes\nRequested effective date: 2027-01-01\nNotes: -\nAttachment A (Medicare card copy): MARTINEZ ROBERT / DOB 1943-06-19 / SEX F / MBI SYN4KNFF3B / PART A 2008-06-01 / PART B 2008-06-01\nAttachment B (proof of address): 628 Park Ave Austin TX 78702",
   "state": "ACCEPTED"
  }
 }

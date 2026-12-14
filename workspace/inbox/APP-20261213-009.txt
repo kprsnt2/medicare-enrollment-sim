@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-13
+Name: JACKSON, BARBARA
+DOB: 1933-08-08   Sex: M
+Medicare No: SYN78NXHD7
+Part A effective: 1998-08-01   Part B effective: 1998-08-01
+Address: 368 Lakeview Dr
+City: Phoenix   State: AZ   ZIP: 85001   County: Maricopa
+Phone: 305-555-9759
+Plan selected: Palmetto Gold PPO (SYN-H0003-001)
+PCP: -
+Election: SEP   Sep reason: DUAL_ELIGIBLE   Signed: No
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): JACKSON BARBARA / DOB 1933-08-08 / SEX M / MBI SYN78NXHD7 / PART A 1998-08-01 / PART B 1998-08-01
+Attachment B (proof of address): 368 Lakeview Dr Phoenix AZ 85001

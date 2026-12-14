@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Betty",
+  "last_name": "Martinez",
+  "dob": "1933-05-02",
+  "sex": "M",
+  "mbi": "SYNUA57F4N",
+  "part_a_eff": "1998-05-01",
+  "part_b_eff": "1998-05-01",
+  "address": "158 Lakeview Dr",
+  "city": "Phoenix",
+  "state": "AZ",
+  "zip": "85002",
+  "county": "Maricopa",
+  "phone": "305-555-7608",
+  "plan_name": "Sunrise Choice PPO",
+  "plan_id": "SYN-H0001-002",
+  "pcp_name": "",
+  "election_type": "SEP",
+  "sep_reason": "DUAL_ELIGIBLE",
+  "election_date": "2026-12-13",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "Thank you for your help.",
+ "attachments": {
+  "card_text": "MARTINEZ BETTY / DOB 1933-05-02 / SEX M / MBI SYNUA57F4N / PART A 1998-05-01 / PART B 1998-05-01",
+  "address_proof": "158 Lakeview Dr Phoenix AZ 85002"
+ }
+}

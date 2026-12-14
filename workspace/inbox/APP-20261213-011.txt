@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-13
+Name: BROWN, THOMAS
+DOB: 1940-10-12   Sex: F
+Medicare No: SYN263PNLN
+Part A effective: 2005-10-01   Part B effective: 2005-10-01
+Address: 830 Maple Ave
+City: Phoenix   State: AZ   ZIP: 85003   County: Maricopa
+Phone: 305-555-8360
+Plan selected: Sunrise Choice PPO (SYN-H0001-002)
+PCP: -
+Election: SEP   Sep reason: DUAL_ELIGIBLE   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): BROWN THOMAS / DOB 1940-10-12 / SEX F / MBI SYN263PNLN / PART A 2005-10-01 / PART B 2005-10-01
+Attachment B (proof of address): 830 Maple Ave Phoenix AZ 85003

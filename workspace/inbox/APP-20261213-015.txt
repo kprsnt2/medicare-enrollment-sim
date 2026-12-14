@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-13
+Name: LOPEZ, SUSAN
+DOB: 1957-04-13   Sex: F
+Medicare No: SYN7W4GKE5
+Part A effective: 2022-04-01   Part B effective: 2022-04-01
+Address: 870 Hill St
+City: Phoenix   State: AZ   ZIP: 85003   County: Maricopa
+Phone: 312-555-5394
+Plan selected: Desert Bloom HMO (SYN-H0003-00X)
+PCP: Dr. Joel Park
+Election: SEP   Sep reason: LOST_EMPLOYER_COVERAGE   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): LOPEZ SUSAN / DOB 1957-04-13 / SEX F / MBI SYN7W4GKE5 / PART A 2022-04-01 / PART B 2022-04-01
+Attachment B (proof of address): 870 Hill St Phoenix AZ 85003

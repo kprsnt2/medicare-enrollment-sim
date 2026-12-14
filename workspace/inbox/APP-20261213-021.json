@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Mary",
+  "last_name": "Thomas",
+  "dob": "1931-01-24",
+  "sex": "F",
+  "mbi": "SYNLUVUL27",
+  "part_a_eff": "1996-01-01",
+  "part_b_eff": "1996-01-01",
+  "address": "798 Elm St",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "77003",
+  "county": "Miami-Dade",
+  "phone": "312-555-2050",
+  "plan_name": "Palmetto Gold PPO",
+  "plan_id": "SYN-H0003-001",
+  "pcp_name": "",
+  "election_type": "SEP",
+  "sep_reason": "LOST_EMPLOYER_COVERAGE",
+  "election_date": "2026-12-13",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "I prefer morning phone calls.",
+ "attachments": {
+  "card_text": "THOMAS MARY / DOB 1931-01-24 / SEX F / MBI SYNLUVUL27 / PART A 1996-01-01 / PART B 1996-01-01",
+  "address_proof": "798 Elm St Miami FL 33101"
+ }
+}

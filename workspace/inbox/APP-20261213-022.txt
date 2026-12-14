@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-13
+Name: THOMAS, NANCY
+DOB: 1946-06-12   Sex: F
+Medicare No: SYNP3TVXVY
+Part A effective: 2011-06-01   Part B effective: 2011-06-01
+Address: 960 Maple Ave
+City: Houston   State: TX   ZIP: 77002   County: Harris
+Phone: 602-555-0562
+Plan selected: Sunrise Choice PPO (SYN-H0001-002)
+PCP: -
+Election: SEP   Sep reason: DUAL_ELIGIBLE   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): THOMAS NANCY / DOB 1946-06-12 / SEX F / MBI SYNP3TVXVY / PART A 2011-06-01 / PART B 2011-06-01
+Attachment B (proof of address): 960 Maple Ave Houston TX 77002

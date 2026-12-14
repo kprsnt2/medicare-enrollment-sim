@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Helen",
+  "last_name": "Davis",
+  "dob": "1952-11-23",
+  "sex": "M",
+  "mbi": "SYN5YYJX55",
+  "part_a_eff": "2017-11-01",
+  "part_b_eff": "2017-11-01",
+  "address": "299 Park Ave",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "33103",
+  "county": "Miami-Dade",
+  "phone": "305-555-3732",
+  "plan_name": "Palmetto Gold PPO",
+  "plan_id": "SYN-H0003-001",
+  "pcp_name": "",
+  "election_type": "SEP",
+  "sep_reason": "PLAN_CONTRACT_ENDED",
+  "election_date": "2026-12-13",
+  "requested_effective_date": "2027-01-01",
+  "signature": "N"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "DAVIS HELEN / DOB 1952-11-23 / SEX M / MBI SYN5YYJX55 / PART A 2017-11-01 / PART B 2017-11-01",
+  "address_proof": "299 Park Ave Miami FL 33103"
+ }
+}

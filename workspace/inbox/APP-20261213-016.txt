@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-13
+Name: LOPEZ, NANCY
+DOB: 1956-10-11   Sex: M
+Medicare No: SYNCWT9626
+Part A effective: 2021-10-01   Part B effective: 2022-10-01
+Address: 92 Lakeview Dr
+City: Miami   State: FL   ZIP: 33103   County: Miami-Dade
+Phone: 602-555-9123
+Plan selected: Palmetto Gold PPO (SYN-H0003-001)
+PCP: -
+Election: SEP   Sep reason: LOST_EMPLOYER_COVERAGE   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): LOPEZ NANCY / DOB 1956-10-11 / SEX M / MBI SYNCWT9626 / PART A 2021-10-01 / PART B 2022-10-01
+Attachment B (proof of address): 92 Lakeview Dr Miami FL 33103

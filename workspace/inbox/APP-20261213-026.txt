@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-13
+Name: LOPEZ, BARBARA
+DOB: 1942-09-23   Sex: M
+Medicare No: SYNZQ9LZFQ
+Part A effective: 2007-09-01   Part B effective: 2007-09-01
+Address: 480 Lakeview Dr
+City: Austin   State: TX   ZIP: 78702   County: Travis
+Phone: 512-555-6143
+Plan selected: Sunrise Choice PPO (SYN-H0001-00X)
+PCP: -
+Election: SEP   Sep reason: MOVED_TO_NEW_SERVICE_AREA   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): LOPEZ BARBARA / DOB 1942-09-23 / SEX M / MBI SYNZQ9LZFQ / PART A 2007-09-01 / PART B 2007-09-01
+Attachment B (proof of address): 480 Lakeview Dr Austin TX 78702
