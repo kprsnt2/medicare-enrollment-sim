@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-14
+Name: WILSON, JOHN
+DOB: 1935-09-28   Sex: M
+Medicare No: SYNKAYZESE
+Part A effective: 2000-09-01   Part B effective: 2000-09-01
+Address: 323 Lakeview Dr
+City: Austin   State: TX   ZIP: 7B70Z   County: Travis
+Phone: 312-555-7024
+Plan selected: Sunrise Choice PPO (SYN-H0001-002)
+PCP: -
+Election: SEP   Sep reason: MOVED_TO_NEW_SERVICE_AREA   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): WILSON JOHN / DOB 1935-09-28 / SEX M / MBI SYNKAYZE5E / PART A 2000-09-01 / PART B 2000-09-01
+Attachment B (proof of address): 323 Lakeview Dr Austin TX 78702

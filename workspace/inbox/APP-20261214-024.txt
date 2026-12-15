@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-14
+Name: JOHNSON, ROBERT
+DOB: 1957-03-28   Sex: F
+Medicare No: SYNZRZU5CH
+Part A effective: 2022-03-01   Part B effective: 2022-03-01
+Address: 111 Hill St
+City: Chicago   State: IL   ZIP: 60601   County: Cook
+Phone: 602-555-7798
+Plan selected: Lakeshore Prime HMO (SYN-H0002-001)
+PCP: Dr. Laura Weiss
+Election: SEP   Sep reason: LOST_EMPLOYER_COVERAGE   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): JOHNSON ROBERT / DOB 1957-03-28 / SEX F / MBI SYNZRZU5CH / PART A 2022-03-01 / PART B 2022-03-01
+Attachment B (proof of address): 111 Hill St Chicago IL 60601

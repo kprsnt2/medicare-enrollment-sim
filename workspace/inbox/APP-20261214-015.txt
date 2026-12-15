@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-14
+Name: WILLIAMS, DAVID
+DOB: 1947-06-25   Sex: M
+Medicare No: SYNTKAGACV
+Part A effective: 2012-06-01   Part B effective: 2012-06-01
+Address: 484 Pine Rd
+City: Phoenix   State: AZ   ZIP: 60601   County: Maricopa
+Phone: 312-555-7912
+Plan selected: Palmetto Gold PPO (SYN-H0003-001)
+PCP: -
+Election: SEP   Sep reason: DUAL_ELIGIBLE   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): WILLIAMS DAVID / DOB 1947-06-25 / SEX M / MBI SYNTKAGACV / PART A 2012-06-01 / PART B 2012-06-01
+Attachment B (proof of address): 484 Pine Rd Phoenix AZ 85001

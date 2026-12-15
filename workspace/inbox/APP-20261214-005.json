@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Patricia",
+  "last_name": "Smith",
+  "dob": "1945-08-09",
+  "sex": "M",
+  "mbi": "SYNUFWKKKP",
+  "part_a_eff": "2010-08-01",
+  "part_b_eff": "2010-08-01",
+  "address": "164 Pine Rd",
+  "city": "Chicago",
+  "state": "IL",
+  "zip": "60603",
+  "county": "Cook",
+  "phone": "512-555-0871",
+  "plan_name": "Lakeshore Prime HMO",
+  "plan_id": "SYN-H0002-001",
+  "pcp_name": "Dr. Tom Bekcer",
+  "election_type": "SEP",
+  "sep_reason": "LOST_EMPLOYER_COVERAGE",
+  "election_date": "2026-12-14",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "SMITH PATRICIA / DOB 1945-08-09 / SEX M / MBI SYNUFWKKKP / PART A 2010-08-01 / PART B 2010-08-01",
+  "address_proof": "164 Pine Rd Chicago IL 60603"
+ }
+}

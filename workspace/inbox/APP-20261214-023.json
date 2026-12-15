@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "William",
+  "last_name": "Lee",
+  "dob": "1954-02-19",
+  "sex": "F",
+  "mbi": "SYNUJHWX85",
+  "part_a_eff": "2019-02-01",
+  "part_b_eff": "2019-02-01",
+  "address": "393 Maple Ave",
+  "city": "Chicago",
+  "state": "IL",
+  "zip": "60602",
+  "county": "Cook",
+  "phone": "305-555-4810",
+  "plan_name": "Lakeshore Prime HMO",
+  "plan_id": "SYN-H0002-001",
+  "pcp_name": "Dr. Tom Becker",
+  "election_type": "SEP",
+  "sep_reason": "LOST_EMPLOYER_COVERAGE",
+  "election_date": "2026-12-14",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "I prefer morning phone calls.",
+ "attachments": {
+  "card_text": "LEE WILLIAM / DOB 1954-02-19 / SEX F / MBI SYNUJHWX85 / PART A 2019-02-01 / PART B 2019-02-01",
+  "address_proof": "393 Maple Ave Chicago IL 60602"
+ }
+}

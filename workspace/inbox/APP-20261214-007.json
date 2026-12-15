@@ -1,0 +1,27 @@
+{
+ "form": {
+  "first_name": "Dorothy",
+  "last_name": "Wilson",
+  "dob": "1952-07-03",
+  "sex": "F",
+  "mbi": "SYNJ6B9E5B",
+  "part_a_eff": "2017-07-01",
+  "part_b_eff": "2018-07-01",
+  "address": "81 Oak St",
+  "city": "Phoenix",
+  "state": "AZ",
+  "zip": "85002",
+  "county": "Maricopa",
+  "phone": "713-555-8302",
+  "plan_name": "Desert Bloom HMO",
+  "plan_id": "SYN-H0003-002",
+  "pcp_name": "Dr. Hana Kim",
+  "election_type": "SEP",
+  "sep_reason": "DUAL_ELIGIBLE",
+  "election_date": "2026-12-14",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {}
+}

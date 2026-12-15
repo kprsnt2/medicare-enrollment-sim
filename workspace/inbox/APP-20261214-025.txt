@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-14
+Name: LOPEZ, BARBARA
+DOB: 1962-02-22   Sex: M
+Medicare No: SYNYKU4GCL
+Part A effective: 2027-02-01   Part B effective: 2027-02-01
+Address: 266 Cedar Ln
+City: Houston   State: TX   ZIP: 77003   County: Harris
+Phone: 713-555-5376
+Plan selected: Sunrise Choice PPO (SYN-H0001-002)
+PCP: -
+Election: IEP   Sep reason: -   Signed: No
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): LOPEZ BARBARA / DOB 1962-02-22 / SEX M / MBI SYNYKU4GCL / PART A 2027-02-01 / PART B 2027-02-01
+Attachment B (proof of address): 266 Cedar Ln Houston TX 77003
