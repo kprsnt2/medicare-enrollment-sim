@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-15
+Name: THOMAS, JOHN
+DOB: 1952-07-03   Sex: M
+Medicare No: SYNYN2VAZV
+Part A effective: 2017-07-01   Part B effective: 2017-07-01
+Address: 393 Maple Ave
+City: Phoenix   State: AZ   ZIP: 85001   County: Maricopa
+Phone: 602-555-0052
+Plan selected: Desert Bloom HMO (SYN-H0003-002)
+PCP: Dr. Hana Kim
+Election: AEP   Sep reason: -   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: My employer coverage ended last month.
+Attachment A (Medicare card copy): THOMAS JOHN / DOB 1952-07-03 / SEX M / MBI SYNYN2VAZV / PART A 2017-07-01 / PART B 2017-07-01
+Attachment B (proof of address): 393 Maple Ave Phoenix AZ 85001

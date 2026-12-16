@@ -1,0 +1,15 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-15
+Name: ANDERSON, MICHAEL
+DOB: 1955-03-08   Sex: F
+Medicare No: SYN4RNDS5T
+Part A effective: 2020-03-01   Part B effective: 2020-03-01
+Address: 771 Hill St
+City: Chicago   State: IL   ZIP: 60602   County: Cook
+Phone: 602-555-1231
+Plan selected: Lakeshore Prime HMO (SYN-H0002-001)
+PCP: Dr. Priya Nair
+Election: SEP   Sep reason: LOST_EMPLOYER_COVERAGE   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: I prefer morning phone calls.
+Attachment A (Medicare card copy): ANDERSON MICHAEL / DOB 1955-03-08 / SEX F / MBI SYN4RNDS5T / PART A 2020-03-01 / PART B 2020-03-01

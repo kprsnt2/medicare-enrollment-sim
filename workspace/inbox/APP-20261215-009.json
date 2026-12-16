@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "William",
+  "last_name": "Taylor",
+  "dob": "1946-01-28",
+  "sex": "M",
+  "mbi": "SYNXBVNU8J",
+  "part_a_eff": "2011-01-01",
+  "part_b_eff": "2011-01-01",
+  "address": "254 Oak St",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77001",
+  "county": "Harris",
+  "phone": "305-555-2597",
+  "plan_name": "Sunrise Care HMO",
+  "plan_id": "SYN-H0001-001",
+  "pcp_name": "Dr. Alan Roa",
+  "election_type": "SEP",
+  "sep_reason": "LOST_EMPLOYER_COVERAGE",
+  "election_date": "2026-12-15",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "My regular doctor is Dr. Alan Rao at the clinic.",
+ "attachments": {
+  "card_text": "TAYLOR WILLIAM / DOB 1946-01-28 / SEX M / MBI SYNXBVNU8J / PART A 2011-01-01 / PART B 2011-01-01",
+  "address_proof": "254 Oak St Houston TX 77001"
+ }
+}

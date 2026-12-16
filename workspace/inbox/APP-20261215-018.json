@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Betty",
+  "last_name": "Smith",
+  "dob": "1949-01-09",
+  "sex": "F",
+  "mbi": "SYNFTZ4JK2",
+  "part_a_eff": "2014-01-01",
+  "part_b_eff": "2014-01-01",
+  "address": "152 Elm St",
+  "city": "Austin",
+  "state": "TX",
+  "zip": "78703",
+  "county": "Travis",
+  "phone": "512-555-2523",
+  "plan_name": "Sunrise Care HMO",
+  "plan_id": "SYN-H0001-001",
+  "pcp_name": "Dr. Chris Doyle",
+  "election_type": "SEP",
+  "sep_reason": "DUAL_ELIGIBLE",
+  "election_date": "2026-12-15",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "Thank you for your help.",
+ "attachments": {
+  "card_text": "SMITH BETTY / DOB 1949-01-09 / SEX F / MBI SYNFTZ4JK2 / PART A 2014-01-01 / PART B 2014-01-01",
+  "address_proof": "152 Elm St Austin TX 78703"
+ }
+}

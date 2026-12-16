@@ -1,0 +1,27 @@
+{
+ "form": {
+  "first_name": "Nancy",
+  "last_name": "Moore",
+  "dob": "1934-06-18",
+  "sex": "F",
+  "mbi": "SYNJ98U69X",
+  "part_a_eff": "1999-06-01",
+  "part_b_eff": "1999-06-01",
+  "address": "727 Park Ave",
+  "city": "Chicago",
+  "state": "IL",
+  "zip": "60602",
+  "county": "Cook",
+  "phone": "312-555-6130",
+  "plan_name": "Desert Bloom HMO",
+  "plan_id": "SYN-H0003-002",
+  "pcp_name": "Dr. Sam Ortiz",
+  "election_type": "SEP",
+  "sep_reason": "PLAN_CONTRACT_ENDED",
+  "election_date": "2026-12-15",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "Please send materials in large print.",
+ "attachments": {}
+}

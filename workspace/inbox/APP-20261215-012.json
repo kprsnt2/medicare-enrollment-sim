@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Joseph",
+  "last_name": "Wilson",
+  "dob": "1946-11-07",
+  "sex": "F",
+  "mbi": "SYNCEBEN26",
+  "part_a_eff": "2011-11-01",
+  "part_b_eff": "2011-11-01",
+  "address": "67 Oak St",
+  "city": "Phoenix",
+  "state": "AZ",
+  "zip": "85003",
+  "county": "Maricopa",
+  "phone": "305-555-2939",
+  "plan_name": "Desert Bloom HMO",
+  "plan_id": "SYN-H0003-002",
+  "pcp_name": "Dr. Joel Park",
+  "election_type": "SEP",
+  "sep_reason": "PLAN_CONTRACT_ENDED",
+  "election_date": "2026-12-15",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "WILSON JOSEPH / DOB 1946-11-07 / SEX F / MBI SYNCEBEN26 / PART A 2011-11-01 / PART B 2011-11-01",
+  "address_proof": "67 Oak St Phoenix AZ 85003"
+ }
+}

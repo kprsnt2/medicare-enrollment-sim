@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "James",
+  "last_name": "Miller",
+  "dob": "1955-07-02",
+  "sex": "F",
+  "mbi": "SYN4LTNAB8",
+  "part_a_eff": "2020-07-01",
+  "part_b_eff": "2020-07-01",
+  "address": "245 Oak St",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77003",
+  "county": "Harris",
+  "phone": "602-555-0822",
+  "plan_name": "Sunrise Care HMO",
+  "plan_id": "SYN-H0001-001",
+  "pcp_name": "Dr. Alan Rao",
+  "election_type": "SEP",
+  "sep_reason": "DUAL_ELIGIBLE",
+  "election_date": "2026-12-15",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "I prefer morning phone calls.",
+ "attachments": {
+  "card_text": "MILLER JAMES / DOB 1955-07-02 / SEX F / MBI SYN4LTNAB8 / PART A 2020-07-01 / PART B 2020-07-01",
+  "address_proof": "245 Oak St Houston TX 77003"
+ }
+}

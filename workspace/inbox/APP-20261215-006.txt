@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-15
+Name: MLILER, BARBARA
+DOB: 1939-03-24   Sex: M
+Medicare No: SYNMX4AS9T
+Part A effective: 2004-03-01   Part B effective: 2004-03-01
+Address: 63 Elm St
+City: Austin   State: TX   ZIP: 78703   County: Travis
+Phone: 305-555-4320
+Plan selected: Sunrise Choice PPO (SYN-H0001-002)
+PCP: -
+Election: SEP   Sep reason: MOVED_TO_NEW_SERVICE_AREA   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: Please send materials in large print.
+Attachment A (Medicare card copy): MLILER BARBARA / DOB 1939-03-24 / SEX M / MBI SYNMX4AS9T / PART A 2004-03-01 / PART B 2004-03-01
+Attachment B (proof of address): 63 Elm St Austin TX 78703

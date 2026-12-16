@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-15
+Name: WILLIAMS, MICHAEL
+DOB: 1940-06-07   Sex: M
+Medicare No: SYN3SCZTSE
+Part A effective: 2005-06-01   Part B effective: 2005-06-01
+Address: 958 Elm St
+City: Austin   State: TX   ZIP: 78703   County: Travis
+Phone: 602-555-2889
+Plan selected: Sunrise Care HMO (SYN-H0001-001)
+PCP: Dr. Maya Ieyr
+Election: SEP   Sep reason: MOVED_TO_NEW_SERVICE_AREA   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): WILLIAMS MICHAEL / DOB 1940-06-07 / SEX M / MBI SYN3SCZTSE / PART A 2005-06-01 / PART B 2005-06-01
+Attachment B (proof of address): 958 Elm St Austin TX 78703

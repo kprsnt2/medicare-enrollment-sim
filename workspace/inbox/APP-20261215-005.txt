@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-15
+Name: MILLER, RICHARD
+DOB: 1947-01-03   Sex: F
+Medicare No: SYNW2NXZKJ
+Part A effective: 2012-01-01   Part B effective: 2012-01-01
+Address: 835 Hill St
+City: Chicago   State: IL   ZIP: 60602   County: Cook
+Phone: 305-555-8189
+Plan selected: Lakeshore Prime HMO (SYN-H0002-001)
+PCP: Dr. Tom Becker
+Election: SEP   Sep reason: PLAN_CONTRACT_ENDED   Signed: No
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): MILLER RICHARD / DOB 1947-01-03 / SEX F / MBI SYNW2NXZKJ / PART A 2012-01-01 / PART B 2012-01-01
+Attachment B (proof of address): 835 Hill St Chicago IL 60602
