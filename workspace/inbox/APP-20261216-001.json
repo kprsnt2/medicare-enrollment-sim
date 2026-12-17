@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Nancy",
+  "last_name": "Brown",
+  "dob": "1951-01-14",
+  "sex": "F",
+  "mbi": "SYNFEXF478",
+  "part_a_eff": "2016-01-01",
+  "part_b_eff": "2016-01-01",
+  "address": "103 Pine Rd",
+  "city": "Phoenix",
+  "state": "AZ",
+  "zip": "85003",
+  "county": "Maricopa",
+  "phone": "713-555-6503",
+  "plan_name": "Palmetto Gold PPO",
+  "plan_id": "SYN-H0003-001",
+  "pcp_name": "",
+  "election_type": "AEP",
+  "sep_reason": "",
+  "election_date": "2026-12-16",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "I moved to this county last month.",
+ "attachments": {
+  "card_text": "BROWN NANCY / DOB 1951-01-14 / SEX F / MBI SYNFEXF478 / PART A 2016-01-01 / PART B 2016-01-01",
+  "address_proof": "103 Pine Rd Phoenix AZ 85003"
+ }
+}

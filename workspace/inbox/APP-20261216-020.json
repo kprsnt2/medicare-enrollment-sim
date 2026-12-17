@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "David",
+  "last_name": "Garcia",
+  "dob": "1946-06-02",
+  "sex": "M",
+  "mbi": "SYNN22HQNN",
+  "part_a_eff": "2011-06-01",
+  "part_b_eff": "2011-06-01",
+  "address": "165 Maple Ave",
+  "city": "Austin",
+  "state": "TX",
+  "zip": "78701",
+  "county": "Travis",
+  "phone": "602-555-2767",
+  "plan_name": "Sunrise Choice PPO",
+  "plan_id": "SYN-H0001-00X",
+  "pcp_name": "",
+  "election_type": "SEP",
+  "sep_reason": "MOVED_TO_NEW_SERVICE_AREA",
+  "election_date": "2026-12-16",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "GARCIA DAVID / DOB 1946-06-02 / SEX M / MBI SYNN22HQNN / PART A 2011-06-01 / PART B 2011-06-01",
+  "address_proof": "165 Maple Ave Austin TX 78701"
+ }
+}

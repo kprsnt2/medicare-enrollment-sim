@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Dorothy",
+  "last_name": "Johnson",
+  "dob": "1954-06-19",
+  "sex": "M",
+  "mbi": "SYNLAM6PQM",
+  "part_a_eff": "2019-06-01",
+  "part_b_eff": "2019-06-01",
+  "address": "208 Pine Rd",
+  "city": "Phoenix",
+  "state": "AZ",
+  "zip": "85003",
+  "county": "Maricopa",
+  "phone": "602-555-8324",
+  "plan_name": "Desert Bloom HMO",
+  "plan_id": "SYN-H0003-002",
+  "pcp_name": "Dr. Hana Kim",
+  "election_type": "SEP",
+  "sep_reason": "MOVED_TO_NEW_SERVICE_AREA",
+  "election_date": "2026-12-16",
+  "requested_effective_date": "2026-12-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "JOHNSON DOROTHY / DOB 1954-06-19 / SEX M / MBI SYNLAM6PQM / PART A 2019-06-01 / PART B 2019-06-01",
+  "address_proof": "208 Pine Rd Phoenix AZ 85003"
+ }
+}

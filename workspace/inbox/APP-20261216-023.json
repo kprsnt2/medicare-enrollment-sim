@@ -1,0 +1,29 @@
+{
+ "form": {
+  "first_name": "David",
+  "last_name": "Jackson",
+  "dob": "1956-11-05",
+  "sex": "M",
+  "mbi": "SYNJC5FJAF",
+  "part_a_eff": "2021-11-01",
+  "part_b_eff": "2021-11-01",
+  "address": "365 Elm St",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "33103",
+  "county": "Miami-Dade",
+  "phone": "305-555-3362",
+  "plan_name": "Palmetto Gold PPO",
+  "plan_id": "SYN-H0003-00X",
+  "pcp_name": "",
+  "election_type": "SEP",
+  "sep_reason": "DUAL_ELIGIBLE",
+  "election_date": "2026-12-16",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "JACKSON DAVID / DOB 1956-11-05 / SEX M / MBI SYNJC5FJAF / PART A 2021-11-01 / PART B 2021-11-01"
+ }
+}

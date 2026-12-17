@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-16
+Name: HERNANDEZ, WILLIAM
+DOB: 1934-03-16   Sex: M
+Medicare No: SYN3QTM69A
+Part A effective: 1999-03-01   Part B effective: 2000-03-01
+Address: 766 Oak St
+City: Houston   State: TX   ZIP: 77001   County: Harris
+Phone: 305-555-0372
+Plan selected: Sunrise Choice PPO (SYN-H0001-002)
+PCP: -
+Election: SEP   Sep reason: DUAL_ELIGIBLE   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): HERNANDEZ WILLIAM / DOB 1934-03-16 / SEX M / MBI SYN3QTM69A / PART A 1999-03-01 / PART B 2000-03-01
+Attachment B (proof of address): 766 Oak St Houston TX 77001

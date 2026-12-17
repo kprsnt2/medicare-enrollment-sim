@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "James",
+  "last_name": "Garcia",
+  "dob": "1935-12-01",
+  "sex": "M",
+  "mbi": "SYNV2KFPPJ",
+  "part_a_eff": "2000-12-01",
+  "part_b_eff": "2000-12-01",
+  "address": "650 Oak St",
+  "city": "Austin",
+  "state": "TX",
+  "zip": "78702",
+  "county": "Travis",
+  "phone": "305-555-0824",
+  "plan_name": "Sunrise Choice PPO",
+  "plan_id": "SYN-H0001-002",
+  "pcp_name": "",
+  "election_type": "SEP",
+  "sep_reason": "PLAN_CONTRACT_ENDED",
+  "election_date": "2026-12-16",
+  "requested_effective_date": "2027-01-01",
+  "signature": "N"
+ },
+ "notes": "Please send materials in large print.",
+ "attachments": {
+  "card_text": "GARCIA JAMES / DOB 1935-12-01 / SEX M / MBI SYNV2KFPPJ / PART A 2000-12-01 / PART B 2000-12-01",
+  "address_proof": "650 Oak St Austin TX 78702"
+ }
+}

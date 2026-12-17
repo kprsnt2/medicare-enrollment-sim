@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Charles",
+  "last_name": "iWlliams",
+  "dob": "1936-09-20",
+  "sex": "M",
+  "mbi": "SYN55ARCSF",
+  "part_a_eff": "2001-09-01",
+  "part_b_eff": "2001-09-01",
+  "address": "927 Lakeview Dr",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77001",
+  "county": "Harris",
+  "phone": "512-555-7814",
+  "plan_name": "Sunrise Choice PPO",
+  "plan_id": "SYN-H0001-002",
+  "pcp_name": "",
+  "election_type": "SEP",
+  "sep_reason": "PLAN_CONTRACT_ENDED",
+  "election_date": "2026-12-16",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "IWLLIAMS CHARLES / DOB 1936-09-20 / SEX M / MBI SYN55ARCSF / PART A 2001-09-01 / PART B 2001-09-01",
+  "address_proof": "927 Lakeview Dr Houston TX 77001"
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Linda",
+  "last_name": "Lee",
+  "dob": "1936-02-12",
+  "sex": "F",
+  "mbi": "SYNCERGFQW",
+  "part_a_eff": "2001-02-01",
+  "part_b_eff": "2001-02-01",
+  "address": "90 Elm St",
+  "city": "Austin",
+  "state": "TX",
+  "zip": "78703",
+  "county": "Travis",
+  "phone": "512-555-7327",
+  "plan_name": "Sunrise Choice PPO",
+  "plan_id": "SYN-H0001-00X",
+  "pcp_name": "",
+  "election_type": "SEP",
+  "sep_reason": "MOVED_TO_NEW_SERVICE_AREA",
+  "election_date": "2026-12-16",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "LEE LINDA / DOB 1936-02-12 / SEX F / MBI SYNCERGFQW / PART A 2001-02-01 / PART B 2001-02-01",
+  "address_proof": "90 Elm St Austin TX 78703"
+ }
+}

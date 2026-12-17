@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-16
+Name: TAYLOR, MARY
+DOB: 1941-03-19   Sex: M
+Medicare No: SYNMDEC4FG
+Part A effective: 2006-03-01   Part B effective: 2006-03-01
+Address: 472 Oak St
+City: Phoenix   State: AZ   ZIP: 85002   County: Maricopa
+Phone: 305-555-8917
+Plan selected: Desert Bloom HMO (SYN-H0003-002)
+PCP: Dr. Joel Park
+Election: SEP   Sep reason: MOVED_TO_NEW_SERVICE_AREA   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): TAYLOR MARY / DOB 1941-03-19 / SEX M / MBI SYNMDEC4FG / PART A 2006-03-01 / PART B 2006-03-01
+Attachment B (proof of address): 472 Oak St Phoenix AZ 85002
