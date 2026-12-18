@@ -1,0 +1,162 @@
+{
+ "audit_s1": 0,
+ "audit_s2": 0,
+ "basket_at_resolve_start": 15,
+ "compliance": {
+  "LETTER_ALTERED_OR_MISSING": 78,
+  "OPEN_OVER_TAT": 244,
+  "TAT_AT_RISK": 17
+ },
+ "evaluation": {
+  "by_defect": {
+   "clean": {
+    "correct": 596,
+    "open": 0,
+    "terminal": 596
+   },
+   "demo_mismatch": {
+    "correct": 27,
+    "open": 139,
+    "terminal": 36
+   },
+   "duplicate": {
+    "correct": 91,
+    "open": 0,
+    "terminal": 91
+   },
+   "election_invalid": {
+    "correct": 83,
+    "open": 0,
+    "terminal": 98
+   },
+   "elig_date": {
+    "correct": 111,
+    "open": 75,
+    "terminal": 115
+   },
+   "mbi_typo": {
+    "correct": 3,
+    "open": 54,
+    "terminal": 25
+   },
+   "missing_signature": {
+    "correct": 81,
+    "open": 9,
+    "terminal": 81
+   },
+   "ocr_noise": {
+    "correct": 55,
+    "open": 0,
+    "terminal": 55
+   },
+   "out_of_area": {
+    "correct": 95,
+    "open": 3,
+    "terminal": 99
+   },
+   "pcp_mismatch": {
+    "correct": 57,
+    "open": 36,
+    "terminal": 57
+   },
+   "wrong_plan": {
+    "correct": 140,
+    "open": 0,
+    "terminal": 140
+   },
+   "zip_typo": {
+    "correct": 100,
+    "open": 1,
+    "terminal": 100
+   }
+  },
+  "correct": 1439,
+  "false_accepts": 14,
+  "false_denials": 0,
+  "missed_accepts": 35,
+  "open": 317,
+  "outcome_accuracy": 0.9638,
+  "terminal": 1493,
+  "wrong_fields_on_accept": 0
+ },
+ "gate_ok": true,
+ "halted_for_budget": false,
+ "ledger_ok": true,
+ "llm_calls_today": 74,
+ "mode": "live",
+ "model": "gpt-5.4",
+ "new_applications": 30,
+ "oldest_open": [
+  {
+   "case_id": "APP-20261015-021",
+   "reason": "REJ-PCP",
+   "received": "2026-10-15",
+   "state": "ESCALATED"
+  },
+  {
+   "case_id": "APP-20261016-009",
+   "reason": "REJ-PCP",
+   "received": "2026-10-16",
+   "state": "ESCALATED"
+  },
+  {
+   "case_id": "APP-20261017-003",
+   "reason": "REJ-PCP",
+   "received": "2026-10-17",
+   "state": "ESCALATED"
+  },
+  {
+   "case_id": "APP-20261017-014",
+   "reason": "OCR_LOW_CONFIDENCE",
+   "received": "2026-10-17",
+   "state": "ESCALATED"
+  },
+  {
+   "case_id": "APP-20261017-026",
+   "reason": "REJ-DEMO",
+   "received": "2026-10-17",
+   "state": "ESCALATED"
+  },
+  {
+   "case_id": "APP-20261023-029",
+   "reason": "REJ-DEMO",
+   "received": "2026-10-23",
+   "state": "ESCALATED"
+  },
+  {
+   "case_id": "APP-20261024-003",
+   "reason": "REJ-DEMO",
+   "received": "2026-10-24",
+   "state": "ESCALATED"
+  },
+  {
+   "case_id": "APP-20261024-022",
+   "reason": "REJ-NOENT",
+   "received": "2026-10-24",
+   "state": "ESCALATED"
+  }
+ ],
+ "sim_date": "2026-12-17",
+ "states": {
+  "ACCEPTED": 1089,
+  "CLOSED_DUPLICATE": 91,
+  "CLOSED_INCOMPLETE": 167,
+  "DENIED": 146,
+  "ESCALATED": 303,
+  "PENDING_MEMBER": 14
+ },
+ "timings_seconds": {
+  "applicants": 0.01,
+  "audit": 2.84,
+  "compliance": 4.16,
+  "evaluate": 0.03,
+  "intake": 30.22,
+  "notices": 12.23,
+  "resolve": 10.04,
+  "rfi_expiry": 0.0,
+  "total": 59.54
+ },
+ "token_cap": 2000000,
+ "tokens_used_today": 78830,
+ "workers": 8
+}

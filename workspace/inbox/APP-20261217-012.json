@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Richard",
+  "last_name": "Davis",
+  "dob": "1948-11-18",
+  "sex": "M",
+  "mbi": "SYNYYVA4XG",
+  "part_a_eff": "2013-11-01",
+  "part_b_eff": "2013-11-01",
+  "address": "420 Hill St",
+  "city": "Austin",
+  "state": "TX",
+  "zip": "78701",
+  "county": "Travis",
+  "phone": "512-555-5758",
+  "plan_name": "Sunrise Care HMO",
+  "plan_id": "SYN-H0001-001",
+  "pcp_name": "Dr. Maya Iyer",
+  "election_type": "SEP",
+  "sep_reason": "LOST_EMPLOYER_COVERAGE",
+  "election_date": "2026-12-17",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "DAVIS RICHARD / DOB 1948-11-18 / SEX M / MBI SYNYYVA4XG / PART A 2013-11-01 / PART B 2013-11-01",
+  "address_proof": "420 Hill St Austin TX 78701"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "form": {
+  "first_name": "Charles",
+  "last_name": "Smith",
+  "dob": "1958-12-16",
+  "sex": "F",
+  "mbi": "SYNE3MELQ4",
+  "part_a_eff": "2023-12-01",
+  "part_b_eff": "2023-12-01",
+  "address": "23 Cedar Ln",
+  "city": "Chicago",
+  "state": "IL",
+  "zip": "60601",
+  "county": "Cook",
+  "phone": "312-555-8444",
+  "plan_name": "Lakeshore Prime HMO",
+  "plan_id": "SYN-H0002-001",
+  "pcp_name": "Dr. Tom Becker",
+  "election_type": "SEP",
+  "sep_reason": "PLAN_CONTRACT_ENDED",
+  "election_date": "2026-12-17",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {}
+}

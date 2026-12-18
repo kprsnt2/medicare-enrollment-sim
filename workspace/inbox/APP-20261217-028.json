@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Karen",
+  "last_name": "Moore",
+  "dob": "1950-03-27",
+  "sex": "F",
+  "mbi": "SYN2AFFJ5V",
+  "part_a_eff": "2015-03-01",
+  "part_b_eff": "2015-03-01",
+  "address": "739 Elm St",
+  "city": "Chicago",
+  "state": "IL",
+  "zip": "60602",
+  "county": "Cook",
+  "phone": "512-555-6306",
+  "plan_name": "Lakeshore Prime HMO",
+  "plan_id": "SYN-H0002-001",
+  "pcp_name": "Dr. Laura eWiss",
+  "election_type": "SEP",
+  "sep_reason": "DUAL_ELIGIBLE",
+  "election_date": "2026-12-17",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "My regular doctor is Dr. Laura Weiss at the clinic.",
+ "attachments": {
+  "card_text": "MOORE KAREN / DOB 1950-03-27 / SEX F / MBI SYN2AFFJ5V / PART A 2015-03-01 / PART B 2015-03-01",
+  "address_proof": "739 Elm St Chicago IL 60602"
+ }
+}

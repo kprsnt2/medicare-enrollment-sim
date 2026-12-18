@@ -1,0 +1,15 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-17
+Name: LOPEZ, HELEN
+DOB: 1938-03-19   Sex: M
+Medicare No: SYN5RN9SSX
+Part A effective: 2003-03-01   Part B effective: 2003-03-01
+Address: 442 Maple Ave
+City: Austin   State: TX   ZIP: 78701   County: Travis
+Phone: 305-555-3032
+Plan selected: Sunrise Care HMO (SYN-H0001-001)
+PCP: Dr. Alan Rao
+Election: AEP   Sep reason: -   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: My employer coverage ended last month.
+Attachment A (Medicare card copy): LOPEZ HELEN / DOB 1938-03-19 / SEX M / MBI SYN5RN9SSX / PART A 2003-03-01 / PART B 2003-03-01

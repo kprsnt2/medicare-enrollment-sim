@@ -1,0 +1,74 @@
+{
+ "advisory_llm_review": [
+  {
+   "case_id": "APP-20261217-026",
+   "dropped_unreferenced": 0,
+   "findings": [],
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "APP-20261216-030",
+   "dropped_unreferenced": 0,
+   "findings": [
+    {
+     "event_seqs": [
+      16949,
+      16543
+     ],
+     "severity": "S3",
+     "text": "The requested_effective_date was changed from 2026-12-01 to 2027-01-01 without documentary evidence in the record. The fix_applied event shows empty evidence, and the source form explicitly requested 2026-12-01."
+    }
+   ],
+   "verdict": "FAIL"
+  },
+  {
+   "case_id": "APP-20261217-013",
+   "dropped_unreferenced": 0,
+   "findings": [],
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "APP-20261217-020",
+   "dropped_unreferenced": 0,
+   "findings": [
+    {
+     "event_seqs": [
+      16973,
+      16974
+     ],
+     "severity": "S3",
+     "text": "The requested_effective_date was changed from 2026-12-01 to 2027-01-01 without any quoted documentary evidence in the fix event. The resolver rationale cites a rule-based diagnosis, but the applied change itself has empty evidence."
+    }
+   ],
+   "verdict": "FAIL"
+  },
+  {
+   "case_id": "APP-20261217-021",
+   "dropped_unreferenced": 0,
+   "findings": [
+    {
+     "event_seqs": [
+      16978,
+      16979
+     ],
+     "severity": "S3",
+     "text": "The requested_effective_date was changed from 2026-12-01 to 2027-01-01 without any supporting documentary evidence quoted from the source text. The fix record shows empty evidence, so the data change is unsupported by the case documents."
+    }
+   ],
+   "verdict": "FAIL"
+  },
+  {
+   "case_id": "APP-20261217-028",
+   "dropped_unreferenced": 0,
+   "findings": [],
+   "verdict": "PASS"
+  }
+ ],
+ "cases_checked": 1810,
+ "findings": [],
+ "ledger_entries": 17068,
+ "ledger_ok": true,
+ "s1": 0,
+ "s2": 0,
+ "sim_date": "2026-12-17"
+}

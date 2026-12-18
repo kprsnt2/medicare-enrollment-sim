@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Thomas",
+  "last_name": "Thomas",
+  "dob": "1952-11-17",
+  "sex": "F",
+  "mbi": "SYNUH7Q5YA",
+  "part_a_eff": "2017-11-01",
+  "part_b_eff": "2017-11-01",
+  "address": "285 Pine Rd",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "33101",
+  "county": "Miami-Dade",
+  "phone": "602-555-2239",
+  "plan_name": "Palmetto Gold PPO",
+  "plan_id": "SYN-H0003-001",
+  "pcp_name": "",
+  "election_type": "SEP",
+  "sep_reason": "PLAN_CONTRACT_ENDED",
+  "election_date": "2026-12-17",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "THOMAS THOMAS / DOB 1952-11-17 / SEX F / MBI SYNUH7Q5YA / PART A 2017-11-01 / PART B 2017-11-01",
+  "address_proof": "285 Pine Rd Miami FL 33101"
+ }
+}
