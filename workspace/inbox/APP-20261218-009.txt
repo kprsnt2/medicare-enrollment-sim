@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-18
+Name: MOORE, JOSEPH
+DOB: 1962-02-18   Sex: M
+Medicare No: SYNW2KXE5T
+Part A effective: 2027-02-01   Part B effective: 2027-02-01
+Address: 407 Elm St
+City: Austin   State: TX   ZIP: 78702   County: Travis
+Phone: 713-555-3488
+Plan selected: Sunrise Care HMO (SYN-H0001-00X)
+PCP: Dr. Maya Iyer
+Election: IEP   Sep reason: -   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): MOORE JOSEPH / DOB 1962-02-18 / SEX M / MBI SYNW2KXE5T / PART A 2027-02-01 / PART B 2027-02-01
+Attachment B (proof of address): 407 Elm St Austin TX 78702

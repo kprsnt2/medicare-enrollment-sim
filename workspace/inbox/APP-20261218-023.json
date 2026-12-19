@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Betty",
+  "last_name": "Garcia",
+  "dob": "1932-08-23",
+  "sex": "M",
+  "mbi": "SYN5VGKJ6Q",
+  "part_a_eff": "1997-08-01",
+  "part_b_eff": "1997-08-01",
+  "address": "355 Maple Ave",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "33103",
+  "county": "Miami-Dade",
+  "phone": "305-555-3283",
+  "plan_name": "Palmetto Gold PPO",
+  "plan_id": "SYN-H0003-001",
+  "pcp_name": "",
+  "election_type": "SEP",
+  "sep_reason": "LOST_EMPLOYER_COVERAGE",
+  "election_date": "2026-12-18",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "GARCIA BETTY / DOB 1932-08-23 / SEX M / MBI SYN5VGKJ6Q / PART A 1997-08-01 / PART B 1997-08-01",
+  "address_proof": "355 Maple Ave Miami FL 33103"
+ }
+}

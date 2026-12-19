@@ -1,0 +1,15 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-18
+Name: WILLIAMS, JAMES
+DOB: 1947-04-04   Sex: M
+Medicare No: SYN9KK2N63
+Part A effective: 2012-04-01   Part B effective: 2012-04-01
+Address: 64 Cedar Ln
+City: Chicago   State: IL   ZIP: 60602   County: Cook
+Phone: 602-555-6104
+Plan selected: Lakeshore Prime HMO (SYN-H0002-00X)
+PCP: Dr. Tom Becker
+Election: SEP   Sep reason: DUAL_ELIGIBLE   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: I prefer morning phone calls.
+Attachment A (Medicare card copy): WILLIAMS JAMES / DOB 1947-04-04 / SEX M / MBI SYN9KK2N63 / PART A 2012-04-01 / PART B 2012-04-01

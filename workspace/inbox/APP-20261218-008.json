@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Joseph",
+  "last_name": "Hernandez",
+  "dob": "1957-06-12",
+  "sex": "M",
+  "mbi": "SYNW4E3Z8C",
+  "part_a_eff": "2022-06-01",
+  "part_b_eff": "2022-06-01",
+  "address": "146 Park Ave",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "33102",
+  "county": "Miami-Dade",
+  "phone": "305-555-6796",
+  "plan_name": "Palmetto Gold PPO",
+  "plan_id": "SYN-H0003-001",
+  "pcp_name": "",
+  "election_type": "SEP",
+  "sep_reason": "MOVED_TO_NEW_SERVICE_AREA",
+  "election_date": "2026-12-18",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "HERNANDEZ JOSEPH / DOB 1957-06-12 / SEX M / MBI SYNW4E3Z8C / PART A 2022-06-01 / PART B 2022-06-01",
+  "address_proof": "146 Park Ave Miami FL 33102"
+ }
+}

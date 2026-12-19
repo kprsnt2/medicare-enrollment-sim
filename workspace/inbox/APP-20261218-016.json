@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "James",
+  "last_name": "Davis",
+  "dob": "1950-11-01",
+  "sex": "M",
+  "mbi": "SYNC53Y73T",
+  "part_a_eff": "2015-11-01",
+  "part_b_eff": "2015-11-01",
+  "address": "851 Pine Rd",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77002",
+  "county": "Harris",
+  "phone": "602-555-9750",
+  "plan_name": "Sunrise Choice PPO",
+  "plan_id": "SYN-H0001-002",
+  "pcp_name": "",
+  "election_type": "SEP",
+  "sep_reason": "DUAL_ELIGIBLE",
+  "election_date": "2026-12-18",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "DAVIS JAMES / DOB 1950-11-01 / SEX M / MBI SYNC53Y73T / PART A 2015-11-01 / PART B 2015-11-01",
+  "address_proof": "851 Pine Rd Houston TX 77002"
+ }
+}

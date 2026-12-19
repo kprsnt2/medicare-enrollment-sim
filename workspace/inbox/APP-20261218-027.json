@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Thomas",
+  "last_name": "Williams",
+  "dob": "1948-08-26",
+  "sex": "F",
+  "mbi": "SYNSWHYSRP",
+  "part_a_eff": "2013-08-01",
+  "part_b_eff": "2013-08-01",
+  "address": "182 Park Ave",
+  "city": "Phoenix",
+  "state": "AZ",
+  "zip": "60601",
+  "county": "Maricopa",
+  "phone": "312-555-9714",
+  "plan_name": "Palmetto Gold PPO",
+  "plan_id": "SYN-H0003-001",
+  "pcp_name": "",
+  "election_type": "SEP",
+  "sep_reason": "PLAN_CONTRACT_ENDED",
+  "election_date": "2026-12-18",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "WILLIAMS THOMAS / DOB 1948-08-26 / SEX F / MBI SYNSWHYSRP / PART A 2013-08-01 / PART B 2013-08-01",
+  "address_proof": "182 Park Ave Phoenix AZ 85003"
+ }
+}

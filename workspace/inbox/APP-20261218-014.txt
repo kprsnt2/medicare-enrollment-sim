@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-18
+Name: GARCIA, DOROTHY
+DOB: 1935-05-05   Sex: F
+Medicare No: SYN4Z4V3XE
+Part A effective: 2000-05-01   Part B effective: 2000-05-01
+Address: 390 Lakeview Dr
+City: Houston   State: TX   ZIP: 77001   County: Harris
+Phone: 713-555-8682
+Plan selected: Sunrise Care HMO (SYN-H0001-001)
+PCP: Dr. Maya Iyer
+Election: SEP   Sep reason: LOST_EMPLOYER_COVERAGE   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): GARCIA DOROTHY / DOB 1935-05-05 / SEX F / MBI SYN4Z4V3XE / PART A 2000-05-01 / PART B 2000-05-01
+Attachment B (proof of address): 390 Lakeview Dr Houston TX 77001

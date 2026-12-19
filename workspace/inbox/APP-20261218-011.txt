@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-18
+Name: MILLER, BETTY
+DOB: 193B-04-17   Sex: F
+Medicare No: SYNBR3MBJT
+Part A effective: 2003-04-01   Part B effective: 2003-04-01
+Address: 551 Oak St
+City: Houston   State: TX   ZIP: 77003   County: Harris
+Phone: 512-555-5544
+Plan selected: Sunrise Choice PPO (SYN-H0001-002)
+PCP: -
+Election: SEP   Sep reason: LOST_EMPLOYER_COVERAGE   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): MILLER BETTY / DOB 1938-04-17 / SEX F / MBI SYNBR3MBJT / PART A 2003-04-01 / PART B 2003-04-01
+Attachment B (proof of address): 551 Oak St Houston TX 77003

@@ -1,0 +1,67 @@
+{
+ "advisory_llm_review": [
+  {
+   "case_id": "APP-20261218-010",
+   "dropped_unreferenced": 0,
+   "findings": [],
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "APP-20261218-001",
+   "dropped_unreferenced": 0,
+   "findings": [],
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "APP-20261218-009",
+   "dropped_unreferenced": 0,
+   "findings": [],
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "APP-20261218-013",
+   "dropped_unreferenced": 0,
+   "findings": [
+    {
+     "event_seqs": [
+      17156,
+      17219,
+      17220
+     ],
+     "severity": "S3",
+     "text": "requested_effective_date was changed from 2026-12-01 to 2027-01-01 without any quoted supporting evidence in the timeline. The fix cites no evidence, only a diagnosis after a CMS rejection."
+    }
+   ],
+   "verdict": "FAIL"
+  },
+  {
+   "case_id": "APP-20261218-018",
+   "dropped_unreferenced": 0,
+   "findings": [],
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "APP-20261218-020",
+   "dropped_unreferenced": 0,
+   "findings": [
+    {
+     "event_seqs": [
+      17182,
+      17259,
+      17260
+     ],
+     "severity": "S3",
+     "text": "The requested_effective_date was changed from 2026-12-01 to 2027-01-01 without any quoted documentary evidence in the fix record. The only support cited is an internal diagnosis about IEP timing, but the source document itself requested 2026-12-01 and seq 17260 has empty evidence."
+    }
+   ],
+   "verdict": "FAIL"
+  }
+ ],
+ "cases_checked": 1840,
+ "findings": [],
+ "ledger_entries": 17347,
+ "ledger_ok": true,
+ "s1": 0,
+ "s2": 0,
+ "sim_date": "2026-12-18"
+}

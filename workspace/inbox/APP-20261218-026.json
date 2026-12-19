@@ -1,0 +1,29 @@
+{
+ "form": {
+  "first_name": "Barbara",
+  "last_name": "Martin",
+  "dob": "1931-12-01",
+  "sex": "F",
+  "mbi": "SYN3XMKFZ5",
+  "part_a_eff": "1996-12-01",
+  "part_b_eff": "1996-12-01",
+  "address": "333 Hill St",
+  "city": "Austin",
+  "state": "TX",
+  "zip": "78702",
+  "county": "Travis",
+  "phone": "713-555-9474",
+  "plan_name": "Sunrise Choice PPO",
+  "plan_id": "SYN-H0001-002",
+  "pcp_name": "",
+  "election_type": "SEP",
+  "sep_reason": "PLAN_CONTRACT_ENDED",
+  "election_date": "2026-12-18",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "I prefer morning phone calls.",
+ "attachments": {
+  "address_proof": "333 Hill St Austin TX 78702"
+ }
+}

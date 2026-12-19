@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "James",
+  "last_name": "Moore",
+  "dob": "1935-04-08",
+  "sex": "F",
+  "mbi": "SYNLEGLGUB",
+  "part_a_eff": "2000-04-01",
+  "part_b_eff": "2000-04-01",
+  "address": "528 Lakeview Dr",
+  "city": "Austin",
+  "state": "TX",
+  "zip": "78702",
+  "county": "Travis",
+  "phone": "312-555-2752",
+  "plan_name": "Desert Bloom HMO",
+  "plan_id": "SYN-H0003-002",
+  "pcp_name": "Dr. Sam Ortiz",
+  "election_type": "SEP",
+  "sep_reason": "MOVED_TO_NEW_SERVICE_AREA",
+  "election_date": "2026-12-18",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "MOORE JAMES / DOB 1935-04-08 / SEX F / MBI SYNLEGLGUB / PART A 2000-04-01 / PART B 2000-04-01",
+  "address_proof": "528 Lakeview Dr Austin TX 78702"
+ }
+}

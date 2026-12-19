@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Karen",
+  "last_name": "Davis",
+  "dob": "1945-12-07",
+  "sex": "F",
+  "mbi": "SYNZQEE576",
+  "part_a_eff": "2010-12-01",
+  "part_b_eff": "2010-12-01",
+  "address": "477 Hill St",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "33101",
+  "county": "Miami-Dade",
+  "phone": "713-555-8945",
+  "plan_name": "Palmetto Gold PPO",
+  "plan_id": "SYN-H0003-00X",
+  "pcp_name": "",
+  "election_type": "SEP",
+  "sep_reason": "PLAN_CONTRACT_ENDED",
+  "election_date": "2026-12-18",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "DAVIS KAREN / DOB 1945-12-07 / SEX F / MBI SYNZQEE576 / PART A 2010-12-01 / PART B 2010-12-01",
+  "address_proof": "477 Hill St Miami FL 33101"
+ }
+}

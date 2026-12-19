@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Thomas",
+  "last_name": "Davis",
+  "dob": "1946-02-12",
+  "sex": "M",
+  "mbi": "SYN2HRB857",
+  "part_a_eff": "2011-02-01",
+  "part_b_eff": "2011-02-01",
+  "address": "430 Pine Rd",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77001",
+  "county": "Harris",
+  "phone": "305-555-0054",
+  "plan_name": "Sunrise Choice PPO",
+  "plan_id": "SYN-H0001-002",
+  "pcp_name": "",
+  "election_type": "SEP",
+  "sep_reason": "LOST_EMPLOYER_COVERAGE",
+  "election_date": "2026-12-18",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "DAVIS THOMAS / DOB 1946-02-12 / SEX M / MBI SYN2HRB857 / PART A 2011-02-01 / PART B 2011-02-01",
+  "address_proof": "430 Pine Rd Houston TX 77001"
+ }
+}

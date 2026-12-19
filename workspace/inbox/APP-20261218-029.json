@@ -1,0 +1,29 @@
+{
+ "form": {
+  "first_name": "Nancy",
+  "last_name": "Thompson",
+  "dob": "1955-09-03",
+  "sex": "M",
+  "mbi": "SYNF9GAJY4",
+  "part_a_eff": "2020-09-01",
+  "part_b_eff": "2020-09-01",
+  "address": "140 Park Ave",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77001",
+  "county": "Harris",
+  "phone": "713-555-2067",
+  "plan_name": "Sunrise Choice PPO",
+  "plan_id": "SYN-H0001-002",
+  "pcp_name": "",
+  "election_type": "SEP",
+  "sep_reason": "PLAN_CONTRACT_ENDED",
+  "election_date": "2026-12-18",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "address_proof": "140 Park Ave Houston TX 77001"
+ }
+}
