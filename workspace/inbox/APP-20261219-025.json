@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Susan",
+  "last_name": "Lopez",
+  "dob": "1947-02-07",
+  "sex": "F",
+  "mbi": "SYNNRAHTAK",
+  "part_a_eff": "2012-02-01",
+  "part_b_eff": "2012-02-01",
+  "address": "781 Lakeview Dr",
+  "city": "Chicago",
+  "state": "IL",
+  "zip": "85002",
+  "county": "Cook",
+  "phone": "713-555-6959",
+  "plan_name": "Lakeshore Prime HMO",
+  "plan_id": "SYN-H0002-001",
+  "pcp_name": "Dr. Priya Nair",
+  "election_type": "SEP",
+  "sep_reason": "MOVED_TO_NEW_SERVICE_AREA",
+  "election_date": "2026-12-19",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "I prefer morning phone calls.",
+ "attachments": {
+  "card_text": "LOPEZ SUSAN / DOB 1947-02-07 / SEX F / MBI SYNNRAHTAK / PART A 2012-02-01 / PART B 2012-02-01",
+  "address_proof": "781 Lakeview Dr Chicago IL 60602"
+ }
+}

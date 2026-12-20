@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Richard",
+  "last_name": "Martinez",
+  "dob": "1948-03-03",
+  "sex": "F",
+  "mbi": "SYN6FBAK2P",
+  "part_a_eff": "2013-03-01",
+  "part_b_eff": "2013-03-01",
+  "address": "214 Pine Rd",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77001",
+  "county": "Harris",
+  "phone": "512-555-5148",
+  "plan_name": "Sunrise Care HMO",
+  "plan_id": "SYN-H0001-001",
+  "pcp_name": "Dr. Neha Klukarni",
+  "election_type": "SEP",
+  "sep_reason": "MOVED_TO_NEW_SERVICE_AREA",
+  "election_date": "2026-12-19",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "My regular doctor is Dr. Neha Kulkarni at the clinic.",
+ "attachments": {
+  "card_text": "MARTINEZ RICHARD / DOB 1948-03-03 / SEX F / MBI SYN6FBAK2P / PART A 2013-03-01 / PART B 2013-03-01",
+  "address_proof": "214 Pine Rd Houston TX 77001"
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Karen",
+  "last_name": "Davis",
+  "dob": "1961-11-10",
+  "sex": "M",
+  "mbi": "SYNNSHBUAE",
+  "part_a_eff": "2026-11-01",
+  "part_b_eff": "2026-11-01",
+  "address": "185 Pine Rd",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "33102",
+  "county": "Miami-Dade",
+  "phone": "312-555-2192",
+  "plan_name": "Palmetto Gold PPO",
+  "plan_id": "SYN-H0003-001",
+  "pcp_name": "",
+  "election_type": "IEP",
+  "sep_reason": "",
+  "election_date": "2026-12-19",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "Please send materials in large print.",
+ "attachments": {
+  "card_text": "DAVIS KAREN / DOB 1961-11-10 / SEX M / MBI SYNNSHBUAE / PART A 2026-11-01 / PART B 2026-11-01",
+  "address_proof": "185 Pine Rd Miami FL 33102"
+ }
+}

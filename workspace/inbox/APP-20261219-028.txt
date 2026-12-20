@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-19
+Name: MARTIN, THOMAS
+DOB: 1934-10-10   Sex: F
+Medicare No: SYNBQ8QHBN
+Part A effective: 1999-10-01   Part B effective: 1999-10-01
+Address: 511 Pine Rd
+City: Chicago   State: IL   ZIP: 60601   County: Cook
+Phone: 312-555-0047
+Plan selected: Lakeshore Prime HMO (SYN-H0002-001)
+PCP: Dr. Laura Weiss
+Election: AEP   Sep reason: -   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: Thank you for your help.
+Attachment A (Medicare card copy): MARTIN THOMAS / DOB 1934-10-10 / SEX F / MBI SYNBQ8QHBN / PART A 1999-10-01 / PART B 1999-10-01
+Attachment B (proof of address): 511 Pine Rd Chicago IL 60601

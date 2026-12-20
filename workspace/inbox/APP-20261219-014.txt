@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-19
+Name: THOMPSON, SUSAN
+DOB: 1931-01-10   Sex: F
+Medicare No: SYN3WY683S
+Part A effective: 1996-01-01   Part B effective: 1996-01-01
+Address: 276 Maple Ave
+City: Chicago   State: IL   ZIP: 60601   County: Cook
+Phone: 713-555-9468
+Plan selected: Lakeshore Prime HMO (SYN-H0002-001)
+PCP: Dr. Priya Niar
+Election: SEP   Sep reason: MOVED_TO_NEW_SERVICE_AREA   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: My regular doctor is Dr. Priya Nair at the clinic.
+Attachment A (Medicare card copy): THOMPSON SUSAN / DOB 1931-01-10 / SEX F / MBI SYN3WY683S / PART A 1996-01-01 / PART B 1996-01-01
+Attachment B (proof of address): 276 Maple Ave Chicago IL 60601

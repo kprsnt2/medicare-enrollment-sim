@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-19
+Name: ANDERSON, HELEN
+DOB: l930-l0-Z6   Sex: F
+Medicare No: SYNP6N825P
+Part A effective: 1995-10-01   Part B effective: 1995-10-01
+Address: 454 Park Ave
+City: Phoenix   State: AZ   ZIP: 8SO01   County: Maricopa
+Phone: 713-555-0083
+Plan selected: Desert Bloom HMO (SYN-H0003-002)
+PCP: Dr. Joel Park
+Election: SEP   Sep reason: LOST_EMPLOYER_COVERAGE   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): ANDERSON HELEN / DOB 1930-10-26 / SEX F / MBI SYNP6N825P / PART A 1995-10-01 / PART B 1995-10-01
+Attachment B (proof of address): 454 Park Ave Phoenix AZ 85001

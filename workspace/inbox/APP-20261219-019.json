@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Michael",
+  "last_name": "Moore",
+  "dob": "1936-12-28",
+  "sex": "M",
+  "mbi": "SYNWX5E5Q5",
+  "part_a_eff": "2001-12-01",
+  "part_b_eff": "2001-12-01",
+  "address": "283 Lakeview Dr",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "33102",
+  "county": "Miami-Dade",
+  "phone": "305-555-3329",
+  "plan_name": "Palmetto Gold PPO",
+  "plan_id": "SYN-H0003-001",
+  "pcp_name": "",
+  "election_type": "SEP",
+  "sep_reason": "DUAL_ELIGIBLE",
+  "election_date": "2026-12-19",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "MOORE MICHAEL / DOB 1936-12-28 / SEX M / MBI SYNWX5E5Q5 / PART A 2001-12-01 / PART B 2001-12-01",
+  "address_proof": "283 Lakeview Dr Miami FL 33102"
+ }
+}

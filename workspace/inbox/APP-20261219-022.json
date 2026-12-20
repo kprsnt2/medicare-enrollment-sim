@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "John",
+  "last_name": "Taylor",
+  "dob": "1953-06-15",
+  "sex": "F",
+  "mbi": "SYN5DDG8VT",
+  "part_a_eff": "2018-06-01",
+  "part_b_eff": "2018-06-01",
+  "address": "751 Cedar Ln",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77003",
+  "county": "Harris",
+  "phone": "305-555-1173",
+  "plan_name": "Sunrise Choice PPO",
+  "plan_id": "SYN-H0001-002",
+  "pcp_name": "",
+  "election_type": "SEP",
+  "sep_reason": "DUAL_ELIGIBLE",
+  "election_date": "2026-12-19",
+  "requested_effective_date": "2027-01-01",
+  "signature": "N"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "TAYLOR JOHN / DOB 1953-06-15 / SEX F / MBI SYN5DDG8VT / PART A 2018-06-01 / PART B 2018-06-01",
+  "address_proof": "751 Cedar Ln Houston TX 77003"
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Robert",
+  "last_name": "Smith",
+  "dob": "1944-06-25",
+  "sex": "F",
+  "mbi": "SYN377JQKN",
+  "part_a_eff": "2009-06-01",
+  "part_b_eff": "2009-06-01",
+  "address": "57 Lakeview Dr",
+  "city": "Phoenix",
+  "state": "AZ",
+  "zip": "85002",
+  "county": "Maricopa",
+  "phone": "602-555-1200",
+  "plan_name": "Lakeshore Prime HMO",
+  "plan_id": "SYN-H0002-001",
+  "pcp_name": "Dr. Laura Weiss",
+  "election_type": "SEP",
+  "sep_reason": "PLAN_CONTRACT_ENDED",
+  "election_date": "2026-12-19",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "SMITH ROBERT / DOB 1944-06-25 / SEX F / MBI SYN377JQKN / PART A 2009-06-01 / PART B 2009-06-01",
+  "address_proof": "57 Lakeview Dr Phoenix AZ 85002"
+ }
+}

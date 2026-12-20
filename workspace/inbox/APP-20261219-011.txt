@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-19
+Name: BROWN, LINDA
+DOB: 1939-03-22   Sex: M
+Medicare No: SYN3WJKXHV
+Part A effective: 2004-03-01   Part B effective: 2004-03-01
+Address: 362 Oak St
+City: Phoenix   State: AZ   ZIP: 78702   County: Maricopa
+Phone: 305-555-2442
+Plan selected: Sunrise Choice PPO (SYN-H0001-002)
+PCP: -
+Election: SEP   Sep reason: MOVED_TO_NEW_SERVICE_AREA   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: I prefer morning phone calls.
+Attachment A (Medicare card copy): BROWN LINDA / DOB 1939-03-22 / SEX M / MBI SYN3WJKXHV / PART A 2004-03-01 / PART B 2004-03-01
+Attachment B (proof of address): 362 Oak St Phoenix AZ 85002

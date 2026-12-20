@@ -1,0 +1,16 @@
+Subject: Enrollment request closed
+
+Dear Robert Johnson,
+
+We received your enrollment request for Lakeshore Prime HMO on 2026-12-14, with requested coverage effective 2027-01-01.
+
+Because no reply was received by 2026-12-19, we have closed your enrollment request. No decision was made.
+
+The missing items were:
+- A corrected Medicare Beneficiary Identifier (MBI) or a clearer copy of the Medicare card
+- Confirmation from the member that their name, date of birth, sex, and Medicare effective dates are exactly as shown on Medicare records
+
+If you have questions, please call [PLAN CONTACT NUMBER].
+
+Sincerely,
+Lakeshore Prime HMO
