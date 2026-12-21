@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Patricia",
+  "last_name": "Taylor",
+  "dob": "1946-10-05",
+  "sex": "F",
+  "mbi": "SYNC2QQ5T8",
+  "part_a_eff": "2011-10-01",
+  "part_b_eff": "2011-10-01",
+  "address": "490 Oak St",
+  "city": "Phoenix",
+  "state": "AZ",
+  "zip": "85002",
+  "county": "Maricopa",
+  "phone": "512-555-3307",
+  "plan_name": "Sunrise Choice PPO",
+  "plan_id": "SYN-H0001-002",
+  "pcp_name": "",
+  "election_type": "SEP",
+  "sep_reason": "LOST_EMPLOYER_COVERAGE",
+  "election_date": "2026-12-20",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "TAYLOR PATRICIA / DOB 1946-10-05 / SEX F / MBI SYNC2QQ5T8 / PART A 2011-10-01 / PART B 2011-10-01",
+  "address_proof": "490 Oak St Phoenix AZ 85002"
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "form": {
+  "first_name": "Linda",
+  "last_name": "Thomas",
+  "dob": "1961-12-17",
+  "sex": "M",
+  "mbi": "SYN9DJD39R",
+  "part_a_eff": "2026-12-01",
+  "part_b_eff": "2026-12-01",
+  "address": "518 Park Ave",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77002",
+  "county": "Harris",
+  "phone": "713-555-3691",
+  "plan_name": "Sunrise Care HMO",
+  "plan_id": "SYN-H0001-001",
+  "pcp_name": "Dr. Alan Rao",
+  "election_type": "IEP",
+  "sep_reason": "",
+  "election_date": "2026-12-20",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "THOMAS LINDA / DOB 1961-12-17 / SEX M / MBI SYN9DJD39R / PART A 2026-12-01 / PART B 2026-12-01"
+ }
+}

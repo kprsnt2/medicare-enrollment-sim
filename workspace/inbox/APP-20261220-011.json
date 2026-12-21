@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Mary",
+  "last_name": "Martin",
+  "dob": "1962-02-15",
+  "sex": "M",
+  "mbi": "SYN977KQBT",
+  "part_a_eff": "2027-02-01",
+  "part_b_eff": "2027-02-01",
+  "address": "174 Lakeview Dr",
+  "city": "Phoenix",
+  "state": "AZ",
+  "zip": "85001",
+  "county": "Maricopa",
+  "phone": "713-555-2444",
+  "plan_name": "Desert Bloom HMO",
+  "plan_id": "SYN-H0003-002",
+  "pcp_name": "Dr. Joel Park",
+  "election_type": "IEP",
+  "sep_reason": "",
+  "election_date": "2026-12-20",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "MARTIN MARY / DOB 1962-02-15 / SEX M / MBI SYN977KQBT / PART A 2027-02-01 / PART B 2027-02-01",
+  "address_proof": "174 Lakeview Dr Phoenix AZ 85001"
+ }
+}

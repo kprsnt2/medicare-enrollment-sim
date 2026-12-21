@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Susan",
+  "last_name": "Lee",
+  "dob": "1946-10-06",
+  "sex": "M",
+  "mbi": "SYN46A9PXL",
+  "part_a_eff": "2011-10-01",
+  "part_b_eff": "2011-10-01",
+  "address": "725 Park Ave",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "77001",
+  "county": "Miami-Dade",
+  "phone": "713-555-1822",
+  "plan_name": "Palmetto Gold PPO",
+  "plan_id": "SYN-H0003-001",
+  "pcp_name": "",
+  "election_type": "SEP",
+  "sep_reason": "LOST_EMPLOYER_COVERAGE",
+  "election_date": "2026-12-20",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "LEE SUSAN / DOB 1946-10-06 / SEX M / MBI SYN46A9PXL / PART A 2011-10-01 / PART B 2011-10-01",
+  "address_proof": "725 Park Ave Miami FL 33103"
+ }
+}

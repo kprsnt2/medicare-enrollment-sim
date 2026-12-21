@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Dorothy",
+  "last_name": "Smith",
+  "dob": "1931-12-08",
+  "sex": "M",
+  "mbi": "SYNKC6RDQN",
+  "part_a_eff": "1996-12-01",
+  "part_b_eff": "1996-12-01",
+  "address": "882 Park Ave",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "33101",
+  "county": "Miami-Dade",
+  "phone": "512-555-8694",
+  "plan_name": "Palmetto Gold PPO",
+  "plan_id": "SYN-H0003-001",
+  "pcp_name": "",
+  "election_type": "SEP",
+  "sep_reason": "DUAL_ELIGIBLE",
+  "election_date": "2026-12-20",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "SMITH DOROTHY / DOB 1931-12-08 / SEX M / MBI SYNKC6RDQN / PART A 1996-12-01 / PART B 1996-12-01",
+  "address_proof": "882 Park Ave Miami FL 33101"
+ }
+}

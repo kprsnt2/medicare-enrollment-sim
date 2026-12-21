@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Helen",
+  "last_name": "Hernandez",
+  "dob": "1952-02-08",
+  "sex": "F",
+  "mbi": "SYN33XZP5W",
+  "part_a_eff": "2017-02-01",
+  "part_b_eff": "2017-02-01",
+  "address": "10 Cedar Ln",
+  "city": "Chicago",
+  "state": "IL",
+  "zip": "60603",
+  "county": "Cook",
+  "phone": "305-555-1823",
+  "plan_name": "Lakeshore Prime HMO",
+  "plan_id": "SYN-H0002-001",
+  "pcp_name": "Dr. Tom Becker",
+  "election_type": "SEP",
+  "sep_reason": "LOST_EMPLOYER_COVERAGE",
+  "election_date": "2026-12-20",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "HERNANDEZ HELEN / DOB 1952-02-08 / SEX F / MBI SYN33XZP5W / PART A 2017-02-01 / PART B 2017-02-01",
+  "address_proof": "10 Cedar Ln Chicago IL 60603"
+ }
+}

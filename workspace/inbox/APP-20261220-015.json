@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Linda",
+  "last_name": "Taylor",
+  "dob": "1957-03-20",
+  "sex": "F",
+  "mbi": "SYNYQNB3W6",
+  "part_a_eff": "2022-03-01",
+  "part_b_eff": "2022-03-01",
+  "address": "71 Elm St",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77003",
+  "county": "Harris",
+  "phone": "305-555-7041",
+  "plan_name": "Sunrise Choice PPO",
+  "plan_id": "SYN-H0001-002",
+  "pcp_name": "",
+  "election_type": "SEP",
+  "sep_reason": "DUAL_ELIGIBLE",
+  "election_date": "2026-12-20",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "TAYLOR LINDA / DOB 1957-03-20 / SEX F / MBI SYNYQNB3W6 / PART A 2022-03-01 / PART B 2022-03-01",
+  "address_proof": "71 Elm St Houston TX 77003"
+ }
+}

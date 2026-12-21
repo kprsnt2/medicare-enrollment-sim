@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Richard",
+  "last_name": "Anderson",
+  "dob": "1934-02-01",
+  "sex": "F",
+  "mbi": "SYNBJSNLH2",
+  "part_a_eff": "1999-02-01",
+  "part_b_eff": "1999-02-01",
+  "address": "451 Hill St",
+  "city": "Phoenix",
+  "state": "AZ",
+  "zip": "85001",
+  "county": "Maricopa",
+  "phone": "305-555-7369",
+  "plan_name": "Sunrise Choice PPO",
+  "plan_id": "SYN-H0001-002",
+  "pcp_name": "",
+  "election_type": "SEP",
+  "sep_reason": "MOVED_TO_NEW_SERVICE_AREA",
+  "election_date": "2026-12-20",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "ANDERSON RICHARD / DOB 1934-02-01 / SEX F / MBI SYNBJSNLH2 / PART A 1999-02-01 / PART B 1999-02-01",
+  "address_proof": "451 Hill St Phoenix AZ 85001"
+ }
+}

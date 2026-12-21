@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Dorothy",
+  "last_name": "Lopez",
+  "dob": "1962-01-28",
+  "sex": "M",
+  "mbi": "SYNXY8EEHG",
+  "part_a_eff": "2027-01-01",
+  "part_b_eff": "2027-01-01",
+  "address": "930 Elm St",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "33102",
+  "county": "Miami-Dade",
+  "phone": "312-555-5864",
+  "plan_name": "Palmetto Gold PPO",
+  "plan_id": "SYN-H0003-001",
+  "pcp_name": "",
+  "election_type": "IEP",
+  "sep_reason": "",
+  "election_date": "2026-12-20",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "LOPEZ DOROTHY / DOB 1962-01-28 / SEX M / MBI SYNXY8EEHG / PART A 2027-01-01 / PART B 2027-01-01",
+  "address_proof": "930 Elm St Miami FL 33102"
+ }
+}

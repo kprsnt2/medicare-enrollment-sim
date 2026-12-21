@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Nancy",
+  "last_name": "Miller",
+  "dob": "1939-02-12",
+  "sex": "M",
+  "mbi": "SYNANEHV6R",
+  "part_a_eff": "2004-02-01",
+  "part_b_eff": "2004-02-01",
+  "address": "78 Maple Ave",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77003",
+  "county": "Harris",
+  "phone": "312-555-1437",
+  "plan_name": "Sunrise Care HMO",
+  "plan_id": "SYN-H0001-001",
+  "pcp_name": "Dr. Maya Ieyr",
+  "election_type": "SEP",
+  "sep_reason": "PLAN_CONTRACT_ENDED",
+  "election_date": "2026-12-20",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "MILLER NANCY / DOB 1939-02-12 / SEX M / MBI SYNANEHV6R / PART A 2004-02-01 / PART B 2004-02-01",
+  "address_proof": "78 Maple Ave Houston TX 77003"
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Michael",
+  "last_name": "Thompson",
+  "dob": "1948-02-10",
+  "sex": "F",
+  "mbi": "SYNZE58F89",
+  "part_a_eff": "2013-02-01",
+  "part_b_eff": "2013-02-01",
+  "address": "787 Oak St",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "33101",
+  "county": "Miami-Dade",
+  "phone": "713-555-1055",
+  "plan_name": "Palmetto Gold PPO",
+  "plan_id": "SYN-H0003-001",
+  "pcp_name": "",
+  "election_type": "SEP",
+  "sep_reason": "LOST_EMPLOYER_COVERAGE",
+  "election_date": "2026-12-20",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "THOMPSON MICHAEL / DOB 1948-02-10 / SEX F / MBI SYNZE58F89 / PART A 2013-02-01 / PART B 2013-02-01",
+  "address_proof": "787 Oak St Miami FL 33101"
+ }
+}

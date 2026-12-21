@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Nancy",
+  "last_name": "Johnson",
+  "dob": "1948-11-10",
+  "sex": "M",
+  "mbi": "SYNA4E2UCG",
+  "part_a_eff": "2013-11-01",
+  "part_b_eff": "2013-11-01",
+  "address": "855 Lakeview Dr",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77001",
+  "county": "Harris",
+  "phone": "602-555-0779",
+  "plan_name": "Sunrise Choice PPO",
+  "plan_id": "SYN-H0001-002",
+  "pcp_name": "",
+  "election_type": "SEP",
+  "sep_reason": "PLAN_CONTRACT_ENDED",
+  "election_date": "2026-12-20",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "Please send materials in large print.",
+ "attachments": {
+  "card_text": "JOHNSON NANCY / DOB 1948-11-10 / SEX M / MBI SYNA4E2UCG / PART A 2013-11-01 / PART B 2013-11-01",
+  "address_proof": "855 Lakeview Dr Houston TX 77001"
+ }
+}

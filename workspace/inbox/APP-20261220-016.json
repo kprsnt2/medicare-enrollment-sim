@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Dorothy",
+  "last_name": "Thompson",
+  "dob": "1946-04-11",
+  "sex": "M",
+  "mbi": "SYNDMGCEPA",
+  "part_a_eff": "2011-04-01",
+  "part_b_eff": "2011-04-01",
+  "address": "508 Park Ave",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77003",
+  "county": "Harris",
+  "phone": "713-555-2532",
+  "plan_name": "Sunrise Choice PPO",
+  "plan_id": "SYN-H0001-00X",
+  "pcp_name": "",
+  "election_type": "SEP",
+  "sep_reason": "PLAN_CONTRACT_ENDED",
+  "election_date": "2026-12-20",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "I prefer morning phone calls.",
+ "attachments": {
+  "card_text": "THOMPSON DOROTHY / DOB 1946-04-11 / SEX M / MBI SYNDMGCEPA / PART A 2011-04-01 / PART B 2011-04-01",
+  "address_proof": "508 Park Ave Houston TX 77003"
+ }
+}

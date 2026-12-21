@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-20
+Name: LOPEZ, RICHARD
+DOB: 1934-09-26   Sex: F
+Medicare No: SYNPTANV2N
+Part A effective: 1999-09-01   Part B effective: 1999-09-01
+Address: 522 Lakeview Dr
+City: Austin   State: TX   ZIP: 78701   County: Travis
+Phone: 512-555-0589
+Plan selected: Sunrise Care HMO (SYN-H0001-001)
+PCP: Dr. Neha Kulkarni
+Election: SEP   Sep reason: LOST_EMPLOYER_COVERAGE   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): LOPEZ RICHARD / DOB 1934-09-26 / SEX F / MBI SYNPTANV2N / PART A 1999-09-01 / PART B 1999-09-01
+Attachment B (proof of address): 522 Lakeview Dr Austin TX 78701

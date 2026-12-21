@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Karen",
+  "last_name": "Brown",
+  "dob": "1942-09-25",
+  "sex": "M",
+  "mbi": "SYNAB29Z26",
+  "part_a_eff": "2007-09-01",
+  "part_b_eff": "2007-09-01",
+  "address": "765 Maple Ave",
+  "city": "Chicago",
+  "state": "IL",
+  "zip": "60602",
+  "county": "Cook",
+  "phone": "602-555-5638",
+  "plan_name": "Lakeshore Prime HMO",
+  "plan_id": "SYN-H0002-001",
+  "pcp_name": "Dr. Priya Nair",
+  "election_type": "SEP",
+  "sep_reason": "PLAN_CONTRACT_ENDED",
+  "election_date": "2026-12-20",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "BROWN KAREN / DOB 1942-09-25 / SEX M / MBI SYNAB29Z26 / PART A 2007-09-01 / PART B 2007-09-01",
+  "address_proof": "765 Maple Ave Chicago IL 60602"
+ }
+}

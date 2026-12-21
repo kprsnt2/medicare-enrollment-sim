@@ -1,0 +1,14 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-20
+Name: MOORE, LINDA
+DOB: 1939-07-15   Sex: F
+Medicare No: SYN5GCPX6R
+Part A effective: 2004-07-01   Part B effective: 2004-07-01
+Address: 209 Hill St
+City: Phoenix   State: AZ   ZIP: 85001   County: Maricopa
+Phone: 312-555-9032
+Plan selected: Sunrise Choice PPO (SYN-H0001-002)
+PCP: -
+Election: AEP   Sep reason: -   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: Please send materials in large print.

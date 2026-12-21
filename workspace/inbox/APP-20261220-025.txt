@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-20
+Name: HERNANDEZ, BARBARA
+DOB: 1942-10-04   Sex: M
+Medicare No: SYNNRTSQDE
+Part A effective: 2007-10-01   Part B effective: 2007-10-01
+Address: 752 Cedar Ln
+City: Austin   State: TX   ZIP: 78702   County: Travis
+Phone: 713-555-4790
+Plan selected: Sunrise Choice PPO (SYN-H0001-002)
+PCP: -
+Election: SEP   Sep reason: LOST_EMPLOYER_COVERAGE   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): HERNANDEZ BARBARA / DOB 1942-10-04 / SEX M / MBI SYNNRTSQDE / PART A 2007-10-01 / PART B 2007-10-01
+Attachment B (proof of address): 752 Cedar Ln Austin TX 78702
