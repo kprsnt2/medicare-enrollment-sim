@@ -1,0 +1,14 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-21
+Name: MOORE, JOHN
+DOB: 1953-10-06   Sex: M
+Medicare No: SYN78HQJ7G
+Part A effective: 2018-10-01   Part B effective: 2018-10-01
+Address: 207 Park Ave
+City: Miami   State: FL   ZIP: 33101   County: Miami-Dade
+Phone: 312-555-1239
+Plan selected: Palmetto Gold PPO (SYN-H0003-001)
+PCP: -
+Election: AEP   Sep reason: -   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: I moved to this county last month.

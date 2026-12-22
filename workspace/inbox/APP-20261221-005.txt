@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-21
+Name: MARTINEZ, WILLIAM
+DOB: 1957-08-09   Sex: F
+Medicare No: SYNLTE52FT
+Part A effective: 2022-08-01   Part B effective: 2022-08-01
+Address: 173 Cedar Ln
+City: Phoenix   State: AZ   ZIP: 85001   County: Maricopa
+Phone: 305-555-8860
+Plan selected: Sunrise Choice PPO (SYN-H0001-002)
+PCP: -
+Election: SEP   Sep reason: DUAL_ELIGIBLE   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): MARTINEZ WILLIAM / DOB 1957-08-09 / SEX F / MBI SYNLTE52FT / PART A 2022-08-01 / PART B 2022-08-01
+Attachment B (proof of address): 173 Cedar Ln Phoenix AZ 85001

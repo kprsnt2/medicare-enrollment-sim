@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-21
+Name: THOMAS, HELEN
+DOB: 1931-09-20   Sex: F
+Medicare No: SYNFT2XG8J
+Part A effective: 1996-09-01   Part B effective: 1996-09-01
+Address: 456 Hill St
+City: Miami   State: FL   ZIP: 33102   County: Miami-Dade
+Phone: 512-555-5176
+Plan selected: Palmetto Gold PPO (SYN-H0003-001)
+PCP: -
+Election: SEP   Sep reason: LOST_EMPLOYER_COVERAGE   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): THOMAS HELEN / DOB 1931-09-20 / SEX F / MBI SYNFT2XG8J / PART A 1996-09-01 / PART B 1996-09-01
+Attachment B (proof of address): 456 Hill St Miami FL 33102

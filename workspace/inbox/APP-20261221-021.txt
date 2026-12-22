@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-21
+Name: JOHNSON, LINDA
+DOB: 1950-04-15   Sex: F
+Medicare No: SYNJPU8U3S
+Part A effective: 2015-04-01   Part B effective: 2015-04-01
+Address: 673 Park Ave
+City: Phoenix   State: AZ   ZIP: 33101   County: Maricopa
+Phone: 305-555-1527
+Plan selected: Desert Bloom HMO (SYN-H0003-002)
+PCP: Dr. Sam Ortiz
+Election: SEP   Sep reason: DUAL_ELIGIBLE   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): JOHNSON LINDA / DOB 1950-04-15 / SEX F / MBI SYNJPU8U3S / PART A 2015-04-01 / PART B 2015-04-01
+Attachment B (proof of address): 673 Park Ave Phoenix AZ 85001

@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Mary",
+  "last_name": "Brown",
+  "dob": "1939-10-02",
+  "sex": "M",
+  "mbi": "SYN8BJADED",
+  "part_a_eff": "2004-10-01",
+  "part_b_eff": "2004-10-01",
+  "address": "637 Oak St",
+  "city": "Phoenix",
+  "state": "AZ",
+  "zip": "85002",
+  "county": "Maricopa",
+  "phone": "602-555-2077",
+  "plan_name": "Sunrise Choice PPO",
+  "plan_id": "SYN-H0001-002",
+  "pcp_name": "",
+  "election_type": "SEP",
+  "sep_reason": "DUAL_ELIGIBLE",
+  "election_date": "2026-12-21",
+  "requested_effective_date": "2027-01-01",
+  "signature": "N"
+ },
+ "notes": "Please send materials in large print.",
+ "attachments": {
+  "card_text": "BROWN MARY / DOB 1939-10-02 / SEX M / MBI SYN8BJADED / PART A 2004-10-01 / PART B 2004-10-01",
+  "address_proof": "637 Oak St Phoenix AZ 85002"
+ }
+}

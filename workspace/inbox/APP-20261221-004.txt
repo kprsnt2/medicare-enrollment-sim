@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-21
+Name: JOHNSON, NANCY
+DOB: 1952-02-28   Sex: M
+Medicare No: SYN88L3XWA
+Part A effective: 2017-02-01   Part B effective: 2017-02-01
+Address: 240 Oak St
+City: Austin   State: TX   ZIP: 78702   County: Travis
+Phone: 312-555-2585
+Plan selected: Desert Bloom HMO (SYN-H0003-002)
+PCP: Dr. Joel Park
+Election: SEP   Sep reason: DUAL_ELIGIBLE   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): JOHNSON NANCY / DOB 1952-02-28 / SEX M / MBI SYN88L3XWA / PART A 2017-02-01 / PART B 2017-02-01
+Attachment B (proof of address): 240 Oak St Austin TX 78702

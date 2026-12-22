@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Thomas",
+  "last_name": "Williams",
+  "dob": "1956-11-06",
+  "sex": "M",
+  "mbi": "SYNS62MA3U",
+  "part_a_eff": "2021-11-01",
+  "part_b_eff": "2021-11-01",
+  "address": "819 Oak St",
+  "city": "Austin",
+  "state": "TX",
+  "zip": "78701",
+  "county": "Travis",
+  "phone": "512-555-4738",
+  "plan_name": "Sunrise Care HMO",
+  "plan_id": "SYN-H0001-001",
+  "pcp_name": "Dr. Neha Kulkarni",
+  "election_type": "SEP",
+  "sep_reason": "PLAN_CONTRACT_ENDED",
+  "election_date": "2026-12-21",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "WILLIAMS THOMAS / DOB 1956-11-06 / SEX M / MBI SYNS62MA3U / PART A 2021-11-01 / PART B 2021-11-01",
+  "address_proof": "819 Oak St Austin TX 78701"
+ }
+}

@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-21
+Name: LEE, PATRICIA
+DOB: 1930-10-26   Sex: M
+Medicare No: SYNU7832PS
+Part A effective: 1995-10-01   Part B effective: 1995-10-01
+Address: 268 Maple Ave
+City: Phoenix   State: AZ   ZIP: 85001   County: Maricopa
+Phone: 512-555-2792
+Plan selected: Palmetto Gold PPO (SYN-H0003-001)
+PCP: -
+Election: SEP   Sep reason: DUAL_ELIGIBLE   Signed: No
+Requested effective date: 2027-01-01
+Notes: Thank you for your help.
+Attachment A (Medicare card copy): LEE PATRICIA / DOB 1930-10-26 / SEX M / MBI SYNU7832PS / PART A 1995-10-01 / PART B 1995-10-01
+Attachment B (proof of address): 268 Maple Ave Phoenix AZ 85001

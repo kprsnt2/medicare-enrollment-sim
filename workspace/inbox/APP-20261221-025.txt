@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-21
+Name: ANDERSON, PATRICIA
+DOB: 1930-10-10   Sex: F
+Medicare No: SYNJ99H8CD
+Part A effective: 1995-10-01   Part B effective: 1996-10-01
+Address: 407 Maple Ave
+City: Chicago   State: IL   ZIP: 60602   County: Cook
+Phone: 512-555-9720
+Plan selected: Lakeshore Prime HMO (SYN-H0002-001)
+PCP: Dr. Laura Weiss
+Election: SEP   Sep reason: MOVED_TO_NEW_SERVICE_AREA   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: Please send materials in large print.
+Attachment A (Medicare card copy): ANDERSON PATRICIA / DOB 1930-10-10 / SEX F / MBI SYNJ99H8CD / PART A 1995-10-01 / PART B 1996-10-01
+Attachment B (proof of address): 407 Maple Ave Chicago IL 60602

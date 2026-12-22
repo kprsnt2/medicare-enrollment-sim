@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-21
+Name: JONES, DAVID
+DOB: 1942-01-06   Sex: M
+Medicare No: SYN3424PPY
+Part A effective: 2007-01-01   Part B effective: 2007-01-01
+Address: 283 Cedar Ln
+City: Phoenix   State: AZ   ZIP: 85003   County: Maricopa
+Phone: 312-555-4143
+Plan selected: Palmetto Gold PPO (SYN-H0003-001)
+PCP: -
+Election: SEP   Sep reason: MOVED_TO_NEW_SERVICE_AREA   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): JONES DAVID / DOB 1942-01-06 / SEX M / MBI SYN3424PPY / PART A 2007-01-01 / PART B 2007-01-01
+Attachment B (proof of address): 283 Cedar Ln Phoenix AZ 85003

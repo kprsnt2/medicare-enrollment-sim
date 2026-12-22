@@ -1,0 +1,29 @@
+{
+ "form": {
+  "first_name": "John",
+  "last_name": "Garcia",
+  "dob": "1955-09-27",
+  "sex": "F",
+  "mbi": "SYNHTGGT67",
+  "part_a_eff": "2020-09-01",
+  "part_b_eff": "2020-09-01",
+  "address": "171 Pine Rd",
+  "city": "Chicago",
+  "state": "IL",
+  "zip": "60601",
+  "county": "Cook",
+  "phone": "713-555-5422",
+  "plan_name": "Lakeshore Prime HMO",
+  "plan_id": "SYN-H0002-001",
+  "pcp_name": "Dr. Laura Weiss",
+  "election_type": "SEP",
+  "sep_reason": "PLAN_CONTRACT_ENDED",
+  "election_date": "2026-12-21",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "GARCIA JOHN / DOB 1955-09-27 / SEX F / MBI SYNHTGGT67 / PART A 2020-09-01 / PART B 2020-09-01"
+ }
+}

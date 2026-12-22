@@ -1,0 +1,14 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-21
+Name: MARTIN, KAREN
+DOB: 1947-10-11   Sex: F
+Medicare No: SYNT88MKNF
+Part A effective: 2012-10-01   Part B effective: 2012-10-01
+Address: 871 Cedar Ln
+City: Austin   State: TX   ZIP: 78702   County: Travis
+Phone: 602-555-4088
+Plan selected: Sunrise Care HMO (SYN-H0001-001)
+PCP: Dr. Alan Rao
+Election: AEP   Sep reason: -   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -

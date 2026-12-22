@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "William",
+  "last_name": "Hernandez",
+  "dob": "1954-06-08",
+  "sex": "M",
+  "mbi": "SYN5JAGL5T",
+  "part_a_eff": "2019-06-01",
+  "part_b_eff": "2019-06-01",
+  "address": "656 Hill St",
+  "city": "Austin",
+  "state": "TX",
+  "zip": "78701",
+  "county": "Travis",
+  "phone": "602-555-2198",
+  "plan_name": "Sunrise Care HMO",
+  "plan_id": "SYN-H0001-001",
+  "pcp_name": "Dr. Chris Dyole",
+  "election_type": "SEP",
+  "sep_reason": "DUAL_ELIGIBLE",
+  "election_date": "2026-12-21",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "My regular doctor is Dr. Chris Doyle at the clinic.",
+ "attachments": {
+  "card_text": "HERNANDEZ WILLIAM / DOB 1954-06-08 / SEX M / MBI SYN5JAGL5T / PART A 2019-06-01 / PART B 2019-06-01",
+  "address_proof": "656 Hill St Austin TX 78701"
+ }
+}

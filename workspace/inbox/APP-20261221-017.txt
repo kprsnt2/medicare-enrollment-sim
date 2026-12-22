@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-21
+Name: JACKSON, JOSEPH
+DOB: 1941-12-08   Sex: M
+Medicare No: SYNPDYLSWN
+Part A effective: 2006-12-01   Part B effective: 2006-12-01
+Address: 875 Pine Rd
+City: Chicago   State: IL   ZIP: 60603   County: Cook
+Phone: 305-555-4037
+Plan selected: Lakeshore Prime HMO (SYN-H0002-001)
+PCP: Dr. Priya Niar
+Election: SEP   Sep reason: DUAL_ELIGIBLE   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: My regular doctor is Dr. Priya Nair at the clinic.
+Attachment A (Medicare card copy): JACKSON JOSEPH / DOB 1941-12-08 / SEX M / MBI SYNPDYLSWN / PART A 2006-12-01 / PART B 2006-12-01
+Attachment B (proof of address): 875 Pine Rd Chicago IL 60603
