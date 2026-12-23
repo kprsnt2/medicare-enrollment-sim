@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Charles",
+  "last_name": "Wilson",
+  "dob": "1951-04-15",
+  "sex": "M",
+  "mbi": "SYNY3LC47U",
+  "part_a_eff": "2016-04-01",
+  "part_b_eff": "2016-04-01",
+  "address": "735 Maple Ave",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77002",
+  "county": "Harris",
+  "phone": "305-555-8395",
+  "plan_name": "Sunrise Choice PPO",
+  "plan_id": "SYN-H0001-002",
+  "pcp_name": "",
+  "election_type": "SEP",
+  "sep_reason": "DUAL_ELIGIBLE",
+  "election_date": "2026-12-22",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "I prefer morning phone calls.",
+ "attachments": {
+  "card_text": "WILSON CHARLES / DOB 1951-04-15 / SEX M / MBI SYNY3LC47U / PART A 2016-04-01 / PART B 2016-04-01",
+  "address_proof": "735 Maple Ave Houston TX 77002"
+ }
+}

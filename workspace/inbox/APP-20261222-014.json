@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Susan",
+  "last_name": "Hernadnez",
+  "dob": "1931-10-25",
+  "sex": "F",
+  "mbi": "SYN3JJMGZR",
+  "part_a_eff": "1996-10-01",
+  "part_b_eff": "1996-10-01",
+  "address": "589 Cedar Ln",
+  "city": "Chicago",
+  "state": "IL",
+  "zip": "60603",
+  "county": "Cook",
+  "phone": "312-555-1475",
+  "plan_name": "Lakeshore Prime HMO",
+  "plan_id": "SYN-H0002-001",
+  "pcp_name": "Dr. Laura Weiss",
+  "election_type": "SEP",
+  "sep_reason": "PLAN_CONTRACT_ENDED",
+  "election_date": "2026-12-22",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "HERNADNEZ SUSAN / DOB 1931-10-25 / SEX F / MBI SYN3JJMGZR / PART A 1996-10-01 / PART B 1996-10-01",
+  "address_proof": "589 Cedar Ln Chicago IL 60603"
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Dorothy",
+  "last_name": "Lopez",
+  "dob": "1936-05-08",
+  "sex": "M",
+  "mbi": "SYNX596M78",
+  "part_a_eff": "2001-05-01",
+  "part_b_eff": "2001-05-01",
+  "address": "861 Elm St",
+  "city": "Austin",
+  "state": "TX",
+  "zip": "60603",
+  "county": "Travis",
+  "phone": "312-555-5230",
+  "plan_name": "Sunrise Care HMO",
+  "plan_id": "SYN-H0001-001",
+  "pcp_name": "Dr. Chris Doyle",
+  "election_type": "SEP",
+  "sep_reason": "MOVED_TO_NEW_SERVICE_AREA",
+  "election_date": "2026-12-22",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "LOPEZ DOROTHY / DOB 1936-05-08 / SEX M / MBI SYNX596M78 / PART A 2001-05-01 / PART B 2001-05-01",
+  "address_proof": "861 Elm St Austin TX 78702"
+ }
+}

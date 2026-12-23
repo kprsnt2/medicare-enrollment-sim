@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-22
+Name: WILSON, THOMAS
+DOB: 1930-06-07   Sex: M
+Medicare No: SYN53JW4WJ
+Part A effective: 1995-06-01   Part B effective: 1995-06-01
+Address: 603 Oak St
+City: Austin   State: TX   ZIP: 78703   County: Travis
+Phone: 305-555-1416
+Plan selected: Sunrise Choice PPO (SYN-H0001-002)
+PCP: -
+Election: SEP   Sep reason: DUAL_ELIGIBLE   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): WILSON THOMAS / DOB 1930-06-07 / SEX M / MBI SYN53JW4WJ / PART A 1995-06-01 / PART B 1995-06-01
+Attachment B (proof of address): 603 Oak St Austin TX 78703

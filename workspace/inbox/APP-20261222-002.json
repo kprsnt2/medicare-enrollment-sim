@@ -1,0 +1,29 @@
+{
+ "form": {
+  "first_name": "Barbara",
+  "last_name": "Johnson",
+  "dob": "1947-09-05",
+  "sex": "F",
+  "mbi": "SYNQVKS7QY",
+  "part_a_eff": "2012-09-01",
+  "part_b_eff": "2012-09-01",
+  "address": "832 Pine Rd",
+  "city": "Chicago",
+  "state": "IL",
+  "zip": "60603",
+  "county": "Cook",
+  "phone": "312-555-8960",
+  "plan_name": "Lakeshore Prime HMO",
+  "plan_id": "SYN-H0002-00X",
+  "pcp_name": "Dr. Priya Nair",
+  "election_type": "SEP",
+  "sep_reason": "PLAN_CONTRACT_ENDED",
+  "election_date": "2026-12-22",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "JOHNSON BARBARA / DOB 1947-09-05 / SEX F / MBI SYNQVKS7QY / PART A 2012-09-01 / PART B 2012-09-01"
+ }
+}

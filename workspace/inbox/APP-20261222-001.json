@@ -1,0 +1,29 @@
+{
+ "form": {
+  "first_name": "Patricia",
+  "last_name": "Taylor",
+  "dob": "1937-08-01",
+  "sex": "F",
+  "mbi": "SYNVDRW9TX",
+  "part_a_eff": "2002-08-01",
+  "part_b_eff": "2002-08-01",
+  "address": "278 Oak St",
+  "city": "Chicago",
+  "state": "IL",
+  "zip": "60603",
+  "county": "Cook",
+  "phone": "602-555-6504",
+  "plan_name": "Lakeshore Prime HMO",
+  "plan_id": "SYN-H0002-001",
+  "pcp_name": "Dr. Priya Nair",
+  "election_type": "SEP",
+  "sep_reason": "DUAL_ELIGIBLE",
+  "election_date": "2026-12-22",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "address_proof": "278 Oak St Chicago IL 60603"
+ }
+}

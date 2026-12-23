@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Karen",
+  "last_name": "Martinez",
+  "dob": "1937-08-10",
+  "sex": "M",
+  "mbi": "SYNNN7HCD7",
+  "part_a_eff": "2002-08-01",
+  "part_b_eff": "2002-08-01",
+  "address": "563 Pine Rd",
+  "city": "Chicago",
+  "state": "IL",
+  "zip": "60603",
+  "county": "Cook",
+  "phone": "512-555-7949",
+  "plan_name": "Desert Bloom HMO",
+  "plan_id": "SYN-H0003-002",
+  "pcp_name": "Dr. Sam Ortiz",
+  "election_type": "SEP",
+  "sep_reason": "LOST_EMPLOYER_COVERAGE",
+  "election_date": "2026-12-22",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "MARTINEZ KAREN / DOB 1937-08-10 / SEX M / MBI SYNNN7HCD7 / PART A 2002-08-01 / PART B 2002-08-01",
+  "address_proof": "563 Pine Rd Chicago IL 60603"
+ }
+}

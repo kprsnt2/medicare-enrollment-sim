@@ -1,0 +1,29 @@
+{
+ "form": {
+  "first_name": "John",
+  "last_name": "Miller",
+  "dob": "1931-07-22",
+  "sex": "M",
+  "mbi": "SYNWKWHGF3",
+  "part_a_eff": "1996-07-01",
+  "part_b_eff": "1997-07-01",
+  "address": "191 Park Ave",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77001",
+  "county": "Harris",
+  "phone": "312-555-6240",
+  "plan_name": "Sunrise Choice PPO",
+  "plan_id": "SYN-H0001-002",
+  "pcp_name": "",
+  "election_type": "SEP",
+  "sep_reason": "DUAL_ELIGIBLE",
+  "election_date": "2026-12-22",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "MILLER JOHN / DOB 1931-07-22 / SEX M / MBI SYNWKWHGF3 / PART A 1996-07-01 / PART B 1997-07-01"
+ }
+}

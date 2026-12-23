@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-22
+Name: WILLIAMS, HELEN
+DOB: 1935-05-23   Sex: F
+Medicare No: SYNFC6WK3X
+Part A effective: 2000-05-01   Part B effective: 2000-05-01
+Address: 499 Hill St
+City: Phoenix   State: AZ   ZIP: 85001   County: Maricopa
+Phone: 512-555-5398
+Plan selected: Desert Bloom HMO (SYN-H0003-002)
+PCP: Dr. Sam Ortiz
+Election: SEP   Sep reason: LOST_EMPLOYER_COVERAGE   Signed: Yes
+Requested effective date: 2026-12-01
+Notes: -
+Attachment A (Medicare card copy): WILLIAMS HELEN / DOB 1935-05-23 / SEX F / MBI SYNFC6WK3X / PART A 2000-05-01 / PART B 2000-05-01
+Attachment B (proof of address): 499 Hill St Phoenix AZ 85001

@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "David",
+  "last_name": "Davis",
+  "dob": "1955-01-10",
+  "sex": "M",
+  "mbi": "SYN6CRKRL2",
+  "part_a_eff": "2020-01-01",
+  "part_b_eff": "2020-01-01",
+  "address": "522 Pine Rd",
+  "city": "Austin",
+  "state": "TX",
+  "zip": "78702",
+  "county": "Travis",
+  "phone": "512-555-8949",
+  "plan_name": "Sunrise Choice PPO",
+  "plan_id": "SYN-H0001-002",
+  "pcp_name": "",
+  "election_type": "SEP",
+  "sep_reason": "MOVED_TO_NEW_SERVICE_AREA",
+  "election_date": "2026-12-22",
+  "requested_effective_date": "2026-12-01",
+  "signature": "Y"
+ },
+ "notes": "I prefer morning phone calls.",
+ "attachments": {
+  "card_text": "DAVIS DAVID / DOB 1955-01-10 / SEX M / MBI SYN6CRKRL2 / PART A 2020-01-01 / PART B 2020-01-01",
+  "address_proof": "522 Pine Rd Austin TX 78702"
+ }
+}

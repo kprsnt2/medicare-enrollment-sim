@@ -1,0 +1,15 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-22
+Name: TAYLOR, JOSEPH
+DOB: 1961-10-28   Sex: F
+Medicare No: SYNRHDS5TL
+Part A effective: 2026-10-01   Part B effective: 2027-10-01
+Address: 393 Cedar Ln
+City: Chicago   State: IL   ZIP: 60603   County: Cook
+Phone: 305-555-7739
+Plan selected: Lakeshore Prime HMO (SYN-H0002-001)
+PCP: Dr. Tom Becker
+Election: IEP   Sep reason: -   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment B (proof of address): 393 Cedar Ln Chicago IL 60603

@@ -1,0 +1,29 @@
+{
+ "form": {
+  "first_name": "James",
+  "last_name": "Lopez",
+  "dob": "1947-03-14",
+  "sex": "M",
+  "mbi": "SYNXF2RR35",
+  "part_a_eff": "2012-03-01",
+  "part_b_eff": "2012-03-01",
+  "address": "694 Park Ave",
+  "city": "Chicago",
+  "state": "IL",
+  "zip": "60602",
+  "county": "Cook",
+  "phone": "312-555-4444",
+  "plan_name": "Sunrise Care HMO",
+  "plan_id": "SYN-H0001-001",
+  "pcp_name": "Dr. Neha Kulkarni",
+  "election_type": "SEP",
+  "sep_reason": "LOST_EMPLOYER_COVERAGE",
+  "election_date": "2026-12-22",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "address_proof": "694 Park Ave Chicago IL 60602"
+ }
+}

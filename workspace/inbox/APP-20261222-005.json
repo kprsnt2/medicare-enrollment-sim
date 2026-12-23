@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Barbara",
+  "last_name": "Thompson",
+  "dob": "1946-02-09",
+  "sex": "F",
+  "mbi": "SYN7YLSQKK",
+  "part_a_eff": "2011-02-01",
+  "part_b_eff": "2011-02-01",
+  "address": "480 Maple Ave",
+  "city": "Austin",
+  "state": "TX",
+  "zip": "78702",
+  "county": "Travis",
+  "phone": "713-555-5732",
+  "plan_name": "Sunrise Care HMO",
+  "plan_id": "SYN-H0001-00X",
+  "pcp_name": "Dr. Alan Rao",
+  "election_type": "SEP",
+  "sep_reason": "MOVED_TO_NEW_SERVICE_AREA",
+  "election_date": "2026-12-22",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "I prefer morning phone calls.",
+ "attachments": {
+  "card_text": "THOMPSON BARBARA / DOB 1946-02-09 / SEX F / MBI SYN7YLSQKK / PART A 2011-02-01 / PART B 2011-02-01",
+  "address_proof": "480 Maple Ave Austin TX 78702"
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "form": {
+  "first_name": "James",
+  "last_name": "Jackson",
+  "dob": "1934-10-20",
+  "sex": "M",
+  "mbi": "SYNJD6P7FQ",
+  "part_a_eff": "1999-10-01",
+  "part_b_eff": "1999-10-01",
+  "address": "162 Park Ave",
+  "city": "Chicago",
+  "state": "IL",
+  "zip": "60602",
+  "county": "Cook",
+  "phone": "312-555-0921",
+  "plan_name": "Lakeshore Prime HMO",
+  "plan_id": "SYN-H0002-001",
+  "pcp_name": "Dr. Laura Weiss",
+  "election_type": "SEP",
+  "sep_reason": "PLAN_CONTRACT_ENDED",
+  "election_date": "2026-12-22",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "address_proof": "162 Park Ave Chicago IL 60602"
+ }
+}

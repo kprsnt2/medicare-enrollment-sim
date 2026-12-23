@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "William",
+  "last_name": "Johnson",
+  "dob": "1955-04-14",
+  "sex": "M",
+  "mbi": "SYN4YSTNZY",
+  "part_a_eff": "2020-04-01",
+  "part_b_eff": "2020-04-01",
+  "address": "348 Maple Ave",
+  "city": "Phoenix",
+  "state": "AZ",
+  "zip": "85002",
+  "county": "Maricopa",
+  "phone": "312-555-4717",
+  "plan_name": "Desert Bloom HMO",
+  "plan_id": "SYN-H0003-002",
+  "pcp_name": "Dr. Sam Ortiz",
+  "election_type": "SEP",
+  "sep_reason": "DUAL_ELIGIBLE",
+  "election_date": "2026-12-22",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "JOHNSON WILLIAM / DOB 1955-04-14 / SEX M / MBI SYN4YSTNZY / PART A 2020-04-01 / PART B 2020-04-01",
+  "address_proof": "348 Maple Ave Phoenix AZ 85002"
+ }
+}

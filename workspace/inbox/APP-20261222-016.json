@@ -1,0 +1,29 @@
+{
+ "form": {
+  "first_name": "Michael",
+  "last_name": "Wilson",
+  "dob": "1954-02-09",
+  "sex": "M",
+  "mbi": "SYNCUEPUV3",
+  "part_a_eff": "2019-02-01",
+  "part_b_eff": "2019-02-01",
+  "address": "857 Lakeview Dr",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "33102",
+  "county": "Miami-Dade",
+  "phone": "312-555-0041",
+  "plan_name": "Palmetto Gold PPO",
+  "plan_id": "SYN-H0003-001",
+  "pcp_name": "",
+  "election_type": "SEP",
+  "sep_reason": "LOST_EMPLOYER_COVERAGE",
+  "election_date": "2026-12-22",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "address_proof": "857 Lakeview Dr Miami FL 33102"
+ }
+}
