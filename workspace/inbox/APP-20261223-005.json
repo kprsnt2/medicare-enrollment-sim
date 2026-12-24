@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Karen",
+  "last_name": "Moore",
+  "dob": "1958-05-09",
+  "sex": "F",
+  "mbi": "SYNK39YU58",
+  "part_a_eff": "2023-05-01",
+  "part_b_eff": "2024-05-01",
+  "address": "449 Hill St",
+  "city": "Chicago",
+  "state": "IL",
+  "zip": "60603",
+  "county": "Cook",
+  "phone": "602-555-3136",
+  "plan_name": "Lakeshore Prime HMO",
+  "plan_id": "SYN-H0002-001",
+  "pcp_name": "Dr. Priya Nair",
+  "election_type": "SEP",
+  "sep_reason": "DUAL_ELIGIBLE",
+  "election_date": "2026-12-23",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "MOORE KAREN / DOB 1958-05-09 / SEX F / MBI SYNK39YU58 / PART A 2023-05-01 / PART B 2024-05-01",
+  "address_proof": "449 Hill St Chicago IL 60603"
+ }
+}

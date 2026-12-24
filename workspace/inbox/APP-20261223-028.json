@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Richard",
+  "last_name": "Thompson",
+  "dob": "1942-11-19",
+  "sex": "M",
+  "mbi": "SYN7V9FKQ6",
+  "part_a_eff": "2007-11-01",
+  "part_b_eff": "2007-11-01",
+  "address": "843 Cedar Ln",
+  "city": "Phoenix",
+  "state": "AZ",
+  "zip": "85003",
+  "county": "Maricopa",
+  "phone": "713-555-1962",
+  "plan_name": "Sunrise Choice PPO",
+  "plan_id": "SYN-H0001-002",
+  "pcp_name": "",
+  "election_type": "SEP",
+  "sep_reason": "PLAN_CONTRACT_ENDED",
+  "election_date": "2026-12-23",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "THOMPSON RICHARD / DOB 1942-11-19 / SEX M / MBI SYN7V9FKQ6 / PART A 2007-11-01 / PART B 2007-11-01",
+  "address_proof": "843 Cedar Ln Phoenix AZ 85003"
+ }
+}

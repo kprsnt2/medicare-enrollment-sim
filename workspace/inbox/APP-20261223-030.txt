@@ -1,0 +1,15 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-23
+Name: JACKSON, MICHAEL
+DOB: 1942-03-20   Sex: F
+Medicare No: SYNQX8CM7A
+Part A effective: 2007-03-01   Part B effective: 2007-03-01
+Address: 385 Park Ave
+City: Chicago   State: IL   ZIP: 60601   County: Cook
+Phone: 512-555-8548
+Plan selected: Lakeshore Prime HMO (SYN-H0002-001)
+PCP: Dr. Laura Weiss
+Election: SEP   Sep reason: MOVED_TO_NEW_SERVICE_AREA   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: I prefer morning phone calls.
+Attachment B (proof of address): 385 Park Ave Chicago IL 60601

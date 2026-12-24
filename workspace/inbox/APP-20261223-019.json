@@ -1,0 +1,29 @@
+{
+ "form": {
+  "first_name": "William",
+  "last_name": "Martin",
+  "dob": "1961-12-06",
+  "sex": "M",
+  "mbi": "SYNADSHEV7",
+  "part_a_eff": "2026-12-01",
+  "part_b_eff": "2026-12-01",
+  "address": "364 Park Ave",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "33101",
+  "county": "Miami-Dade",
+  "phone": "602-555-3123",
+  "plan_name": "Palmetto Gold PPO",
+  "plan_id": "SYN-H0003-001",
+  "pcp_name": "",
+  "election_type": "IEP",
+  "sep_reason": "",
+  "election_date": "2026-12-23",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "MARTIN WILLIAM / DOB 1961-12-06 / SEX M / MBI SYNADSHEV7 / PART A 2026-12-01 / PART B 2026-12-01"
+ }
+}

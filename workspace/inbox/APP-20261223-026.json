@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Charles",
+  "last_name": "Brown",
+  "dob": "1951-07-06",
+  "sex": "M",
+  "mbi": "SYN7A8LSM2",
+  "part_a_eff": "2016-07-01",
+  "part_b_eff": "2016-07-01",
+  "address": "195 Hill St",
+  "city": "Phoenix",
+  "state": "AZ",
+  "zip": "85003",
+  "county": "Maricopa",
+  "phone": "305-555-4436",
+  "plan_name": "Palmetto Gold PPO",
+  "plan_id": "SYN-H0003-00X",
+  "pcp_name": "",
+  "election_type": "SEP",
+  "sep_reason": "PLAN_CONTRACT_ENDED",
+  "election_date": "2026-12-23",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "BROWN CHARLES / DOB 1951-07-06 / SEX M / MBI SYN7A8LSM2 / PART A 2016-07-01 / PART B 2016-07-01",
+  "address_proof": "195 Hill St Phoenix AZ 85003"
+ }
+}

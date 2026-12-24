@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "James",
+  "last_name": "Jones",
+  "dob": "1950-02-02",
+  "sex": "F",
+  "mbi": "SYNFUDLPZ8",
+  "part_a_eff": "2015-02-01",
+  "part_b_eff": "2015-02-01",
+  "address": "324 Hill St",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "33102",
+  "county": "Miami-Dade",
+  "phone": "602-555-0057",
+  "plan_name": "Palmetto Gold PPO",
+  "plan_id": "SYN-H0003-001",
+  "pcp_name": "",
+  "election_type": "SEP",
+  "sep_reason": "DUAL_ELIGIBLE",
+  "election_date": "2026-12-23",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "I prefer morning phone calls.",
+ "attachments": {
+  "card_text": "JONES JAMES / DOB 1950-02-02 / SEX F / MBI SYNFUDLPZ8 / PART A 2015-02-01 / PART B 2015-02-01",
+  "address_proof": "324 Hill St Miami FL 33102"
+ }
+}

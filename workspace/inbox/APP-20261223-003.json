@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Patricia",
+  "last_name": "Thomas",
+  "dob": "1951-01-12",
+  "sex": "M",
+  "mbi": "SYNL8T77SY",
+  "part_a_eff": "2016-01-01",
+  "part_b_eff": "2016-01-01",
+  "address": "148 Pine Rd",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77002",
+  "county": "Harris",
+  "phone": "312-555-0445",
+  "plan_name": "Sunrise Choice PPO",
+  "plan_id": "SYN-H0001-002",
+  "pcp_name": "",
+  "election_type": "SEP",
+  "sep_reason": "PLAN_CONTRACT_ENDED",
+  "election_date": "2026-12-23",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "THOMAS PATRICIA / DOB 1951-01-12 / SEX M / MBI SYNL8T77SY / PART A 2016-01-01 / PART B 2016-01-01",
+  "address_proof": "148 Pine Rd Houston TX 77002"
+ }
+}

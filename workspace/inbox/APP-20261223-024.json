@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Mary",
+  "last_name": "Thomas",
+  "dob": "1962-02-22",
+  "sex": "M",
+  "mbi": "SYNT47U22E",
+  "part_a_eff": "2027-02-01",
+  "part_b_eff": "2027-02-01",
+  "address": "73 Oak St",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "33103",
+  "county": "Miami-Dade",
+  "phone": "512-555-8114",
+  "plan_name": "Lakeshore Prime HMO",
+  "plan_id": "SYN-H0002-001",
+  "pcp_name": "Dr. Tom Becker",
+  "election_type": "IEP",
+  "sep_reason": "",
+  "election_date": "2026-12-23",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "THOMAS MARY / DOB 1962-02-22 / SEX M / MBI SYNT47U22E / PART A 2027-02-01 / PART B 2027-02-01",
+  "address_proof": "73 Oak St Miami FL 33103"
+ }
+}

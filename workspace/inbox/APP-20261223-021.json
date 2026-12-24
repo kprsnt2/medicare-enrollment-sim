@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Helen",
+  "last_name": "Thompson",
+  "dob": "1942-08-20",
+  "sex": "F",
+  "mbi": "SYN7J88CAN",
+  "part_a_eff": "2007-08-01",
+  "part_b_eff": "2007-08-01",
+  "address": "72 Hill St",
+  "city": "Phoenix",
+  "state": "AZ",
+  "zip": "85001",
+  "county": "Maricopa",
+  "phone": "602-555-6843",
+  "plan_name": "Desert Bloom HMO",
+  "plan_id": "SYN-H0003-002",
+  "pcp_name": "Dr. Sam Ortiz",
+  "election_type": "SEP",
+  "sep_reason": "MOVED_TO_NEW_SERVICE_AREA",
+  "election_date": "2026-12-23",
+  "requested_effective_date": "2027-01-01",
+  "signature": "N"
+ },
+ "notes": "Please send materials in large print.",
+ "attachments": {
+  "card_text": "THOMPSON HELEN / DOB 1942-08-20 / SEX F / MBI SYN7J88CAN / PART A 2007-08-01 / PART B 2007-08-01",
+  "address_proof": "72 Hill St Phoenix AZ 85001"
+ }
+}
