@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-24
+Name: IWLLIAMS, HELEN
+DOB: 1931-09-18   Sex: M
+Medicare No: SYNMXZLFGT
+Part A effective: 1996-09-01   Part B effective: 1996-09-01
+Address: 751 Elm St
+City: Austin   State: TX   ZIP: 78701   County: Travis
+Phone: 305-555-9614
+Plan selected: Sunrise Choice PPO (SYN-H0001-002)
+PCP: -
+Election: SEP   Sep reason: DUAL_ELIGIBLE   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): IWLLIAMS HELEN / DOB 1931-09-18 / SEX M / MBI SYNMXZLFGT / PART A 1996-09-01 / PART B 1996-09-01
+Attachment B (proof of address): 751 Elm St Austin TX 78701

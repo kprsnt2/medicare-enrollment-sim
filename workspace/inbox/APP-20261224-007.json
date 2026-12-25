@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Patricia",
+  "last_name": "Thompson",
+  "dob": "1961-12-22",
+  "sex": "F",
+  "mbi": "SYNX58WEZP",
+  "part_a_eff": "2026-12-01",
+  "part_b_eff": "2026-12-01",
+  "address": "411 Park Ave",
+  "city": "Phoenix",
+  "state": "AZ",
+  "zip": "85001",
+  "county": "Maricopa",
+  "phone": "713-555-3357",
+  "plan_name": "Palmetto Gold PPO",
+  "plan_id": "SYN-H0003-001",
+  "pcp_name": "",
+  "election_type": "IEP",
+  "sep_reason": "",
+  "election_date": "2026-12-24",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "THOMPSON PATRICIA / DOB 1961-12-22 / SEX F / MBI SYNX58WEZP / PART A 2026-12-01 / PART B 2026-12-01",
+  "address_proof": "411 Park Ave Phoenix AZ 85001"
+ }
+}

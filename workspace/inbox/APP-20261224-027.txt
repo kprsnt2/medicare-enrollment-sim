@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-24
+Name: BROWN, LINDA
+DOB: 1930-09-14   Sex: F
+Medicare No: SYNC4JEA46
+Part A effective: 1995-09-01   Part B effective: 1995-09-01
+Address: 793 Hill St
+City: Austin   State: TX   ZIP: 78701   County: Travis
+Phone: 602-555-7861
+Plan selected: Sunrise Care HMO (SYN-H0001-001)
+PCP: Dr. Maya yIer
+Election: SEP   Sep reason: LOST_EMPLOYER_COVERAGE   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: My regular doctor is Dr. Maya Iyer at the clinic.
+Attachment A (Medicare card copy): BROWN LINDA / DOB 1930-09-14 / SEX F / MBI SYNC4JEA46 / PART A 1995-09-01 / PART B 1995-09-01
+Attachment B (proof of address): 793 Hill St Austin TX 78701

@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-24
+Name: JACKSON, LINDA
+DOB: 1962-01-18   Sex: F
+Medicare No: SYNND4HBK8
+Part A effective: 2027-01-01   Part B effective: 2027-01-01
+Address: 708 Oak St
+City: Miami   State: FL   ZIP: 33103   County: Miami-Dade
+Phone: 602-555-7159
+Plan selected: Palmetto Gold PPO (SYN-H0003-001)
+PCP: -
+Election: IEP   Sep reason: -   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): JACKSON LINDA / DOB 1962-01-18 / SEX F / MBI SYNND4HBK8 / PART A 2027-01-01 / PART B 2027-01-01
+Attachment B (proof of address): 708 Oak St Miami FL 33103

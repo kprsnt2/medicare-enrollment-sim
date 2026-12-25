@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-24
+Name: JONES, RICHARD
+DOB: 1952-06-13   Sex: M
+Medicare No: SYNQC43H7B
+Part A effective: 2017-06-01   Part B effective: 2017-06-01
+Address: 470 Oak St
+City: Chicago   State: IL   ZIP: 60602   County: Cook
+Phone: 305-555-7707
+Plan selected: Lakeshore Prime HMO (SYN-H0002-001)
+PCP: Dr. Laura Weiss
+Election: SEP   Sep reason: DUAL_ELIGIBLE   Signed: No
+Requested effective date: 2027-01-01
+Notes: I prefer morning phone calls.
+Attachment A (Medicare card copy): JONES RICHARD / DOB 1952-06-13 / SEX M / MBI SYNQC43H7B / PART A 2017-06-01 / PART B 2017-06-01
+Attachment B (proof of address): 470 Oak St Chicago IL 60602

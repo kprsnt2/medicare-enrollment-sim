@@ -1,0 +1,65 @@
+{
+ "advisory_llm_review": [
+  {
+   "case_id": "APP-20261224-015",
+   "dropped_unreferenced": 0,
+   "findings": [],
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "APP-20261224-004",
+   "dropped_unreferenced": 0,
+   "findings": [],
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "APP-20261224-005",
+   "dropped_unreferenced": 0,
+   "findings": [],
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "APP-20261224-016",
+   "dropped_unreferenced": 0,
+   "findings": [
+    {
+     "event_seqs": [
+      18902
+     ],
+     "severity": "S2",
+     "text": "The requested_effective_date was changed from 2026-12-01 to 2027-01-01 without any quoted documentary evidence in the fix_applied event; the event shows empty evidence, so the change is unsupported by the provided source text."
+    }
+   ],
+   "verdict": "FAIL"
+  },
+  {
+   "case_id": "APP-20261224-018",
+   "dropped_unreferenced": 0,
+   "findings": [
+    {
+     "event_seqs": [
+      18857,
+      18937,
+      18938
+     ],
+     "severity": "S3",
+     "text": "The requested_effective_date was changed from 2026-12-01 to 2027-01-01 without any quoted supporting evidence from the application or attachments. The resolver cites a derived rule and CMS rejection, but the applied fix records empty evidence."
+    }
+   ],
+   "verdict": "FAIL"
+  },
+  {
+   "case_id": "APP-20261224-020",
+   "dropped_unreferenced": 0,
+   "findings": [],
+   "verdict": "PASS"
+  }
+ ],
+ "cases_checked": 2020,
+ "findings": [],
+ "ledger_entries": 19026,
+ "ledger_ok": true,
+ "s1": 0,
+ "s2": 0,
+ "sim_date": "2026-12-24"
+}

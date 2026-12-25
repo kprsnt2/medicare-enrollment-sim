@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Robert",
+  "last_name": "Miller",
+  "dob": "1938-04-14",
+  "sex": "F",
+  "mbi": "SYN64ZRQUR",
+  "part_a_eff": "2003-04-01",
+  "part_b_eff": "2003-04-01",
+  "address": "885 Pine Rd",
+  "city": "Phoenix",
+  "state": "AZ",
+  "zip": "85002",
+  "county": "Maricopa",
+  "phone": "713-555-7117",
+  "plan_name": "Desert Bloom HMO",
+  "plan_id": "SYN-H0003-002",
+  "pcp_name": "Dr. Sam Ortiz",
+  "election_type": "SEP",
+  "sep_reason": "DUAL_ELIGIBLE",
+  "election_date": "2026-12-24",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "MILLER ROBERT / DOB 1938-04-14 / SEX F / MBI SYN64ZRQUR / PART A 2003-04-01 / PART B 2003-04-01",
+  "address_proof": "885 Pine Rd Phoenix AZ 85002"
+ }
+}

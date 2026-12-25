@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-24
+Name: HERNANDEZ, ROBERT
+DOB: 1944-09-19   Sex: F
+Medicare No: SYNF5B4DJE
+Part A effective: 2009-09-01   Part B effective: 2009-09-01
+Address: 563 Elm St
+City: Houston   State: TX   ZIP: 77001   County: Harris
+Phone: 312-555-8632
+Plan selected: Sunrise Care HMO (SYN-H0001-001)
+PCP: Dr. Maya Iyer
+Election: SEP   Sep reason: MOVED_TO_NEW_SERVICE_AREA   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): HERNANDEZ ROBERT / DOB 1944-09-19 / SEX F / MBI SYNF5B4DJE / PART A 2009-09-01 / PART B 2009-09-01
+Attachment B (proof of address): 563 Elm St Houston TX 77001

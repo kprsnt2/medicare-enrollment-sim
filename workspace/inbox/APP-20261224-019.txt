@@ -1,0 +1,15 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-24
+Name: LEE, WILLIAM
+DOB: 1940-01-27   Sex: F
+Medicare No: SYNCJTLXUC
+Part A effective: 2005-01-01   Part B effective: 2005-01-01
+Address: 151 Oak St
+City: Phoenix   State: AZ   ZIP: 85002   County: Maricopa
+Phone: 312-555-0049
+Plan selected: Palmetto Gold PPO (SYN-H0003-001)
+PCP: -
+Election: SEP   Sep reason: MOVED_TO_NEW_SERVICE_AREA   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment B (proof of address): 151 Oak St Phoenix AZ 85002

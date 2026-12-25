@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Joseph",
+  "last_name": "Taylor",
+  "dob": "1954-06-19",
+  "sex": "F",
+  "mbi": "SYN3FGZFJU",
+  "part_a_eff": "2019-06-01",
+  "part_b_eff": "2019-06-01",
+  "address": "321 Cedar Ln",
+  "city": "Austin",
+  "state": "TX",
+  "zip": "78702",
+  "county": "Travis",
+  "phone": "312-555-2348",
+  "plan_name": "Sunrise Care HMO",
+  "plan_id": "SYN-H0001-00X",
+  "pcp_name": "Dr. Neha Kulkarni",
+  "election_type": "SEP",
+  "sep_reason": "PLAN_CONTRACT_ENDED",
+  "election_date": "2026-12-24",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "Thank you for your help.",
+ "attachments": {
+  "card_text": "TAYLOR JOSEPH / DOB 1954-06-19 / SEX F / MBI SYN3FGZFJU / PART A 2019-06-01 / PART B 2019-06-01",
+  "address_proof": "321 Cedar Ln Austin TX 78702"
+ }
+}

@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-24
+Name: DAVIS, NANCY
+DOB: 1954-06-13   Sex: M
+Medicare No: SYNKXQPLRB
+Part A effective: 2019-06-01   Part B effective: 2019-06-01
+Address: 469 Elm St
+City: Phoenix   State: AZ   ZIP: 85001   County: Maricopa
+Phone: 512-555-5041
+Plan selected: Sunrise Choice PPO (SYN-H0001-002)
+PCP: -
+Election: AEP   Sep reason: -   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: I moved to this county last month.
+Attachment A (Medicare card copy): DAVIS NANCY / DOB 1954-06-13 / SEX M / MBI SYNKXQPLRB / PART A 2019-06-01 / PART B 2019-06-01
+Attachment B (proof of address): 469 Elm St Phoenix AZ 85001

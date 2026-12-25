@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Karen",
+  "last_name": "Williams",
+  "dob": "1932-04-09",
+  "sex": "M",
+  "mbi": "SYN5U7HB4N",
+  "part_a_eff": "1997-04-01",
+  "part_b_eff": "1997-04-01",
+  "address": "204 Oak St",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "85002",
+  "county": "Miami-Dade",
+  "phone": "305-555-7931",
+  "plan_name": "Palmetto Gold PPO",
+  "plan_id": "SYN-H0003-001",
+  "pcp_name": "",
+  "election_type": "SEP",
+  "sep_reason": "MOVED_TO_NEW_SERVICE_AREA",
+  "election_date": "2026-12-24",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "WILLIAMS KAREN / DOB 1932-04-09 / SEX M / MBI SYN5U7HB4N / PART A 1997-04-01 / PART B 1997-04-01",
+  "address_proof": "204 Oak St Miami FL 33103"
+ }
+}

@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-24
+Name: DAVIS, MICHAEL
+DOB: 1936-03-21   Sex: M
+Medicare No: SYNLNSN78D
+Part A effective: 2001-03-01   Part B effective: 2001-03-01
+Address: 321 Lakeview Dr
+City: Chicago   State: IL   ZIP: 60603   County: Cook
+Phone: 305-555-8390
+Plan selected: Palmetto Gold PPO (SYN-H0003-001)
+PCP: -
+Election: SEP   Sep reason: LOST_EMPLOYER_COVERAGE   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): DAVIS MICHAEL / DOB 1936-03-21 / SEX M / MBI SYNLNSN78D / PART A 2001-03-01 / PART B 2001-03-01
+Attachment B (proof of address): 321 Lakeview Dr Chicago IL 60603
