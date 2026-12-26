@@ -1,0 +1,14 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-25
+Name: JACKSON, NANCY
+DOB: 1943-01-23   Sex: F
+Medicare No: SYN9NLF73P
+Part A effective: 2008-01-01   Part B effective: 2008-01-01
+Address: 277 Oak St
+City: Phoenix   State: AZ   ZIP: 85001   County: Maricopa
+Phone: 713-555-2225
+Plan selected: Desert Bloom HMO (SYN-H0003-002)
+PCP: Dr. Hana Kim
+Election: SEP   Sep reason: MOVED_TO_NEW_SERVICE_AREA   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -

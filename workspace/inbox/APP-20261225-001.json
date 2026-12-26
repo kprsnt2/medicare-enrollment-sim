@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Betty",
+  "last_name": "Taylor",
+  "dob": "1938-09-01",
+  "sex": "F",
+  "mbi": "SYNLF6JQQL",
+  "part_a_eff": "2003-09-01",
+  "part_b_eff": "2003-09-01",
+  "address": "363 Maple Ave",
+  "city": "Austin",
+  "state": "TX",
+  "zip": "78703",
+  "county": "Travis",
+  "phone": "312-555-1416",
+  "plan_name": "Sunrise Care HMO",
+  "plan_id": "SYN-H0001-001",
+  "pcp_name": "Dr. Alan Rao",
+  "election_type": "SEP",
+  "sep_reason": "LOST_EMPLOYER_COVERAGE",
+  "election_date": "2026-12-25",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "TAYLOR BETTY / DOB 1938-09-01 / SEX F / MBI SYNLF6JQQL / PART A 2003-09-01 / PART B 2003-09-01",
+  "address_proof": "363 Maple Ave Austin TX 78703"
+ }
+}

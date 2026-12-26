@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Karen",
+  "last_name": "Jackson",
+  "dob": "1953-12-24",
+  "sex": "F",
+  "mbi": "SYNPYR2FG3",
+  "part_a_eff": "2018-12-01",
+  "part_b_eff": "2018-12-01",
+  "address": "93 Cedar Ln",
+  "city": "Austin",
+  "state": "TX",
+  "zip": "78703",
+  "county": "Travis",
+  "phone": "312-555-3093",
+  "plan_name": "Sunrise Care HMO",
+  "plan_id": "SYN-H0001-001",
+  "pcp_name": "Dr. Alan Rao",
+  "election_type": "SEP",
+  "sep_reason": "DUAL_ELIGIBLE",
+  "election_date": "2026-12-25",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "JACKSON KAREN / DOB 1953-12-24 / SEX F / MBI SYNPYR2FG3 / PART A 2018-12-01 / PART B 2018-12-01",
+  "address_proof": "93 Cedar Ln Austin TX 78703"
+ }
+}

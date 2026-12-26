@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Patricia",
+  "last_name": "Johnson",
+  "dob": "1946-04-22",
+  "sex": "F",
+  "mbi": "SYNR2SFWXD",
+  "part_a_eff": "2011-04-01",
+  "part_b_eff": "2011-04-01",
+  "address": "33 Oak St",
+  "city": "Austin",
+  "state": "TX",
+  "zip": "78703",
+  "county": "Travis",
+  "phone": "512-555-7655",
+  "plan_name": "Sunrise Care HMO",
+  "plan_id": "SYN-H0001-001",
+  "pcp_name": "Dr. Alan Rao",
+  "election_type": "SEP",
+  "sep_reason": "PLAN_CONTRACT_ENDED",
+  "election_date": "2026-12-25",
+  "requested_effective_date": "2027-01-01",
+  "signature": "N"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "JOHNSON PATRICIA / DOB 1946-04-22 / SEX F / MBI SYNR2SFWXD / PART A 2011-04-01 / PART B 2011-04-01",
+  "address_proof": "33 Oak St Austin TX 78703"
+ }
+}

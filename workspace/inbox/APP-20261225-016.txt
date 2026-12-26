@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-25
+Name: WILSON, ROBERT
+DOB: 1939-01-16   Sex: F
+Medicare No: SYN9ALKJBS
+Part A effective: 2004-01-01   Part B effective: 2004-01-01
+Address: 108 Maple Ave
+City: Chicago   State: IL   ZIP: 60603   County: Cook
+Phone: 602-555-7283
+Plan selected: Lakeshore Prime HMO (SYN-H0002-001)
+PCP: Dr. Priya Nair
+Election: SEP   Sep reason: LOST_EMPLOYER_COVERAGE   Signed: No
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): WILSON ROBERT / DOB 1939-01-16 / SEX F / MBI SYN9ALKJBS / PART A 2004-01-01 / PART B 2004-01-01
+Attachment B (proof of address): 108 Maple Ave Chicago IL 60603

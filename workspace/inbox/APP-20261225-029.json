@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Thomas",
+  "last_name": "Garcia",
+  "dob": "1950-12-08",
+  "sex": "M",
+  "mbi": "SYNL3HCJ2H",
+  "part_a_eff": "2015-12-01",
+  "part_b_eff": "2015-12-01",
+  "address": "68 Pine Rd",
+  "city": "Chicago",
+  "state": "IL",
+  "zip": "60603",
+  "county": "Cook",
+  "phone": "305-555-2545",
+  "plan_name": "Desert Bloom HMO",
+  "plan_id": "SYN-H0003-002",
+  "pcp_name": "Dr. Joel Park",
+  "election_type": "SEP",
+  "sep_reason": "MOVED_TO_NEW_SERVICE_AREA",
+  "election_date": "2026-12-25",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "GARCIA THOMAS / DOB 1950-12-08 / SEX M / MBI SYNL3HCJ2H / PART A 2015-12-01 / PART B 2015-12-01",
+  "address_proof": "68 Pine Rd Chicago IL 60603"
+ }
+}

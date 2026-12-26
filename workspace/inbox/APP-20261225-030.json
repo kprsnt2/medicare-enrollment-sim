@@ -1,0 +1,29 @@
+{
+ "form": {
+  "first_name": "Nancy",
+  "last_name": "Lopez",
+  "dob": "1952-11-07",
+  "sex": "M",
+  "mbi": "SYNKAT7GUX",
+  "part_a_eff": "2017-11-01",
+  "part_b_eff": "2017-11-01",
+  "address": "765 Lakeview Dr",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "33102",
+  "county": "Miami-Dade",
+  "phone": "512-555-8436",
+  "plan_name": "Palmetto Gold PPO",
+  "plan_id": "SYN-H0003-001",
+  "pcp_name": "",
+  "election_type": "SEP",
+  "sep_reason": "PLAN_CONTRACT_ENDED",
+  "election_date": "2026-12-25",
+  "requested_effective_date": "2027-01-01",
+  "signature": "N"
+ },
+ "notes": "",
+ "attachments": {
+  "address_proof": "765 Lakeview Dr Miami FL 33102"
+ }
+}

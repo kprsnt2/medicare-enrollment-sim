@@ -1,0 +1,15 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-25
+Name: BROWN, BARBARA
+DOB: 1952-05-17   Sex: F
+Medicare No: SYNPXPC4YA
+Part A effective: 2017-05-01   Part B effective: 2017-05-01
+Address: 688 Hill St
+City: Miami   State: FL   ZIP: 33103   County: Miami-Dade
+Phone: 312-555-0568
+Plan selected: Palmetto Gold PPO (SYN-H0003-00X)
+PCP: -
+Election: SEP   Sep reason: MOVED_TO_NEW_SERVICE_AREA   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): BROWN BARBARA / DOB 1952-05-17 / SEX F / MBI SYNPXPC4YA / PART A 2017-05-01 / PART B 2017-05-01

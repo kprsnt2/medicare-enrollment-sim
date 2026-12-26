@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-25
+Name: GARCIA, DAVID
+DOB: 1932-02-15   Sex: F
+Medicare No: SYNYCAJ6NU
+Part A effective: 1997-02-01   Part B effective: 1997-02-01
+Address: 649 Pine Rd
+City: Chicago   State: IL   ZIP: 60602   County: Cook
+Phone: 512-555-7174
+Plan selected: Lakeshore Prime HMO (SYN-H0002-001)
+PCP: Dr. Priya Nair
+Election: AEP   Sep reason: -   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): GARCIA DAVID / DOB 1932-02-15 / SEX F / MBI SYNYCAJ6NU / PART A 1997-02-01 / PART B 1997-02-01
+Attachment B (proof of address): 649 Pine Rd Chicago IL 60602

@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Karen",
+  "last_name": "Lopez",
+  "dob": "1961-11-15",
+  "sex": "F",
+  "mbi": "SYN3FNL7CF",
+  "part_a_eff": "2026-11-01",
+  "part_b_eff": "2026-11-01",
+  "address": "698 Pine Rd",
+  "city": "Chicago",
+  "state": "IL",
+  "zip": "33101",
+  "county": "Cook",
+  "phone": "602-555-1625",
+  "plan_name": "Lakeshore Prime HMO",
+  "plan_id": "SYN-H0002-001",
+  "pcp_name": "Dr. Tom Becker",
+  "election_type": "IEP",
+  "sep_reason": "",
+  "election_date": "2026-12-25",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "Please send materials in large print.",
+ "attachments": {
+  "card_text": "LOPEZ KAREN / DOB 1961-11-15 / SEX F / MBI SYN3FNL7CF / PART A 2026-11-01 / PART B 2026-11-01",
+  "address_proof": "698 Pine Rd Chicago IL 60603"
+ }
+}

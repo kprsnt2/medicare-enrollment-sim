@@ -1,0 +1,15 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-25
+Name: SMITH, RICHARD
+DOB: 1948-11-25   Sex: M
+Medicare No: SYNTR8JZUV
+Part A effective: 2013-11-01   Part B effective: 2013-11-01
+Address: 108 Maple Ave
+City: Phoenix   State: AZ   ZIP: 85002   County: Maricopa
+Phone: 713-555-5117
+Plan selected: Palmetto Gold PPO (SYN-H0003-001)
+PCP: -
+Election: SEP   Sep reason: MOVED_TO_NEW_SERVICE_AREA   Signed: No
+Requested effective date: 2027-01-01
+Notes: Please send materials in large print.
+Attachment A (Medicare card copy): SMITH RICHARD / DOB 1948-11-25 / SEX M / MBI SYNTR8JZUV / PART A 2013-11-01 / PART B 2013-11-01

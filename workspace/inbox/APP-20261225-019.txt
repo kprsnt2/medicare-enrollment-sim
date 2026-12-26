@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-25
+Name: THOMPSON, RICHARD
+DOB: 1931-07-11   Sex: F
+Medicare No: SYNHRR9VLT
+Part A effective: 1996-07-01   Part B effective: 1996-07-01
+Address: 552 Lakeview Dr
+City: Austin   State: TX   ZIP: 78701   County: Travis
+Phone: 602-555-2579
+Plan selected: Sunrise Care HMO (SYN-H0001-00X)
+PCP: Dr. Maya Iyer
+Election: SEP   Sep reason: LOST_EMPLOYER_COVERAGE   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: Thank you for your help.
+Attachment A (Medicare card copy): THOMPSON RICHARD / DOB 1931-07-11 / SEX F / MBI SYNHRR9VLT / PART A 1996-07-01 / PART B 1996-07-01
+Attachment B (proof of address): 552 Lakeview Dr Austin TX 78701
