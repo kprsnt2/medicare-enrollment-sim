@@ -1,0 +1,15 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-26
+Name: DAVIS, DAVID
+DOB: 1953-10-28   Sex: F
+Medicare No: SYN8T5CS7P
+Part A effective: 2018-10-01   Part B effective: 2018-10-01
+Address: 12 Elm St
+City: Austin   State: TX   ZIP: 78701   County: Travis
+Phone: 512-555-0308
+Plan selected: Sunrise Choice PPO (SYN-H0001-00X)
+PCP: -
+Election: SEP   Sep reason: MOVED_TO_NEW_SERVICE_AREA   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment B (proof of address): 12 Elm St Austin TX 78701

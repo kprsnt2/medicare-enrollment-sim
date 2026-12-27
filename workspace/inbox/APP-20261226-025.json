@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Charles",
+  "last_name": "Thompson",
+  "dob": "1944-01-01",
+  "sex": "M",
+  "mbi": "SYN5H8VECK",
+  "part_a_eff": "2009-01-01",
+  "part_b_eff": "2009-01-01",
+  "address": "663 Lakeview Dr",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "33101",
+  "county": "Miami-Dade",
+  "phone": "713-555-9452",
+  "plan_name": "Palmetto Gold PPO",
+  "plan_id": "SYN-H0003-001",
+  "pcp_name": "",
+  "election_type": "SEP",
+  "sep_reason": "PLAN_CONTRACT_ENDED",
+  "election_date": "2026-12-26",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "THOMPSON CHARLES / DOB 1944-01-01 / SEX M / MBI SYN5H8VECK / PART A 2009-01-01 / PART B 2009-01-01",
+  "address_proof": "663 Lakeview Dr Miami FL 33101"
+ }
+}

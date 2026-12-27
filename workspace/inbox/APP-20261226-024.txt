@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-26
+Name: MOROE, DAVID
+DOB: 1946-03-06   Sex: M
+Medicare No: SYNQS4MGY7
+Part A effective: 2011-03-01   Part B effective: 2011-03-01
+Address: 135 Elm St
+City: Houston   State: TX   ZIP: 77003   County: Harris
+Phone: 305-555-2247
+Plan selected: Sunrise Choice PPO (SYN-H0001-002)
+PCP: -
+Election: SEP   Sep reason: MOVED_TO_NEW_SERVICE_AREA   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): MOROE DAVID / DOB 1946-03-06 / SEX M / MBI SYNQS4MGY7 / PART A 2011-03-01 / PART B 2011-03-01
+Attachment B (proof of address): 135 Elm St Houston TX 77003

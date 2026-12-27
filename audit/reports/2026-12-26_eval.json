@@ -1,0 +1,72 @@
+{
+ "by_defect": {
+  "clean": {
+   "correct": 690,
+   "open": 0,
+   "terminal": 690
+  },
+  "demo_mismatch": {
+   "correct": 29,
+   "open": 163,
+   "terminal": 38
+  },
+  "duplicate": {
+   "correct": 101,
+   "open": 0,
+   "terminal": 101
+  },
+  "election_invalid": {
+   "correct": 103,
+   "open": 0,
+   "terminal": 118
+  },
+  "elig_date": {
+   "correct": 123,
+   "open": 82,
+   "terminal": 127
+  },
+  "mbi_typo": {
+   "correct": 3,
+   "open": 61,
+   "terminal": 29
+  },
+  "missing_signature": {
+   "correct": 96,
+   "open": 7,
+   "terminal": 96
+  },
+  "ocr_noise": {
+   "correct": 60,
+   "open": 0,
+   "terminal": 60
+  },
+  "out_of_area": {
+   "correct": 109,
+   "open": 3,
+   "terminal": 115
+  },
+  "pcp_mismatch": {
+   "correct": 66,
+   "open": 40,
+   "terminal": 66
+  },
+  "wrong_plan": {
+   "correct": 163,
+   "open": 0,
+   "terminal": 163
+  },
+  "zip_typo": {
+   "correct": 120,
+   "open": 1,
+   "terminal": 120
+  }
+ },
+ "correct": 1663,
+ "false_accepts": 14,
+ "false_denials": 0,
+ "missed_accepts": 39,
+ "open": 357,
+ "outcome_accuracy": 0.9652,
+ "terminal": 1723,
+ "wrong_fields_on_accept": 0
+}

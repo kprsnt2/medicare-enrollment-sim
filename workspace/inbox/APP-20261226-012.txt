@@ -1,0 +1,15 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-26
+Name: THOMPSON, MICHAEL
+DOB: 1934-10-11   Sex: M
+Medicare No: SYN7VPNG39
+Part A effective: 1999-10-01   Part B effective: 1999-10-01
+Address: 203 Maple Ave
+City: Austin   State: TX   ZIP: 78701   County: Travis
+Phone: 305-555-7353
+Plan selected: Sunrise Care HMO (SYN-H0001-001)
+PCP: Dr. Maya Iyre
+Election: SEP   Sep reason: LOST_EMPLOYER_COVERAGE   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: My regular doctor is Dr. Maya Iyer at the clinic.
+Attachment B (proof of address): 203 Maple Ave Austin TX 78701

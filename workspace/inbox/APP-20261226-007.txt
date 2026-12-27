@@ -1,0 +1,15 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-26
+Name: JOHNSON, MICHAEL
+DOB: 1947-11-02   Sex: M
+Medicare No: SYN6ZU3L65
+Part A effective: 2012-11-01   Part B effective: 2012-11-01
+Address: 612 Pine Rd
+City: Miami   State: FL   ZIP: 33101   County: Miami-Dade
+Phone: 305-555-2041
+Plan selected: Palmetto Gold PPO (SYN-H0003-00X)
+PCP: -
+Election: SEP   Sep reason: MOVED_TO_NEW_SERVICE_AREA   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment B (proof of address): 612 Pine Rd Miami FL 33101

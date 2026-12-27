@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Dorothy",
+  "last_name": "Smith",
+  "dob": "1951-09-04",
+  "sex": "F",
+  "mbi": "SYNMYTAPC6",
+  "part_a_eff": "2016-09-01",
+  "part_b_eff": "2016-09-01",
+  "address": "994 Lakeview Dr",
+  "city": "Austin",
+  "state": "TX",
+  "zip": "78702",
+  "county": "Travis",
+  "phone": "602-555-2468",
+  "plan_name": "Sunrise Care HMO",
+  "plan_id": "SYN-H0001-001",
+  "pcp_name": "Dr. Chris Doyle",
+  "election_type": "SEP",
+  "sep_reason": "DUAL_ELIGIBLE",
+  "election_date": "2026-12-26",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "Please send materials in large print.",
+ "attachments": {
+  "card_text": "SMITH DOROTHY / DOB 1951-09-04 / SEX F / MBI SYNMYTAPC6 / PART A 2016-09-01 / PART B 2016-09-01",
+  "address_proof": "994 Lakeview Dr Austin TX 78702"
+ }
+}
