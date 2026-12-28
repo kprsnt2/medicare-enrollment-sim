@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "John",
+  "last_name": "Martinez",
+  "dob": "1948-03-02",
+  "sex": "F",
+  "mbi": "SYNNHM5FWY",
+  "part_a_eff": "2013-03-01",
+  "part_b_eff": "2013-03-01",
+  "address": "928 Lakeview Dr",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "78703",
+  "county": "Harris",
+  "phone": "312-555-8130",
+  "plan_name": "Sunrise Care HMO",
+  "plan_id": "SYN-H0001-001",
+  "pcp_name": "Dr. Maya Iyer",
+  "election_type": "SEP",
+  "sep_reason": "LOST_EMPLOYER_COVERAGE",
+  "election_date": "2026-12-27",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "MARTINEZ JOHN / DOB 1948-03-02 / SEX F / MBI SYNNHM5FWY / PART A 2013-03-01 / PART B 2013-03-01",
+  "address_proof": "928 Lakeview Dr Houston TX 77002"
+ }
+}

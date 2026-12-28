@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-27
+Name: DAVIS, BARBARA
+DOB: 1954-01-23   Sex: F
+Medicare No: SYNBZFX7SM
+Part A effective: 2019-01-01   Part B effective: 2019-01-01
+Address: 67 Elm St
+City: Austin   State: TX   ZIP: 77002   County: Travis
+Phone: 305-555-4556
+Plan selected: Sunrise Care HMO (SYN-H0001-001)
+PCP: Dr. Chris Doyle
+Election: SEP   Sep reason: LOST_EMPLOYER_COVERAGE   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): DAVIS BARBARA / DOB 1954-01-23 / SEX F / MBI SYNBZFX7SM / PART A 2019-01-01 / PART B 2019-01-01
+Attachment B (proof of address): 67 Elm St Austin TX 78703

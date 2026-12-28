@@ -1,0 +1,14 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-27
+Name: JOHNSON, DAVID
+DOB: 1933-07-09   Sex: F
+Medicare No: SYNRT8ZJVM
+Part A effective: 1998-07-01   Part B effective: 1998-07-01
+Address: 966 Lakeview Dr
+City: Phoenix   State: AZ   ZIP: 85002   County: Maricopa
+Phone: 305-555-5645
+Plan selected: Palmetto Gold PPO (SYN-H0003-001)
+PCP: -
+Election: SEP   Sep reason: DUAL_ELIGIBLE   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: I prefer morning phone calls.

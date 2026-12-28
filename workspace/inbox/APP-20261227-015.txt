@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-27
+Name: HERNANDEZ, MICHAEL
+DOB: 1935-04-19   Sex: M
+Medicare No: SYNDCU8SUR
+Part A effective: 2000-04-01   Part B effective: 2000-04-01
+Address: 318 Oak St
+City: Phoenix   State: AZ   ZIP: 85003   County: Maricopa
+Phone: 312-555-0239
+Plan selected: Desert Bloom HMO (SYN-H0003-002)
+PCP: Dr. Joel Park
+Election: SEP   Sep reason: MOVED_TO_NEW_SERVICE_AREA   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): HERNANDEZ MICHAEL / DOB 1935-04-19 / SEX M / MBI SYNDCU8SUR / PART A 2000-04-01 / PART B 2000-04-01
+Attachment B (proof of address): 318 Oak St Phoenix AZ 85003

@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "William",
+  "last_name": "Wilson",
+  "dob": "1958-07-03",
+  "sex": "F",
+  "mbi": "SYNGFBB4VG",
+  "part_a_eff": "2023-07-01",
+  "part_b_eff": "2023-07-01",
+  "address": "582 Maple Ave",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "33102",
+  "county": "Miami-Dade",
+  "phone": "602-555-7217",
+  "plan_name": "Palmetto Gold PPO",
+  "plan_id": "SYN-H0003-001",
+  "pcp_name": "",
+  "election_type": "SEP",
+  "sep_reason": "PLAN_CONTRACT_ENDED",
+  "election_date": "2026-12-27",
+  "requested_effective_date": "2026-12-01",
+  "signature": "Y"
+ },
+ "notes": "Please send materials in large print.",
+ "attachments": {
+  "card_text": "WILSON WILLIAM / DOB 1958-07-03 / SEX F / MBI SYNGFBB4VG / PART A 2023-07-01 / PART B 2023-07-01",
+  "address_proof": "582 Maple Ave Miami FL 33102"
+ }
+}

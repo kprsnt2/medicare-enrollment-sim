@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-27
+Name: BROWN, DAVID
+DOB: 1942-01-18   Sex: M
+Medicare No: SYN6EBM3EN
+Part A effective: 2007-01-01   Part B effective: 2007-01-01
+Address: 939 Elm St
+City: Chicago   State: IL   ZIP: 6O601   County: Cook
+Phone: 512-555-7634
+Plan selected: Lakeshore Prime HMO (SYN-H0002-001)
+PCP: Dr. Priya Nair
+Election: SEP   Sep reason: LOST_EMPLOYER_COVERAGE   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): BROWN DAVID / DOB 1942-01-18 / SEX M / MBI SYN6E8M3EN / PART A 2007-01-01 / PART B 2007-01-01
+Attachment B (proof of address): 939 Elm St Chicago IL 60601

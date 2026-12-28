@@ -1,0 +1,65 @@
+{
+ "advisory_llm_review": [
+  {
+   "case_id": "APP-20261227-005",
+   "dropped_unreferenced": 0,
+   "findings": [],
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "APP-20261227-002",
+   "dropped_unreferenced": 0,
+   "findings": [],
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "APP-20261227-010",
+   "dropped_unreferenced": 0,
+   "findings": [],
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "APP-20261227-013",
+   "dropped_unreferenced": 0,
+   "findings": [],
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "APP-20261227-018",
+   "dropped_unreferenced": 0,
+   "findings": [
+    {
+     "event_seqs": [
+      19750,
+      19751
+     ],
+     "severity": "S3",
+     "text": "The requested_effective_date was changed from 2026-12-01 to 2027-01-01 without any supporting quoted evidence in the case documents. The fix_applied event shows empty evidence, so the material field change is unsupported by documented source evidence."
+    }
+   ],
+   "verdict": "FAIL"
+  },
+  {
+   "case_id": "APP-20261227-020",
+   "dropped_unreferenced": 0,
+   "findings": [
+    {
+     "event_seqs": [
+      19778,
+      19779
+     ],
+     "severity": "S3",
+     "text": "The requested_effective_date was changed from 2026-12-01 to 2027-01-01 without any quoted documentary evidence in the fix event. The only support shown is an internal diagnosis, and the fix_applied evidence field is blank."
+    }
+   ],
+   "verdict": "FAIL"
+  }
+ ],
+ "cases_checked": 2110,
+ "findings": [],
+ "ledger_entries": 19879,
+ "ledger_ok": true,
+ "s1": 0,
+ "s2": 0,
+ "sim_date": "2026-12-27"
+}

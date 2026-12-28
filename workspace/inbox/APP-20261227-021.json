@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "William",
+  "last_name": "Hernandez",
+  "dob": "1948-06-05",
+  "sex": "M",
+  "mbi": "SYNYL3R3HS",
+  "part_a_eff": "2013-06-01",
+  "part_b_eff": "2013-06-01",
+  "address": "689 Park Ave",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77001",
+  "county": "Harris",
+  "phone": "512-555-7461",
+  "plan_name": "Sunrise Choice PPO",
+  "plan_id": "SYN-H0001-002",
+  "pcp_name": "",
+  "election_type": "SEP",
+  "sep_reason": "MOVED_TO_NEW_SERVICE_AREA",
+  "election_date": "2026-12-27",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "HERNANDEZ WILLIAM / DOB 1948-06-05 / SEX M / MBI SYNYL3R3HS / PART A 2013-06-01 / PART B 2013-06-01",
+  "address_proof": "689 Park Ave Houston TX 77001"
+ }
+}

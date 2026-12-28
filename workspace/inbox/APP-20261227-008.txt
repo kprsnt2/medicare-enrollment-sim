@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-27
+Name: HERNANDEZ, HELEN
+DOB: 194O-O4-16   Sex: M
+Medicare No: SYNVNG8RY9
+Part A effective: 2005-04-01   Part B effective: 2005-04-01
+Address: 279 Hill St
+City: Austin   State: TX   ZIP: 7870l   County: Travis
+Phone: 713-555-0887
+Plan selected: Sunrise Choice PPO (SYN-H0001-002)
+PCP: -
+Election: SEP   Sep reason: LOST_EMPLOYER_COVERAGE   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): HERNANDEZ HELEN / DOB 1940-04-16 / SEX M / MBI SYNVNG8RY9 / PART A 2005-04-01 / PART B 2005-04-01
+Attachment B (proof of address): 279 Hill St Austin TX 78701

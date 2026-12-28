@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Thomas",
+  "last_name": "Johnson",
+  "dob": "1950-04-10",
+  "sex": "F",
+  "mbi": "SYNRV6DQNJ",
+  "part_a_eff": "2015-04-01",
+  "part_b_eff": "2015-04-01",
+  "address": "415 Lakeview Dr",
+  "city": "Phoenix",
+  "state": "AZ",
+  "zip": "78701",
+  "county": "Maricopa",
+  "phone": "512-555-5491",
+  "plan_name": "Palmetto Gold PPO",
+  "plan_id": "SYN-H0003-001",
+  "pcp_name": "",
+  "election_type": "SEP",
+  "sep_reason": "PLAN_CONTRACT_ENDED",
+  "election_date": "2026-12-27",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "JOHNSON THOMAS / DOB 1950-04-10 / SEX F / MBI SYNRV6DQNJ / PART A 2015-04-01 / PART B 2015-04-01",
+  "address_proof": "415 Lakeview Dr Phoenix AZ 85001"
+ }
+}

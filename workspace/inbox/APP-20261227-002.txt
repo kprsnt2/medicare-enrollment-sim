@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-27
+Name: JOHNSON, SUSAN
+DOB: 1930-01-09   Sex: M
+Medicare No: SYNUJ9KAHM
+Part A effective: 1995-01-01   Part B effective: 1995-01-01
+Address: 995 Pine Rd
+City: Chicago   State: IL   ZIP: 60601   County: Cook
+Phone: 602-555-2470
+Plan selected: Lakeshore Prime HMO (SYN-H0002-00X)
+PCP: Dr. Tom Becker
+Election: SEP   Sep reason: DUAL_ELIGIBLE   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): JOHNSON SUSAN / DOB 1930-01-09 / SEX M / MBI SYNUJ9KAHM / PART A 1995-01-01 / PART B 1995-01-01
+Attachment B (proof of address): 995 Pine Rd Chicago IL 60601

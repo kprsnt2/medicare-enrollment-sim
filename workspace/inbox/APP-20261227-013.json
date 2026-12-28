@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Mary",
+  "last_name": "Moore",
+  "dob": "1961-12-16",
+  "sex": "F",
+  "mbi": "SYNVRDZ6UD",
+  "part_a_eff": "2026-12-01",
+  "part_b_eff": "2026-12-01",
+  "address": "311 Elm St",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "85002",
+  "county": "Miami-Dade",
+  "phone": "713-555-4102",
+  "plan_name": "Palmetto Gold PPO",
+  "plan_id": "SYN-H0003-001",
+  "pcp_name": "",
+  "election_type": "IEP",
+  "sep_reason": "",
+  "election_date": "2026-12-27",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "MOORE MARY / DOB 1961-12-16 / SEX F / MBI SYNVRDZ6UD / PART A 2026-12-01 / PART B 2026-12-01",
+  "address_proof": "311 Elm St Miami FL 33102"
+ }
+}

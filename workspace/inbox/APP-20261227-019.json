@@ -1,0 +1,29 @@
+{
+ "form": {
+  "first_name": "Linda",
+  "last_name": "Lee",
+  "dob": "1955-08-08",
+  "sex": "F",
+  "mbi": "SYNDKMR5NA",
+  "part_a_eff": "2020-08-01",
+  "part_b_eff": "2020-08-01",
+  "address": "204 Cedar Ln",
+  "city": "Austin",
+  "state": "TX",
+  "zip": "78703",
+  "county": "Travis",
+  "phone": "312-555-7530",
+  "plan_name": "Sunrise Care HMO",
+  "plan_id": "SYN-H0001-001",
+  "pcp_name": "Dr. Neha Kulkarni",
+  "election_type": "SEP",
+  "sep_reason": "DUAL_ELIGIBLE",
+  "election_date": "2026-12-27",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "address_proof": "204 Cedar Ln Austin TX 78703"
+ }
+}

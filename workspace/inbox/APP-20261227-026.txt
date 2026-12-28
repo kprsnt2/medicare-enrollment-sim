@@ -1,0 +1,15 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-27
+Name: JONES, JOHN
+DOB: 1938-03-24   Sex: M
+Medicare No: SYNUCQJG78
+Part A effective: 2003-03-01   Part B effective: 2003-03-01
+Address: 117 Hill St
+City: Miami   State: FL   ZIP: 33103   County: Miami-Dade
+Phone: 713-555-3710
+Plan selected: Palmetto Gold PPO (SYN-H0003-001)
+PCP: -
+Election: SEP   Sep reason: DUAL_ELIGIBLE   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment B (proof of address): 117 Hill St Miami FL 33103

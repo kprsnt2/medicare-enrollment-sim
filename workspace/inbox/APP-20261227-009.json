@@ -1,0 +1,29 @@
+{
+ "form": {
+  "first_name": "Dorothy",
+  "last_name": "Hernandez",
+  "dob": "1955-08-18",
+  "sex": "M",
+  "mbi": "SYN8SY5GNA",
+  "part_a_eff": "2020-08-01",
+  "part_b_eff": "2020-08-01",
+  "address": "39 Hill St",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "33101",
+  "county": "Miami-Dade",
+  "phone": "713-555-5264",
+  "plan_name": "Palmetto Gold PPO",
+  "plan_id": "SYN-H0003-001",
+  "pcp_name": "",
+  "election_type": "SEP",
+  "sep_reason": "PLAN_CONTRACT_ENDED",
+  "election_date": "2026-12-27",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "address_proof": "39 Hill St Miami FL 33101"
+ }
+}
