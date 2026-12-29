@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "John",
+  "last_name": "Jones",
+  "dob": "1950-11-06",
+  "sex": "F",
+  "mbi": "SYN7YDBWL3",
+  "part_a_eff": "2015-11-01",
+  "part_b_eff": "2016-11-01",
+  "address": "749 Hill St",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77003",
+  "county": "Harris",
+  "phone": "312-555-9706",
+  "plan_name": "Sunrise Care HMO",
+  "plan_id": "SYN-H0001-001",
+  "pcp_name": "Dr. Alan Rao",
+  "election_type": "SEP",
+  "sep_reason": "PLAN_CONTRACT_ENDED",
+  "election_date": "2026-12-28",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "JONES JOHN / DOB 1950-11-06 / SEX F / MBI SYN7YDBWL3 / PART A 2015-11-01 / PART B 2016-11-01",
+  "address_proof": "749 Hill St Houston TX 77003"
+ }
+}

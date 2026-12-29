@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Nancy",
+  "last_name": "Moore",
+  "dob": "1943-02-19",
+  "sex": "M",
+  "mbi": "SYNYQ97PWN",
+  "part_a_eff": "2008-02-01",
+  "part_b_eff": "2008-02-01",
+  "address": "196 Maple Ave",
+  "city": "Phoenix",
+  "state": "AZ",
+  "zip": "85002",
+  "county": "Maricopa",
+  "phone": "305-555-6030",
+  "plan_name": "Sunrise Choice PPO",
+  "plan_id": "SYN-H0001-002",
+  "pcp_name": "",
+  "election_type": "SEP",
+  "sep_reason": "PLAN_CONTRACT_ENDED",
+  "election_date": "2026-12-28",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "MOORE NANCY / DOB 1943-02-19 / SEX M / MBI SYNYQ97PWN / PART A 2008-02-01 / PART B 2008-02-01",
+  "address_proof": "196 Maple Ave Phoenix AZ 85002"
+ }
+}

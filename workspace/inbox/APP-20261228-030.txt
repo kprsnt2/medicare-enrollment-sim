@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-28
+Name: ANDERSON, DAVID
+DOB: 1945-02-19   Sex: F
+Medicare No: SYN24AJ93A
+Part A effective: 2010-02-01   Part B effective: 2010-02-01
+Address: 351 Lakeview Dr
+City: Miami   State: FL   ZIP: 33101   County: Miami-Dade
+Phone: 602-555-0076
+Plan selected: Palmetto Gold PPO (SYN-H0003-001)
+PCP: -
+Election: SEP   Sep reason: MOVED_TO_NEW_SERVICE_AREA   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): ANDERSON DAVID / DOB 1945-02-19 / SEX F / MBI SYN24AJ93A / PART A 2010-02-01 / PART B 2010-02-01
+Attachment B (proof of address): 351 Lakeview Dr Miami FL 33101

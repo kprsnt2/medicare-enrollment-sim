@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-28
+Name: ANDERSON, WILLIAM
+DOB: 1949-10-20   Sex: F
+Medicare No: SYNUCJW9XA
+Part A effective: 2014-10-01   Part B effective: 2014-10-01
+Address: 562 Maple Ave
+City: Austin   State: TX   ZIP: 78701   County: Travis
+Phone: 305-555-4135
+Plan selected: Sunrise Care HMO (SYN-H0001-001)
+PCP: Dr. Neha Kuklarni
+Election: SEP   Sep reason: DUAL_ELIGIBLE   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: My regular doctor is Dr. Neha Kulkarni at the clinic.
+Attachment A (Medicare card copy): ANDERSON WILLIAM / DOB 1949-10-20 / SEX F / MBI SYNUCJW9XA / PART A 2014-10-01 / PART B 2014-10-01
+Attachment B (proof of address): 562 Maple Ave Austin TX 78701

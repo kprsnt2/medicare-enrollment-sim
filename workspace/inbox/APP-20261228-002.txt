@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-28
+Name: WILSON, SUSAN
+DOB: 1961-12-23   Sex: M
+Medicare No: SYN42TCL3K
+Part A effective: 2026-12-01   Part B effective: 2026-12-01
+Address: 653 Lakeview Dr
+City: Houston   State: TX   ZIP: 77001   County: Harris
+Phone: 305-555-4444
+Plan selected: Desert Bloom HMO (SYN-H0003-002)
+PCP: Dr. Joel Park
+Election: IEP   Sep reason: -   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): WILSON SUSAN / DOB 1961-12-23 / SEX M / MBI SYN42TCL3K / PART A 2026-12-01 / PART B 2026-12-01
+Attachment B (proof of address): 653 Lakeview Dr Houston TX 77001

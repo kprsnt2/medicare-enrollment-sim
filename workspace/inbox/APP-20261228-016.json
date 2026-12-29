@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Charles",
+  "last_name": "Brown",
+  "dob": "1950-10-18",
+  "sex": "F",
+  "mbi": "SYN4SP86Q6",
+  "part_a_eff": "2015-10-01",
+  "part_b_eff": "2015-10-01",
+  "address": "846 Hill St",
+  "city": "Austin",
+  "state": "TX",
+  "zip": "78701",
+  "county": "Travis",
+  "phone": "305-555-5462",
+  "plan_name": "Sunrise Choice PPO",
+  "plan_id": "SYN-H0001-002",
+  "pcp_name": "",
+  "election_type": "SEP",
+  "sep_reason": "DUAL_ELIGIBLE",
+  "election_date": "2026-12-28",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "BROWN CHARLES / DOB 1950-10-18 / SEX F / MBI SYN4SP86Q6 / PART A 2015-10-01 / PART B 2015-10-01",
+  "address_proof": "846 Hill St Austin TX 78701"
+ }
+}

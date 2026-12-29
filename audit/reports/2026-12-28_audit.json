@@ -1,0 +1,65 @@
+{
+ "advisory_llm_review": [
+  {
+   "case_id": "APP-20261228-005",
+   "dropped_unreferenced": 0,
+   "findings": [],
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "APP-20261228-010",
+   "dropped_unreferenced": 0,
+   "findings": [
+    {
+     "event_seqs": [
+      20043,
+      20045
+     ],
+     "severity": "S3",
+     "text": "SEP reason was changed to MOVED_TO_NEW_SERVICE_AREA, but the cited evidence only says the applicant moved to this county last month and does not support that the move was to a new service area. The change in election type to SEP is supported, but the specific SEP reason is not fully supported by the quoted evidence."
+    }
+   ],
+   "verdict": "FAIL"
+  },
+  {
+   "case_id": "APP-20261228-004",
+   "dropped_unreferenced": 0,
+   "findings": [],
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "APP-20261228-019",
+   "dropped_unreferenced": 0,
+   "findings": [],
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "APP-20261228-023",
+   "dropped_unreferenced": 0,
+   "findings": [
+    {
+     "event_seqs": [
+      20076,
+      20077
+     ],
+     "severity": "S3",
+     "text": "The requested_effective_date was changed from 2026-12-01 to 2027-01-01 without any quoted documentary evidence tied to the application. The fix record shows empty evidence, so the field change is unsupported by the timeline documents."
+    }
+   ],
+   "verdict": "FAIL"
+  },
+  {
+   "case_id": "APP-20261228-025",
+   "dropped_unreferenced": 0,
+   "findings": [],
+   "verdict": "PASS"
+  }
+ ],
+ "cases_checked": 2140,
+ "findings": [],
+ "ledger_entries": 20150,
+ "ledger_ok": true,
+ "s1": 0,
+ "s2": 0,
+ "sim_date": "2026-12-28"
+}

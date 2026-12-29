@@ -1,0 +1,27 @@
+{
+ "form": {
+  "first_name": "Barbara",
+  "last_name": "Davis",
+  "dob": "1962-01-28",
+  "sex": "M",
+  "mbi": "SYN22Q4NX8",
+  "part_a_eff": "2027-01-01",
+  "part_b_eff": "2027-01-01",
+  "address": "633 Hill St",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77003",
+  "county": "Harris",
+  "phone": "305-555-3922",
+  "plan_name": "Sunrise Choice PPO",
+  "plan_id": "SYN-H0001-002",
+  "pcp_name": "",
+  "election_type": "IEP",
+  "sep_reason": "",
+  "election_date": "2026-12-28",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {}
+}

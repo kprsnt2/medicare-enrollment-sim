@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Robert",
+  "last_name": "Jackson",
+  "dob": "1941-10-27",
+  "sex": "F",
+  "mbi": "SYNJZWGERW",
+  "part_a_eff": "2006-10-01",
+  "part_b_eff": "2006-10-01",
+  "address": "642 Lakeview Dr",
+  "city": "Austin",
+  "state": "TX",
+  "zip": "78702",
+  "county": "Travis",
+  "phone": "713-555-9226",
+  "plan_name": "Sunrise Choice PPO",
+  "plan_id": "SYN-H0001-002",
+  "pcp_name": "",
+  "election_type": "SEP",
+  "sep_reason": "LOST_EMPLOYER_COVERAGE",
+  "election_date": "2026-12-28",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "I prefer morning phone calls.",
+ "attachments": {
+  "card_text": "JACKSON ROBERT / DOB 1941-10-27 / SEX F / MBI SYNJZWGERW / PART A 2006-10-01 / PART B 2006-10-01",
+  "address_proof": "642 Lakeview Dr Austin TX 78702"
+ }
+}

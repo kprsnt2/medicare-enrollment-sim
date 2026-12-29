@@ -1,0 +1,15 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-28
+Name: ELE, LINDA
+DOB: 1949-05-22   Sex: F
+Medicare No: SYNNW6Q5M2
+Part A effective: 2014-05-01   Part B effective: 2014-05-01
+Address: 858 Elm St
+City: Miami   State: FL   ZIP: 33101   County: Miami-Dade
+Phone: 305-555-7695
+Plan selected: Palmetto Gold PPO (SYN-H0003-001)
+PCP: -
+Election: SEP   Sep reason: DUAL_ELIGIBLE   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment B (proof of address): 858 Elm St Miami FL 33101

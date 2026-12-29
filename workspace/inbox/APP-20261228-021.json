@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "William",
+  "last_name": "Miller",
+  "dob": "1958-11-25",
+  "sex": "F",
+  "mbi": "SYNWDTD9ZF",
+  "part_a_eff": "2023-11-01",
+  "part_b_eff": "2023-11-01",
+  "address": "968 Elm St",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "33102",
+  "county": "Miami-Dade",
+  "phone": "512-555-9656",
+  "plan_name": "Palmetto Gold PPO",
+  "plan_id": "SYN-H0003-001",
+  "pcp_name": "",
+  "election_type": "SEP",
+  "sep_reason": "MOVED_TO_NEW_SERVICE_AREA",
+  "election_date": "2026-12-28",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "MILLER WILLIAM / DOB 1958-11-25 / SEX F / MBI SYNWDTD9ZF / PART A 2023-11-01 / PART B 2023-11-01",
+  "address_proof": "968 Elm St Miami FL 33102"
+ }
+}

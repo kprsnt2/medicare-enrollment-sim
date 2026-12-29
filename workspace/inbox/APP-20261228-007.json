@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Charles",
+  "last_name": "Wilson",
+  "dob": "1943-12-14",
+  "sex": "F",
+  "mbi": "SYNWNDUPH3",
+  "part_a_eff": "2008-12-01",
+  "part_b_eff": "2008-12-01",
+  "address": "119 Maple Ave",
+  "city": "Austin",
+  "state": "TX",
+  "zip": "78703",
+  "county": "Travis",
+  "phone": "305-555-3460",
+  "plan_name": "Sunrise Choice PPO",
+  "plan_id": "SYN-H0001-002",
+  "pcp_name": "",
+  "election_type": "SEP",
+  "sep_reason": "DUAL_ELIGIBLE",
+  "election_date": "2026-12-28",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "WILSON CHARLES / DOB 1943-12-14 / SEX F / MBI SYNWNDUPH3 / PART A 2008-12-01 / PART B 2008-12-01",
+  "address_proof": "119 Maple Ave Austin TX 78703"
+ }
+}
