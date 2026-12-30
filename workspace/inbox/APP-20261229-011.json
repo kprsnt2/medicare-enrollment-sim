@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Richard",
+  "last_name": "Thomas",
+  "dob": "1936-12-26",
+  "sex": "F",
+  "mbi": "SYNNG5V7LN",
+  "part_a_eff": "2001-12-01",
+  "part_b_eff": "2001-12-01",
+  "address": "444 Cedar Ln",
+  "city": "Phoenix",
+  "state": "AZ",
+  "zip": "85002",
+  "county": "Maricopa",
+  "phone": "713-555-9161",
+  "plan_name": "Sunrise Choice PPO",
+  "plan_id": "SYN-H0001-002",
+  "pcp_name": "",
+  "election_type": "SEP",
+  "sep_reason": "DUAL_ELIGIBLE",
+  "election_date": "2026-12-29",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "THOMAS RICHARD / DOB 1936-12-26 / SEX F / MBI SYNNG5V7LN / PART A 2001-12-01 / PART B 2001-12-01",
+  "address_proof": "444 Cedar Ln Phoenix AZ 85002"
+ }
+}

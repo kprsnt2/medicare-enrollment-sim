@@ -1,0 +1,15 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-29
+Name: JOHNSON, BARBARA
+DOB: 1934-06-05   Sex: M
+Medicare No: SYNK42WRM9
+Part A effective: 1999-06-01   Part B effective: 1999-06-01
+Address: 85 Lakeview Dr
+City: Houston   State: TX   ZIP: 77003   County: Harris
+Phone: 713-555-1731
+Plan selected: Sunrise Care HMO (SYN-H0001-001)
+PCP: Dr. Maya Iyer
+Election: SEP   Sep reason: LOST_EMPLOYER_COVERAGE   Signed: No
+Requested effective date: 2027-01-01
+Notes: Please send materials in large print.
+Attachment B (proof of address): 85 Lakeview Dr Houston TX 77003

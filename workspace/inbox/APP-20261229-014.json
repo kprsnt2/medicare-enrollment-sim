@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Patricia",
+  "last_name": "Williams",
+  "dob": "1934-08-24",
+  "sex": "F",
+  "mbi": "SYN24H6ZY7",
+  "part_a_eff": "1999-08-01",
+  "part_b_eff": "1999-08-01",
+  "address": "445 Park Ave",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77003",
+  "county": "Harris",
+  "phone": "305-555-6594",
+  "plan_name": "Sunrise Choice PPO",
+  "plan_id": "SYN-H0001-002",
+  "pcp_name": "",
+  "election_type": "SEP",
+  "sep_reason": "DUAL_ELIGIBLE",
+  "election_date": "2026-12-29",
+  "requested_effective_date": "2026-12-01",
+  "signature": "Y"
+ },
+ "notes": "Please send materials in large print.",
+ "attachments": {
+  "card_text": "WILLIAMS PATRICIA / DOB 1934-08-24 / SEX F / MBI SYN24H6ZY7 / PART A 1999-08-01 / PART B 1999-08-01",
+  "address_proof": "445 Park Ave Houston TX 77003"
+ }
+}

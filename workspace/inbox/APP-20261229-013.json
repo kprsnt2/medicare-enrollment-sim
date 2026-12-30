@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Michael",
+  "last_name": "Martin",
+  "dob": "1961-12-01",
+  "sex": "F",
+  "mbi": "SYN959HAAW",
+  "part_a_eff": "2026-12-01",
+  "part_b_eff": "2026-12-01",
+  "address": "248 Maple Ave",
+  "city": "Austin",
+  "state": "TX",
+  "zip": "78701",
+  "county": "Travis",
+  "phone": "512-555-3025",
+  "plan_name": "Sunrise Choice PPO",
+  "plan_id": "SYN-H0001-002",
+  "pcp_name": "",
+  "election_type": "IEP",
+  "sep_reason": "",
+  "election_date": "2026-12-29",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "MARTIN MICHAEL / DOB 1961-12-01 / SEX F / MBI SYN959HAAW / PART A 2026-12-01 / PART B 2026-12-01",
+  "address_proof": "248 Maple Ave Austin TX 78701"
+ }
+}

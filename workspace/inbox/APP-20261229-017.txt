@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-29
+Name: GARCIA, THOMAS
+DOB: 1938-05-28   Sex: F
+Medicare No: SYNSBGYB9J
+Part A effective: 2003-05-01   Part B effective: 2003-05-01
+Address: 215 Maple Ave
+City: Phoenix   State: AZ   ZIP: 85001   County: Maricopa
+Phone: 312-555-5559
+Plan selected: Palmetto Gold PPO (SYN-H0003-001)
+PCP: -
+Election: SEP   Sep reason: DUAL_ELIGIBLE   Signed: No
+Requested effective date: 2027-01-01
+Notes: I prefer morning phone calls.
+Attachment A (Medicare card copy): GARCIA THOMAS / DOB 1938-05-28 / SEX F / MBI SYNSBGYB9J / PART A 2003-05-01 / PART B 2003-05-01
+Attachment B (proof of address): 215 Maple Ave Phoenix AZ 85001

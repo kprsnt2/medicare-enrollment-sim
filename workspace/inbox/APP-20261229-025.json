@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Charles",
+  "last_name": "Lee",
+  "dob": "1954-07-25",
+  "sex": "F",
+  "mbi": "SYNEQTA58F",
+  "part_a_eff": "2019-07-01",
+  "part_b_eff": "2019-07-01",
+  "address": "230 Oak St",
+  "city": "Austin",
+  "state": "TX",
+  "zip": "78703",
+  "county": "Travis",
+  "phone": "512-555-5909",
+  "plan_name": "Sunrise Care HMO",
+  "plan_id": "SYN-H0001-001",
+  "pcp_name": "Dr. Alan Rao",
+  "election_type": "SEP",
+  "sep_reason": "PLAN_CONTRACT_ENDED",
+  "election_date": "2026-12-29",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "I prefer morning phone calls.",
+ "attachments": {
+  "card_text": "LEE CHARLES / DOB 1954-07-25 / SEX F / MBI SYNEQTA58F / PART A 2019-07-01 / PART B 2019-07-01",
+  "address_proof": "230 Oak St Austin TX 78703"
+ }
+}

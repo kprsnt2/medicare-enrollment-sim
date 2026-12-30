@@ -1,0 +1,29 @@
+{
+ "form": {
+  "first_name": "Susan",
+  "last_name": "Thompson",
+  "dob": "1944-02-06",
+  "sex": "M",
+  "mbi": "SYNMRWPNQR",
+  "part_a_eff": "2009-02-01",
+  "part_b_eff": "2009-02-01",
+  "address": "146 Lakeview Dr",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77001",
+  "county": "Harris",
+  "phone": "602-555-9214",
+  "plan_name": "Sunrise Choice PPO",
+  "plan_id": "SYN-H0001-002",
+  "pcp_name": "",
+  "election_type": "SEP",
+  "sep_reason": "DUAL_ELIGIBLE",
+  "election_date": "2026-12-29",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "THOMPSON SUSAN / DOB 1944-02-06 / SEX M / MBI SYNMRWPNQR / PART A 2009-02-01 / PART B 2009-02-01"
+ }
+}

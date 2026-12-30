@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "David",
+  "last_name": "Anderson",
+  "dob": "1930-12-11",
+  "sex": "F",
+  "mbi": "SYNYFWVECG",
+  "part_a_eff": "1995-12-01",
+  "part_b_eff": "1995-12-01",
+  "address": "391 Oak St",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "33101",
+  "county": "Miami-Dade",
+  "phone": "512-555-2422",
+  "plan_name": "Palmetto Gold PPO",
+  "plan_id": "SYN-H0003-001",
+  "pcp_name": "",
+  "election_type": "SEP",
+  "sep_reason": "LOST_EMPLOYER_COVERAGE",
+  "election_date": "2026-12-29",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "ANDERSON DAVID / DOB 1930-12-11 / SEX F / MBI SYNYFWVECG / PART A 1995-12-01 / PART B 1995-12-01",
+  "address_proof": "391 Oak St Miami FL 33101"
+ }
+}

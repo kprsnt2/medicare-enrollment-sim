@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-29
+Name: MOORE, BETTY
+DOB: 1931-04-16   Sex: M
+Medicare No: SYNQ55FNES
+Part A effective: 1996-04-01   Part B effective: 1996-04-01
+Address: 313 Elm St
+City: Austin   State: TX   ZIP: 78701   County: Travis
+Phone: 312-555-0358
+Plan selected: Sunrise Choice PPO (SYN-H0001-002)
+PCP: -
+Election: AEP   Sep reason: -   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): MOORE BETTY / DOB 1931-04-16 / SEX M / MBI SYNQ55FNES / PART A 1996-04-01 / PART B 1996-04-01
+Attachment B (proof of address): 313 Elm St Austin TX 78701

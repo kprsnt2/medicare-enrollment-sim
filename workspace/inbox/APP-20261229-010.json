@@ -1,0 +1,29 @@
+{
+ "form": {
+  "first_name": "William",
+  "last_name": "Smith",
+  "dob": "1952-01-03",
+  "sex": "F",
+  "mbi": "SYN44TK43H",
+  "part_a_eff": "2017-01-01",
+  "part_b_eff": "2017-01-01",
+  "address": "756 Maple Ave",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77003",
+  "county": "Harris",
+  "phone": "305-555-8763",
+  "plan_name": "Sunrise Choice PPO",
+  "plan_id": "SYN-H0001-002",
+  "pcp_name": "",
+  "election_type": "SEP",
+  "sep_reason": "PLAN_CONTRACT_ENDED",
+  "election_date": "2026-12-29",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "address_proof": "756 Maple Ave Houston TX 77003"
+ }
+}

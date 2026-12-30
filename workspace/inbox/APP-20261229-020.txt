@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-29
+Name: WILLIAMS, WILLIAM
+DOB: 1939-04-23   Sex: F
+Medicare No: SYNTZSS9QU
+Part A effective: 2004-04-01   Part B effective: 2004-04-01
+Address: 416 Cedar Ln
+City: Houston   State: TX   ZIP: 60603   County: Harris
+Phone: 602-555-2648
+Plan selected: Sunrise Care HMO (SYN-H0001-001)
+PCP: Dr. Alan Rao
+Election: SEP   Sep reason: DUAL_ELIGIBLE   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): WILLIAMS WILLIAM / DOB 1939-04-23 / SEX F / MBI SYNTZSS9QU / PART A 2004-04-01 / PART B 2004-04-01
+Attachment B (proof of address): 416 Cedar Ln Houston TX 77001
