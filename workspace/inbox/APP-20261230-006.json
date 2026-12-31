@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Joseph",
+  "last_name": "Anderson",
+  "dob": "1953-04-28",
+  "sex": "M",
+  "mbi": "SYNLM5LMWX",
+  "part_a_eff": "2018-04-01",
+  "part_b_eff": "2018-04-01",
+  "address": "707 Hill St",
+  "city": "Phoenix",
+  "state": "AZ",
+  "zip": "85001",
+  "county": "Maricopa",
+  "phone": "305-555-3604",
+  "plan_name": "Palmetto Gold PPO",
+  "plan_id": "SYN-H0003-001",
+  "pcp_name": "",
+  "election_type": "AEP",
+  "sep_reason": "",
+  "election_date": "2026-12-30",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "I moved to this county last month.",
+ "attachments": {
+  "card_text": "ANDERSON JOSEPH / DOB 1953-04-28 / SEX M / MBI SYNLM5LMWX / PART A 2018-04-01 / PART B 2018-04-01",
+  "address_proof": "707 Hill St Phoenix AZ 85001"
+ }
+}

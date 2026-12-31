@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Patricia",
+  "last_name": "aGrcia",
+  "dob": "1944-10-19",
+  "sex": "M",
+  "mbi": "SYNFS6GRM9",
+  "part_a_eff": "2009-10-01",
+  "part_b_eff": "2009-10-01",
+  "address": "680 Pine Rd",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77002",
+  "county": "Harris",
+  "phone": "713-555-4062",
+  "plan_name": "Sunrise Choice PPO",
+  "plan_id": "SYN-H0001-002",
+  "pcp_name": "",
+  "election_type": "SEP",
+  "sep_reason": "DUAL_ELIGIBLE",
+  "election_date": "2026-12-30",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "AGRCIA PATRICIA / DOB 1944-10-19 / SEX M / MBI SYNFS6GRM9 / PART A 2009-10-01 / PART B 2009-10-01",
+  "address_proof": "680 Pine Rd Houston TX 77002"
+ }
+}

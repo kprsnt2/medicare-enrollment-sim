@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-30
+Name: LOPEZ, RICHARD
+DOB: 1962-01-14   Sex: F
+Medicare No: SYND62Z9PZ
+Part A effective: 2027-01-01   Part B effective: 2027-01-01
+Address: 460 Park Ave
+City: Chicago   State: IL   ZIP: 78701   County: Cook
+Phone: 305-555-8856
+Plan selected: Lakeshore Prime HMO (SYN-H0002-001)
+PCP: Dr. Tom Becker
+Election: IEP   Sep reason: -   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): LOPEZ RICHARD / DOB 1962-01-14 / SEX F / MBI SYND62Z9PZ / PART A 2027-01-01 / PART B 2027-01-01
+Attachment B (proof of address): 460 Park Ave Chicago IL 60602

@@ -1,0 +1,15 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-30
+Name: THOMAS, MARY
+DOB: 1942-11-01   Sex: F
+Medicare No: SYN4YDLLRM
+Part A effective: 2007-11-01   Part B effective: 2007-11-01
+Address: 642 Lakeview Dr
+City: Houston   State: TX   ZIP: 77003   County: Harris
+Phone: 602-555-6355
+Plan selected: Sunrise Care HMO (SYN-H0001-001)
+PCP: Dr. Maya Iyer
+Election: SEP   Sep reason: DUAL_ELIGIBLE   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment B (proof of address): 642 Lakeview Dr Houston TX 77003

@@ -1,0 +1,15 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-30
+Name: LEE, JAMES
+DOB: 1942-05-12   Sex: M
+Medicare No: SYNB8DP4WF
+Part A effective: 2007-05-01   Part B effective: 2007-05-01
+Address: 207 Park Ave
+City: Austin   State: TX   ZIP: 78702   County: Travis
+Phone: 312-555-3116
+Plan selected: Sunrise Care HMO (SYN-H0001-001)
+PCP: Dr. Alan Roa
+Election: SEP   Sep reason: LOST_EMPLOYER_COVERAGE   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): LEE JAMES / DOB 1942-05-12 / SEX M / MBI SYNB8DP4WF / PART A 2007-05-01 / PART B 2007-05-01

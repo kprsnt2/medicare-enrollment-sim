@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Robert",
+  "last_name": "Moore",
+  "dob": "1944-04-28",
+  "sex": "F",
+  "mbi": "SYNRJ5NJPD",
+  "part_a_eff": "2009-04-01",
+  "part_b_eff": "2009-04-01",
+  "address": "374 Hill St",
+  "city": "Austin",
+  "state": "TX",
+  "zip": "78703",
+  "county": "Travis",
+  "phone": "602-555-3669",
+  "plan_name": "Sunrise Care HMO",
+  "plan_id": "SYN-H0001-001",
+  "pcp_name": "Dr. Maya Iyer",
+  "election_type": "SEP",
+  "sep_reason": "DUAL_ELIGIBLE",
+  "election_date": "2026-12-30",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "MOORE ROBERT / DOB 1944-04-28 / SEX F / MBI SYNRJ5NJPD / PART A 2009-04-01 / PART B 2009-04-01",
+  "address_proof": "374 Hill St Austin TX 78703"
+ }
+}

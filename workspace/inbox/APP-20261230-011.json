@@ -1,0 +1,29 @@
+{
+ "form": {
+  "first_name": "Joseph",
+  "last_name": "Brown",
+  "dob": "1931-11-02",
+  "sex": "M",
+  "mbi": "SYNWAPSMJ3",
+  "part_a_eff": "1996-11-01",
+  "part_b_eff": "1996-11-01",
+  "address": "623 Lakeview Dr",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "33101",
+  "county": "Miami-Dade",
+  "phone": "602-555-9241",
+  "plan_name": "Palmetto Gold PPO",
+  "plan_id": "SYN-H0003-00X",
+  "pcp_name": "",
+  "election_type": "SEP",
+  "sep_reason": "LOST_EMPLOYER_COVERAGE",
+  "election_date": "2026-12-30",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "BROWN JOSEPH / DOB 1931-11-02 / SEX M / MBI SYNWAPSMJ3 / PART A 1996-11-01 / PART B 1996-11-01"
+ }
+}

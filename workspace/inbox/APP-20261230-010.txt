@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-30
+Name: HERNANDEZ, LINDA
+DOB: 1955-08-14   Sex: M
+Medicare No: SYN42VX9JS
+Part A effective: 2020-08-01   Part B effective: 2020-08-01
+Address: 794 Oak St
+City: Miami   State: FL   ZIP: 33103   County: Miami-Dade
+Phone: 312-555-5407
+Plan selected: Palmetto Gold PPO (SYN-H0003-001)
+PCP: -
+Election: SEP   Sep reason: PLAN_CONTRACT_ENDED   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): HERNANDEZ LINDA / DOB 1955-08-14 / SEX M / MBI SYN42VX9JS / PART A 2020-08-01 / PART B 2020-08-01
+Attachment B (proof of address): 794 Oak St Miami FL 33103

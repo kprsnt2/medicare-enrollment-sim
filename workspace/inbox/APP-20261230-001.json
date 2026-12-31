@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "David",
+  "last_name": "Williams",
+  "dob": "1943-05-22",
+  "sex": "M",
+  "mbi": "SYNM5CBU45",
+  "part_a_eff": "2008-05-01",
+  "part_b_eff": "2008-05-01",
+  "address": "755 Park Ave",
+  "city": "Austin",
+  "state": "TX",
+  "zip": "78701",
+  "county": "Travis",
+  "phone": "312-555-4030",
+  "plan_name": "Sunrise Care HMO",
+  "plan_id": "SYN-H0001-001",
+  "pcp_name": "Dr. Alan Rao",
+  "election_type": "SEP",
+  "sep_reason": "LOST_EMPLOYER_COVERAGE",
+  "election_date": "2026-12-30",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "WILLIAMS DAVID / DOB 1943-05-22 / SEX M / MBI SYNM5CBU45 / PART A 2008-05-01 / PART B 2008-05-01",
+  "address_proof": "755 Park Ave Austin TX 78701"
+ }
+}

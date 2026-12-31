@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Charles",
+  "last_name": "Moore",
+  "dob": "1936-08-21",
+  "sex": "M",
+  "mbi": "SYNP79W54G",
+  "part_a_eff": "2001-08-01",
+  "part_b_eff": "2001-08-01",
+  "address": "535 Park Ave",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "33103",
+  "county": "Miami-Dade",
+  "phone": "312-555-3022",
+  "plan_name": "Palmetto Gold PPO",
+  "plan_id": "SYN-H0003-001",
+  "pcp_name": "",
+  "election_type": "SEP",
+  "sep_reason": "MOVED_TO_NEW_SERVICE_AREA",
+  "election_date": "2026-12-30",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "MOORE CHARLES / DOB 1936-08-21 / SEX M / MBI SYNP79W54G / PART A 2001-08-01 / PART B 2001-08-01",
+  "address_proof": "535 Park Ave Miami FL 33103"
+ }
+}

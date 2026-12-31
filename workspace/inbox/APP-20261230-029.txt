@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-30
+Name: GARCIA, RICHARD
+DOB: 1951-08-09   Sex: F
+Medicare No: SYNWZYBVZH
+Part A effective: 2016-08-01   Part B effective: 2016-08-01
+Address: 570 Hill St
+City: Phoenix   State: AZ   ZIP: 8S003   County: Maricopa
+Phone: 305-555-7175
+Plan selected: Sunrise Choice PPO (SYN-H0001-002)
+PCP: -
+Election: SEP   Sep reason: PLAN_CONTRACT_ENDED   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: Please send materials in large print.
+Attachment A (Medicare card copy): GARCIA RICHARD / DOB 1951-08-09 / SEX F / MBI SYNW2YBV2H / PART A 2016-08-01 / PART B 2016-08-01
+Attachment B (proof of address): 570 Hill St Phoenix AZ 85003

@@ -1,0 +1,15 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-30
+Name: SMITH, CHARLES
+DOB: 1933-10-16   Sex: M
+Medicare No: SYN47YNBST
+Part A effective: 1998-10-01   Part B effective: 1998-10-01
+Address: 463 Lakeview Dr
+City: Houston   State: TX   ZIP: 77001   County: Harris
+Phone: 602-555-7456
+Plan selected: Sunrise Choice PPO (SYN-H0001-00X)
+PCP: -
+Election: SEP   Sep reason: LOST_EMPLOYER_COVERAGE   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): SMITH CHARLES / DOB 1933-10-16 / SEX M / MBI SYN47YNBST / PART A 1998-10-01 / PART B 1998-10-01
