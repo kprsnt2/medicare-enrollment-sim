@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-31
+Name: MARTIN, SUSAN
+DOB: 1945-06-04   Sex: F
+Medicare No: SYNM4ZCAJF
+Part A effective: 2010-06-01   Part B effective: 2010-06-01
+Address: 807 Lakeview Dr
+City: Houston   State: TX   ZIP: 77001   County: Harris
+Phone: 602-555-3750
+Plan selected: Sunrise Choice PPO (SYN-H0001-002)
+PCP: -
+Election: SEP   Sep reason: MOVED_TO_NEW_SERVICE_AREA   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment A (Medicare card copy): MARTIN SUSAN / DOB 1945-06-04 / SEX F / MBI SYNM4ZCAJF / PART A 2010-06-01 / PART B 2010-06-01
+Attachment B (proof of address): 807 Lakeview Dr Houston TX 77001

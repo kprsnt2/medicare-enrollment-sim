@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Richard",
+  "last_name": "Taylor",
+  "dob": "1933-06-17",
+  "sex": "M",
+  "mbi": "SYNWDKTEPK",
+  "part_a_eff": "1998-06-01",
+  "part_b_eff": "1998-06-01",
+  "address": "958 Lakeview Dr",
+  "city": "Phoenix",
+  "state": "AZ",
+  "zip": "85002",
+  "county": "Maricopa",
+  "phone": "312-555-6587",
+  "plan_name": "Sunrise Choice PPO",
+  "plan_id": "SYN-H0001-002",
+  "pcp_name": "",
+  "election_type": "SEP",
+  "sep_reason": "MOVED_TO_NEW_SERVICE_AREA",
+  "election_date": "2026-12-31",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "TAYLOR RICHARD / DOB 1933-06-17 / SEX M / MBI SYNWDKTEPK / PART A 1998-06-01 / PART B 1998-06-01",
+  "address_proof": "958 Lakeview Dr Phoenix AZ 85002"
+ }
+}

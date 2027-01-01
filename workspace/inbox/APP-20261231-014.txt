@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2026-12-31
+Name: GARCIA, RICHARD
+DOB: 1961-11-01   Sex: M
+Medicare No: SYNKBR54NT
+Part A effective: 2026-11-01   Part B effective: 2026-11-01
+Address: 100 Park Ave
+City: Austin   State: TX   ZIP: 78701   County: Travis
+Phone: 602-555-0908
+Plan selected: Sunrise Choice PPO (SYN-H0001-002)
+PCP: -
+Election: IEP   Sep reason: -   Signed: No
+Requested effective date: 2027-01-01
+Notes: Please send materials in large print.
+Attachment A (Medicare card copy): GARCIA RICHARD / DOB 1961-11-01 / SEX M / MBI SYNKBR54NT / PART A 2026-11-01 / PART B 2026-11-01
+Attachment B (proof of address): 100 Park Ave Austin TX 78701

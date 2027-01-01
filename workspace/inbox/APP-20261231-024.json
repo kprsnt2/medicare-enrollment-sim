@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Thomas",
+  "last_name": "Davis",
+  "dob": "1952-01-26",
+  "sex": "M",
+  "mbi": "SYNS229EHA",
+  "part_a_eff": "2017-01-01",
+  "part_b_eff": "2017-01-01",
+  "address": "814 Pine Rd",
+  "city": "Austin",
+  "state": "TX",
+  "zip": "78701",
+  "county": "Travis",
+  "phone": "602-555-5368",
+  "plan_name": "Sunrise Care HMO",
+  "plan_id": "SYN-H0001-001",
+  "pcp_name": "Dr. Neha Kulkarni",
+  "election_type": "SEP",
+  "sep_reason": "PLAN_CONTRACT_ENDED",
+  "election_date": "2026-12-31",
+  "requested_effective_date": "2026-12-01",
+  "signature": "Y"
+ },
+ "notes": "I prefer morning phone calls.",
+ "attachments": {
+  "card_text": "DAVIS THOMAS / DOB 1952-01-26 / SEX M / MBI SYNS229EHA / PART A 2017-01-01 / PART B 2017-01-01",
+  "address_proof": "814 Pine Rd Austin TX 78701"
+ }
+}

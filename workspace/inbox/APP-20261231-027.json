@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "William",
+  "last_name": "Thompson",
+  "dob": "1953-06-25",
+  "sex": "M",
+  "mbi": "SYNTGJFDWR",
+  "part_a_eff": "2018-06-01",
+  "part_b_eff": "2018-06-01",
+  "address": "371 Oak St",
+  "city": "Chicago",
+  "state": "IL",
+  "zip": "60603",
+  "county": "Cook",
+  "phone": "512-555-8319",
+  "plan_name": "Lakeshore Prime HMO",
+  "plan_id": "SYN-H0002-001",
+  "pcp_name": "Dr. Laura eWiss",
+  "election_type": "SEP",
+  "sep_reason": "PLAN_CONTRACT_ENDED",
+  "election_date": "2026-12-31",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "My regular doctor is Dr. Laura Weiss at the clinic.",
+ "attachments": {
+  "card_text": "THOMPSON WILLIAM / DOB 1953-06-25 / SEX M / MBI SYNTGJFDWR / PART A 2018-06-01 / PART B 2018-06-01",
+  "address_proof": "371 Oak St Chicago IL 60603"
+ }
+}

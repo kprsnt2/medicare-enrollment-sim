@@ -1,0 +1,30 @@
+{
+ "form": {
+  "first_name": "Patricia",
+  "last_name": "Hernandez",
+  "dob": "1944-08-13",
+  "sex": "F",
+  "mbi": "SYND8MF3LA",
+  "part_a_eff": "2009-08-01",
+  "part_b_eff": "2009-08-01",
+  "address": "718 Elm St",
+  "city": "Austin",
+  "state": "TX",
+  "zip": "78703",
+  "county": "Travis",
+  "phone": "713-555-7250",
+  "plan_name": "Sunrise Care HMO",
+  "plan_id": "SYN-H0001-001",
+  "pcp_name": "Dr. Maya Iyer",
+  "election_type": "AEP",
+  "sep_reason": "",
+  "election_date": "2026-12-31",
+  "requested_effective_date": "2027-01-01",
+  "signature": "Y"
+ },
+ "notes": "",
+ "attachments": {
+  "card_text": "HERNANDEZ PATRICIA / DOB 1944-08-13 / SEX F / MBI SYND8MF3LA / PART A 2009-08-01 / PART B 2009-08-01",
+  "address_proof": "718 Elm St Austin TX 78703"
+ }
+}
