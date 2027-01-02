@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2027-01-01
+Name: WILLIAMS, DOROTHY
+DOB: 1933-11-05   Sex: F
+Medicare No: SYN9LEVP7L
+Part A effective: 1998-11-01   Part B effective: 1998-11-01
+Address: 596 Maple Ave
+City: Houston   State: TX   ZIP: 77002   County: Harris
+Phone: 713-555-2289
+Plan selected: Sunrise Care HMO (SYN-H0001-001)
+PCP: Dr. Maya Iyer
+Election: OEP   Sep reason: -   Signed: Yes
+Requested effective date: 2027-02-01
+Notes: -
+Attachment A (Medicare card copy): WILLIAMS DOROTHY / DOB 1933-11-05 / SEX F / MBI SYN9LEVP7L / PART A 1998-11-01 / PART B 1998-11-01
+Attachment B (proof of address): 596 Maple Ave Houston TX 77002

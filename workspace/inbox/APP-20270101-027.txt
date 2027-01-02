@@ -1,0 +1,15 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2027-01-01
+Name: MARTIN, JOHN
+DOB: 1952-05-21   Sex: F
+Medicare No: SYNBRJCLQR
+Part A effective: 2017-05-01   Part B effective: 2017-05-01
+Address: 168 Elm St
+City: Chicago   State: IL   ZIP: 60602   County: Cook
+Phone: 305-555-2162
+Plan selected: Lakeshore Prime HMO (SYN-H0002-001)
+PCP: Dr. Laura Weiss
+Election: OEP   Sep reason: -   Signed: Yes
+Requested effective date: 2027-02-01
+Notes: -
+Attachment A (Medicare card copy): MARTIN JOHN / DOB 1952-05-21 / SEX F / MBI SYNBRJCLQR / PART A 2017-05-01 / PART B 2017-05-01

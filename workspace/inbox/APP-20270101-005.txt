@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2027-01-01
+Name: SMITH, BETTY
+DOB: 1932-08-23   Sex: M
+Medicare No: SYNJPHJ2PA
+Part A effective: 1997-08-01   Part B effective: 1997-08-01
+Address: 569 Pine Rd
+City: Austin   State: TX   ZIP: 78701   County: Travis
+Phone: 602-555-3650
+Plan selected: Sunrise Care HMO (SYN-H0001-001)
+PCP: Dr. Chris Doyle
+Election: AEP   Sep reason: -   Signed: Yes
+Requested effective date: 2028-01-01
+Notes: -
+Attachment A (Medicare card copy): SMITH BETTY / DOB 1932-08-23 / SEX M / MBI SYNJPHJ2PA / PART A 1997-08-01 / PART B 1997-08-01
+Attachment B (proof of address): 569 Pine Rd Austin TX 78701

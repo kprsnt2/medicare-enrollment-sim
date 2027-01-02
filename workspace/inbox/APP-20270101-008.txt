@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2027-01-01
+Name: WILLIAMS, BETTY
+DOB: 1953-07-12   Sex: M
+Medicare No: SYN84EKM3U
+Part A effective: 2018-07-01   Part B effective: 2018-07-01
+Address: 116 Lakeview Dr
+City: Phoenix   State: AZ   ZIP: 33101   County: Maricopa
+Phone: 305-555-9629
+Plan selected: Desert Bloom HMO (SYN-H0003-002)
+PCP: Dr. Sam Ortiz
+Election: OEP   Sep reason: -   Signed: Yes
+Requested effective date: 2027-02-01
+Notes: -
+Attachment A (Medicare card copy): WILLIAMS BETTY / DOB 1953-07-12 / SEX M / MBI SYN84EKM3U / PART A 2018-07-01 / PART B 2018-07-01
+Attachment B (proof of address): 116 Lakeview Dr Phoenix AZ 85003

@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2027-01-01
+Name: JOHNSON, BETTY
+DOB: 1937-07-13   Sex: F
+Medicare No: SYNFL4SABU
+Part A effective: 2002-07-01   Part B effective: 2003-07-01
+Address: 99 Hill St
+City: Houston   State: TX   ZIP: 77002   County: Harris
+Phone: 312-555-1337
+Plan selected: Sunrise Care HMO (SYN-H0001-001)
+PCP: Dr. Maya Iyer
+Election: OEP   Sep reason: -   Signed: Yes
+Requested effective date: 2027-02-01
+Notes: -
+Attachment A (Medicare card copy): JOHNSON BETTY / DOB 1937-07-13 / SEX F / MBI SYNFL4SABU / PART A 2002-07-01 / PART B 2003-07-01
+Attachment B (proof of address): 99 Hill St Houston TX 77002

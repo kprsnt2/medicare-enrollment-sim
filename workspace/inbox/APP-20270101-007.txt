@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2027-01-01
+Name: TAYLOR, NANCY
+DOB: 1941-12-10   Sex: M
+Medicare No: SYNNDK3W5Q
+Part A effective: 2006-12-01   Part B effective: 2006-12-01
+Address: 667 Maple Ave
+City: Phoenix   State: AZ   ZIP: 85001   County: Maricopa
+Phone: 312-555-0774
+Plan selected: Palmetto Gold PPO (SYN-H0003-001)
+PCP: -
+Election: OEP   Sep reason: -   Signed: Yes
+Requested effective date: 2027-02-01
+Notes: -
+Attachment A (Medicare card copy): TAYLOR NANCY / DOB 1941-12-10 / SEX M / MBI SYNNDK3W5Q / PART A 2006-12-01 / PART B 2006-12-01
+Attachment B (proof of address): 667 Maple Ave Phoenix AZ 85001

@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2027-01-01
+Name: MARTIN, DAVID
+DOB: 1933-09-08   Sex: M
+Medicare No: SYNUYPUNVM
+Part A effective: 1998-09-01   Part B effective: 1998-09-01
+Address: 361 Elm St
+City: Houston   State: TX   ZIP: 77003   County: Harris
+Phone: 602-555-0212
+Plan selected: Sunrise Care HMO (SYN-H0001-001)
+PCP: Dr. Neha Kulkarni
+Election: OEP   Sep reason: -   Signed: Yes
+Requested effective date: 2027-02-01
+Notes: -
+Attachment A (Medicare card copy): MARTIN DAVID / DOB 1933-09-08 / SEX M / MBI SYNUYPUNVM / PART A 1998-09-01 / PART B 1998-09-01
+Attachment B (proof of address): 361 Elm St Houston TX 77003

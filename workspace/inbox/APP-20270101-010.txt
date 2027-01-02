@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2027-01-01
+Name: DAVIS, ROBERT
+DOB: 1942-08-24   Sex: F
+Medicare No: SYNNZ5N4RE
+Part A effective: 2007-08-01   Part B effective: 2007-08-01
+Address: 590 Park Ave
+City: Houston   State: TX   ZIP: 77003   County: Harris
+Phone: 312-555-8010
+Plan selected: Sunrise Care HMO (SYN-H0001-001)
+PCP: Dr. Maya yIer
+Election: OEP   Sep reason: -   Signed: Yes
+Requested effective date: 2027-02-01
+Notes: My regular doctor is Dr. Maya Iyer at the clinic.
+Attachment A (Medicare card copy): DAVIS ROBERT / DOB 1942-08-24 / SEX F / MBI SYNNZ5N4RE / PART A 2007-08-01 / PART B 2007-08-01
+Attachment B (proof of address): 590 Park Ave Houston TX 77003

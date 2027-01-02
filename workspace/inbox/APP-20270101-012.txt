@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2027-01-01
+Name: SMITH, JOHN
+DOB: 1933-07-11   Sex: M
+Medicare No: SYNG6UY6K4
+Part A effective: 1998-07-01   Part B effective: 1998-07-01
+Address: 491 Hill St
+City: Phoenix   State: AZ   ZIP: 77002   County: Maricopa
+Phone: 305-555-3385
+Plan selected: Desert Bloom HMO (SYN-H0003-002)
+PCP: Dr. Sam Ortiz
+Election: OEP   Sep reason: -   Signed: Yes
+Requested effective date: 2027-02-01
+Notes: -
+Attachment A (Medicare card copy): SMITH JOHN / DOB 1933-07-11 / SEX M / MBI SYNG6UY6K4 / PART A 1998-07-01 / PART B 1998-07-01
+Attachment B (proof of address): 491 Hill St Phoenix AZ 85003

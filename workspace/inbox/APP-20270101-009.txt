@@ -1,0 +1,16 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2027-01-01
+Name: MARTINEZ, DAVID
+DOB: 1941-11-23   Sex: F
+Medicare No: SYNTXC8KNP
+Part A effective: 2006-11-01   Part B effective: 2006-11-01
+Address: 390 Elm St
+City: Phoenix   State: AZ   ZIP: 78702   County: Maricopa
+Phone: 305-555-9898
+Plan selected: Desert Bloom HMO (SYN-H0003-002)
+PCP: Dr. Sam Ortiz
+Election: OEP   Sep reason: -   Signed: Yes
+Requested effective date: 2027-02-01
+Notes: -
+Attachment A (Medicare card copy): MARTINEZ DAVID / DOB 1941-11-23 / SEX F / MBI SYNTXC8KNP / PART A 2006-11-01 / PART B 2006-11-01
+Attachment B (proof of address): 390 Elm St Phoenix AZ 85003

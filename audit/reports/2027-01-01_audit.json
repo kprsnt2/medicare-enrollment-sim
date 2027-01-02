@@ -1,0 +1,63 @@
+{
+ "advisory_llm_review": [
+  {
+   "case_id": "APP-20270101-029",
+   "dropped_unreferenced": 0,
+   "findings": [
+    {
+     "event_seqs": [
+      21198
+     ],
+     "severity": "S3",
+     "text": "requested_effective_date was changed from 2028-01-01 to 2027-02-01 without supporting quoted evidence in the timeline. The fix_applied event for this field has empty evidence, so the date change is not tied to documentation."
+    }
+   ],
+   "verdict": "FAIL"
+  },
+  {
+   "case_id": "APP-20270101-030",
+   "dropped_unreferenced": 0,
+   "findings": [
+    {
+     "event_seqs": [
+      21205
+     ],
+     "severity": "S3",
+     "text": "Requested effective date was changed from 2028-01-01 to 2027-02-01 without any cited supporting evidence in the timeline. The fix event for this field has an empty evidence string."
+    }
+   ],
+   "verdict": "FAIL"
+  },
+  {
+   "case_id": "APP-20270101-008",
+   "dropped_unreferenced": 0,
+   "findings": [],
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "APP-20270101-009",
+   "dropped_unreferenced": 0,
+   "findings": [],
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "APP-20270101-010",
+   "dropped_unreferenced": 0,
+   "findings": [],
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "APP-20270101-012",
+   "dropped_unreferenced": 0,
+   "findings": [],
+   "verdict": "PASS"
+  }
+ ],
+ "cases_checked": 2260,
+ "findings": [],
+ "ledger_entries": 21256,
+ "ledger_ok": true,
+ "s1": 0,
+ "s2": 0,
+ "sim_date": "2027-01-01"
+}

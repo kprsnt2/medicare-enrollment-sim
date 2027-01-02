@@ -1,0 +1,29 @@
+{
+ "form": {
+  "first_name": "Barbara",
+  "last_name": "Thomas",
+  "dob": "1934-10-11",
+  "sex": "M",
+  "mbi": "SYNWRF6BRU",
+  "part_a_eff": "1999-10-01",
+  "part_b_eff": "1999-10-01",
+  "address": "553 Cedar Ln",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "33102",
+  "county": "Miami-Dade",
+  "phone": "602-555-1541",
+  "plan_name": "Palmetto Gold PPO",
+  "plan_id": "SYN-H0003-001",
+  "pcp_name": "",
+  "election_type": "AEP",
+  "sep_reason": "",
+  "election_date": "2027-01-01",
+  "requested_effective_date": "2028-01-01",
+  "signature": "Y"
+ },
+ "notes": "I moved to this county last month.",
+ "attachments": {
+  "address_proof": "553 Cedar Ln Miami FL 33102"
+ }
+}

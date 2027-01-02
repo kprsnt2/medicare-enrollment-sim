@@ -1,0 +1,15 @@
+MEDICARE ADVANTAGE ENROLLMENT REQUEST FORM (SYNTHETIC - NOT A REAL FORM)
+Received: 2027-01-01
+Name: HERNANDEZ, RICHARD
+DOB: 1934-01-19   Sex: F
+Medicare No: SYNA2EF777
+Part A effective: 1999-01-01   Part B effective: 1999-01-01
+Address: 913 Hill St
+City: Chicago   State: IL   ZIP: 60601   County: Cook
+Phone: 602-555-5888
+Plan selected: Lakeshore Prime HMO (SYN-H0002-001)
+PCP: Dr. Laura Weiss
+Election: OEP   Sep reason: -   Signed: Yes
+Requested effective date: 2027-01-01
+Notes: -
+Attachment B (proof of address): 913 Hill St Chicago IL 60601
